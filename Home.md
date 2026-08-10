@@ -1,16 +1,5 @@
 # ISIS-3510 — Team 12
 
-## Team Members
-
-| Name | GitHub User | @ Uniandes |
-| ---- | ----------- | ----- |
-| Diego Alejandro Munevar Perez | @DiegoMunevar2007 | d.munevar |
-| Shaiel Mateo Jimenez Posada | @5haiel | sm.jimenezp1 |
-| Manuela Lovera Lozano | @mloveral | m.loveral |
-| Cristian Felipe Ochoa Osorio | @callmecris | c.ochoao |
-| Valeria Caro Ramirez | @valiwisdev | v.caro |
-| Victoria Sofia Gonzalez Chacin | @VictoriaGonzalezCh | vs.gonzalezc1 |
-
 ---
 
 ## Course Activities
