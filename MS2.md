@@ -34,11 +34,11 @@ After reviewing the problem propositions submitted on the "Problems 202620" Padl
 ## Interview Structures
 Each group member conducted an interview on one of the different problems selected in order to further understand the nature of the problem. The following are the structures and questions asked.
 
-#### - Diego Munevar
+#### MarketPlace - Diego Munevar
 
 #### Coordination between people/tasks - Manuela Lovera
 
-#### - Valeria Caro
+#### Coordination between people/tasks - Valeria Caro
 
 #### MarketPlace - Shaiel Jimenez
 
@@ -72,7 +72,7 @@ Podcast
 
 ## Interview Situations
 
-#### Interview 1 - Diego Munevar - Problem
+#### Interview 1 - Diego Munevar - MarketPlace
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ Podcast
 | 3 |  |  |  |  |
 | 4 |  |  |  |  |
 
-#### Interview 3 - Valeria Caro - Problem
+#### Interview 3 - Valeria Caro - Coordination between people/tasks
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
