@@ -27,7 +27,7 @@ After reviewing the problem propositions submitted on the "Problems 202620" Padl
 4. Student Brigade: The university relies on a trained group of students who respond to on-campus emergencies and incidents. While communication protocols already exist through phone-based channels, response times could improve with a dedicated app that lets the Uniandes community report situations directly and allows the brigade to receive and act on alerts faster.
 
 
-[Back to top](#ms2-design-thinking)
+[Back to top](#ms2--design-thinking-process-practice)
 
 ---
 
@@ -46,11 +46,15 @@ Each group member conducted an interview on one of the different problems select
 
 #### Campus interactive map - Victoria González Ch
 
+[Back to top](#ms2--design-thinking-process-practice)
+
 ---
 
 ## Interview Summary
 
 Podcast
+
+[Back to top](#ms2--design-thinking-process-practice)
 
 ---
 
@@ -59,14 +63,14 @@ Podcast
 | Interviewer | Audio File |
 | --- |---|
 | Diego Munevar  |  |
-| Manuela Lovera  |  |
-| Valeria Caro  |  |
+| Manuela Lovera  | [Coordination between people/tasks](https://uniandes-my.sharepoint.com/:u:/g/personal/v_caro_uniandes_edu_co/IQDdQAgtAPuuS5ugJn6rPUvJAehyM5kQX78aDJs38NNksNM?e=5xiE6O) |
+| Valeria Caro  | [Coordination between people/tasks](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQDRPNkT3Y7FR5u71qQtUWnzAa2gV7JlqWOOFdujR4urVow?e=7NJAe9) |
 | Shaiel Jimenez |  |
 | Cristian Ochoa |  |
-| Victoria González Ch  |  |
+| Victoria González Ch  | [Campus interactive app](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQCbG-5KTLOaSJ3kU7-lwGdvAaXT-quAmUhFLkqW4PB513g?e=yGbFgz) |
 
 
-[Back to top](#ms2-design-thinking)
+[Back to top](#ms2--design-thinking-process-practice)
 
 ---
 
@@ -126,7 +130,7 @@ Podcast
 | 3 | A student is looking for a place to study or rest between classes. | They walk around campues searching for an available and appropriate space, sometimes checking several locations before finding one, perhaps not knowing the different reservation websites for library spaces there are, often loosing valuable time. | Students may not know about less visible study spaces, while the spaces they already know may be occupied. | Students who need a place to study, work, or rest between classes. |
 | 4 | A student has very little time to move between two consecutive classes. | They prioritize getting there quickly, they might have a quiz, an exam, a lab, and may have to choose between different routes, entrances, elevators, or stairs while worrying about arriving late. | Classes can be located far apart, and congestion or queues inside buildings can make the journey unpredictable. | Students with consecutive classes in different buildings and limited time between them. |
 
-[Back to top](#ms2-design-thinking)
+[Back to top](#ms2--design-thinking-process-practice)
 
 ---
 
@@ -140,7 +144,7 @@ Podcast
 ### [User 2 Name] Journey Map
 [Image or link]
 
-[Back to top](#ms2-design-thinking)
+[Back to top](#ms2--design-thinking-process-practice)
 
 ---
 
@@ -152,7 +156,7 @@ Podcast
 - Grouping by theme (image/link)
 - Conclusions on priority ideas vs. nice-to-haves
 
-[Back to top](#ms2-design-thinking)
+[Back to top](#ms2--design-thinking-process-practice)
 
 ---
 
@@ -163,4 +167,4 @@ Podcast
 - Prototype Video Link
 - Session/meeting image
 
-[Back to top](#ms2-design-thinking)
+[Back to top](#ms2--design-thinking-process-practice)
