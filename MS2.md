@@ -53,7 +53,6 @@ Each group member conducted an interview on one of the different problems select
 ---
 
 ## Individual Interview Evidence
-[Table or list: Interviewer → File/Link]
 
 | Interviewer | Audio File |
 | --- |---|
@@ -70,7 +69,6 @@ Each group member conducted an interview on one of the different problems select
 ---
 
 ## Interview Situations
-[One subsection per interview/problem, with analysis table]
 
 #### Interview 1 - Diego Munevar - Problem
 
