@@ -121,10 +121,10 @@ Podcast
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1 | A student tries to find a classroom or building the are unfamiliar with. | They try to use the university's existing campus map, or other tools to locate the building/classroom, but may become confused or ask other people for directions. | The campus is big, and the existing map may be quite difficult to interpret for newcomers, or may not provide enough detail (like classrooms, labs, etc) to easily identify the exact location. | New students or students who need to visit an unfamiliar classroom or building. |
+| 2 | A student is trying to find somewhere to eat, get a snack or get cofee between classes. | They walk around campus looking for an available or suitable option, places that are not so crowded, have products they like, and have a good price, but they end up often relying on places they already know, avoiding getting frustrated looking for other options. | Students may not all know all the available options, ans porpular places may have long lines or limited availability during busy hours. | Students who have limited time between classes or want to discover new food and coffee options. |
+| 3 | A student is looking for a place to study or rest between classes. | They walk around campues searching for an available and appropriate space, sometimes checking several locations before finding one, perhaps not knowing the different reservation websites for library spaces there are, often loosing valuable time. | Students may not know about less visible study spaces, while the spaces they already know may be occupied. | Students who need a place to study, work, or rest between classes. |
+| 4 | A student has very little time to move between two consecutive classes. | They prioritize getting there quickly, they might have a quiz, an exam, a lab, and may have to choose between different routes, entrances, elevators, or stairs while worrying about arriving late. | Classes can be located far apart, and congestion or queues inside buildings can make the journey unpredictable. | Students with consecutive classes in different buildings and limited time between them. |
 
 [Back to top](#ms2-design-thinking)
 
