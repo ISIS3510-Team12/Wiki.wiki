@@ -30,17 +30,17 @@ After reviewing the problem propositions submitted on the "Problems 202620" Padl
 ## Interview Structures
 Each group member conducted an interview on one of the different problems selected in order to further understand the nature of the problem. The following are the structures and questions asked.
 
-#### Coordination between people/tasks - Manuela Lovera
-
 #### - Diego Munevar
 
-#### - Valeria 
+#### Coordination between people/tasks - Manuela Lovera
 
-#### Campus interactive map - Victoria González Ch
+#### - Valeria Caro
+
+#### MarketPlace - Shaiel Jimenez
 
 #### Student Brigade - Cristian Ochoa
 
-#### MarketPlace - Shaiel Jimenez
+#### Campus interactive map - Victoria González Ch
 
 ---
 
@@ -52,8 +52,14 @@ Each group member conducted an interview on one of the different problems select
 [Table or list: Interviewer → File/Link]
 
 | Interviewer | Audio File |
-|---|---|
-|  |  |
+| --- |---|
+| Diego Munevar  |  |
+| Manuela Lovera  |  |
+| Valeria Caro  |  |
+| Shaiel Jimenez |  |
+| Cristian Ochoa |  |
+| Victoria González Ch  |  |
+
 
 [Back to top](#ms2-design-thinking)
 
@@ -62,7 +68,7 @@ Each group member conducted an interview on one of the different problems select
 ## Interview Situations
 [One subsection per interview/problem, with analysis table]
 
-#### Interview N - [Name] - [Problem]
+#### Interview 1 - Diego Munevar - Problem
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
@@ -70,6 +76,53 @@ Each group member conducted an interview on one of the different problems select
 | 2 |  |  |  |  |
 | 3 |  |  |  |  |
 | 4 |  |  |  |  |
+
+#### Interview 2 - Manuela Lovera - Coordination between people/tasks
+
+| Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+#### Interview 3 - Valeria Caro - Problem
+
+| Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+#### Interview 4 - Shaiel Jimenez - MarketPlace
+
+| Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+#### Interview 5 - Cristian Ochoa - Student Brigade
+
+| Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+#### Interview 6 - Victoria González Ch - Campus interactive map
+
+| Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+[Back to top](#ms2-design-thinking)
 
 ---
 
