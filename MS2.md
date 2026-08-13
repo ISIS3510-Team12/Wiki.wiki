@@ -18,10 +18,14 @@ In this MicroSprint, we focused on selecting the problem we will address for the
 ## Selected Problems
 After reviewing the problem propositions submitted on the "Problems 202620" Padlet, as well as the ones proposed by ourselves, we as a group felt compelled to understand and study more deeply the following 4 problems:
 
-1. Coordination between people/tasks
-2. Campus Interactive Map
-3. Marketplace
-4. Student Brigade
+1. Coordination between people/tasks: Teams and student groups often need a simple way to turn everyday conversations into actionable tasks, reminders, and organized to-dos. While collaboration tools already exist, many are too complex or feature-heavy for lightweight, informal use. A streamlined app focused on educational contexts, combining chat with task management, could meet this need without the overhead of larger platforms.
+
+2. Campus Interactive Map: Newcomers often struggle to navigate campus, whether it's finding a place to grab lunch or coffee, locating a good spot to study, or simply getting to a specific building. An interactive map that centralizes this information and offers route guidance from the user's current location could significantly ease this transition.
+
+3. Marketplace: Academic materials are frequently bought for a single course and then discarded or forgotten once the semester ends, resulting in unnecessary waste and expense. Existing marketplaces and informal alternatives, like social media groups, lack the structure and reliability needed to reconnect students with the specific materials they need at an affordable price. A platform tailored to the university community could better match supply and demand for these resources.
+
+4. Student Brigade: The university relies on a trained group of students who respond to on-campus emergencies and incidents. While communication protocols already exist through phone-based channels, response times could improve with a dedicated app that lets the Uniandes community report situations directly and allows the brigade to receive and act on alerts faster.
+
 
 [Back to top](#ms2-design-thinking)
 
