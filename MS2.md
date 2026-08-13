@@ -32,6 +32,10 @@ Each group member conducted an interview on one of the different problems select
 
 #### Coordination between people/tasks - Manuela Lovera
 
+#### - Diego Munevar
+
+#### - Valeria 
+
 #### Campus interactive map - Victoria González Ch
 
 #### Student Brigade - Cristian Ochoa
