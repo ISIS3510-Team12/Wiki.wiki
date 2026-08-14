@@ -355,7 +355,7 @@ Each group member conducted an interview on one of the different problems select
 | Valeria Caro | [Coordination between people/tasks](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQDRPNkT3Y7FR5u71qQtUWnzAa2gV7JlqWOOFdujR4urVow?e=7NJAe9) | [Transcript](https://github.com/ISIS3510-Team12/Wiki/wiki/MS2%E2%80%90Interview-Transcript%E2%80%90Colaboration#valeria-caro)|
 | Shaiel Jimenez | — | — |
 | Cristian Ochoa | — | — |
-| Victoria González Ch | [Campus interactive app](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQCbG-5KTLOaSJ3kU7-lwGdvAaXT-quAmUhFLkqW4PB513g?e=yGbFgz) | — |
+| Victoria González Ch | [Campus interactive app](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQCbG-5KTLOaSJ3kU7-lwGdvAaXT-quAmUhFLkqW4PB513g?e=yGbFgz) | [Transcript](https://github.com/ISIS3510-Team12/Wiki/wiki/MS2%E2%80%90Interview-Transcript%E2%80%90Campus#victoria-gonz%C3%A1lez)|
 
 
 [Back to top](#ms2--design-thinking-process-practice)
