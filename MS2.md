@@ -135,7 +135,7 @@ Each group member conducted an interview on one of the different problems select
 ### Journey Map 1
 **Problem:** Coordination between people/tasks
 
-<img width="1920" height="1080" alt="Journey Map 1" src="https://github.com/user-attachments/assets/2078bd29-4be1-415f-a26d-d974febbddf2" />
+<img width="100%" alt="Journey Map 1" src="https://github.com/user-attachments/assets/2078bd29-4be1-415f-a26d-d974febbddf2" />
 
 
 ### Journey Map 2
@@ -146,7 +146,6 @@ Each group member conducted an interview on one of the different problems select
   <img
     src="https://github.com/user-attachments/assets/133b8f23-9d7c-4013-83b2-aa8d36a8536c"
     alt="Journey Map 2"
-    width="100%"
   />
 </div>
 
