@@ -434,10 +434,9 @@ Podcast
 
 **Problem:** Coordination between people/tasks
 
-
 <div align="center">
   <img
-    src="https://github.com/user-attachments/assets/e8b3968a-6f4d-4f51-afc6-4f2d87ba24ce"
+    src="https://github.com/user-attachments/assets/cc06aa14-5bad-477c-9502-cc00b2152761"
     alt="Journey Map 2"
     width="100%"
   />
