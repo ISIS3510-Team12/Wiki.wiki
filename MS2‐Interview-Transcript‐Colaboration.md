@@ -190,7 +190,7 @@
 
 **Interviewer** - Valeria Caro
 
-**Respondent** - Wyo Hann Chu
+**Participant** - Wyo Hann Chu
 
 **Interviewer:** Well, then first, what is your name and what degree are you studying?
 
