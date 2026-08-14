@@ -438,6 +438,10 @@ Podcast
   </a>
 </p>
 
+<p align="center">
+  <em>Click the image for a clearer view.</em>
+</p>
+
 ### [User 2 Name] Journey Map
 [Image or link]
 
