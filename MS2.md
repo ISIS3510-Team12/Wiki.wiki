@@ -370,10 +370,10 @@ Podcast
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1 | Eric needs specific materials, such as graphing calculators and textbooks, for his math courses. | When he does not have them, he looks for alternatives through friends, pirated copies, or free copies at the university library. | Buying expensive materials for a single course is not always practical, especially when he may not use them again. | Eric, his classmates, friends, and the university library. |
+| 2 | After a semester, Eric is left with textbooks that he does not expect to use again for a long time. | He usually keeps them collecting dust, but sometimes gives them to friends or negotiates a price with students from earlier semesters. | He wants the materials to be useful to someone else, but there is no easy way to find students who need them. | Eric, his friends, and students from earlier semesters. |
+| 3 | Eric searches for used textbooks through Telegram and other informal student groups. | He has to trust photos and information from strangers, making him worried about receiving a fake or incorrect product. He once paid for a third-edition *Algebraic Topology* book and did not recieve it. | These platforms provide little verification or protection, making the process stressful and risky even when used materials are cheaper. | Eric and other students buying or selling used materials. |
+| 4 | Eric could not find the textbook required for an elective course where assignments and assessments depended on it. | The professor would assign exercises directly from the book, so Eric could not complete them properly and was unable to study as early as he wanted. | Not having the textbook caused frustration and made him feel that he was falling behind in the course. | Eric, his professor, and other students taking the course. |
 
 #### Interview 2 - Manuela Lovera - Coordination between people/tasks
 
