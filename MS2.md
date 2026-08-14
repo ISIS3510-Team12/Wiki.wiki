@@ -386,9 +386,9 @@ Podcast
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
-| 1 | Chu finds it difficult to know what each person has finished or still needs to do. | He usually asks for updates in the WhatsApp group and waits for each person to respond. | The group does not have a clear place to assign tasks and follow their progress. | Students working on group assignments. |
+| 1 | Chu finds it difficult to know what each person has finished or still needs to do. | He usually asks for updates in the WhatsApp group and waits for each person to answer. | The group does not have a clear place to assign tasks and follow their progress. | Students working on group assignments. |
 | 2 | Chu sometimes ends up doing the same work as another group member. | Tasks are assigned through conversations, so instructions can be misunderstood or forgotten. | The group does not clearly record who is responsible for each task. | Students who coordinate or divide group tasks. |
-| 3 | Chu has trouble finding files or information shared earlier in the project. | He searches through WhatsApp messages or checks platforms such as OneDrive and GitHub. | Information is spread across several apps, and files sometimes have unclear names or are deleted. | Students who share project information across different platforms. |
+| 3 | Chu has trouble finding files or information shared in his group. | He searches through WhatsApp messages or checks platforms such as OneDrive and GitHub. | Information is spread across several apps, and files sometimes have unclear names or are deleted. | Students who share project information across different platforms. |
 | 4 | Chu often finds out too late that someone is struggling or has not completed their work. | Some members wait until the deadline is close before saying that they need help. | They may feel embarrassed to ask for help, so another member has to complete the missing work. | Students who struggle with tasks and group members affected by the delay. |
 
 #### Interview 4 - Shaiel Jimenez - MarketPlace
