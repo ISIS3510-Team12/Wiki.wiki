@@ -60,7 +60,7 @@ Each group member conducted an interview on one of the different problems select
 | Manuela Lovera | [Coordination between people/tasks](https://uniandes-my.sharepoint.com/:u:/g/personal/v_caro_uniandes_edu_co/IQDdQAgtAPuuS5ugJn6rPUvJAehyM5kQX78aDJs38NNksNM?e=5xiE6O) | [Transcript](https://github.com/ISIS3510-Team12/Wiki/wiki/MS2%E2%80%90Interview-Transcript%E2%80%90Colaboration#manuela-lovera) |
 | Valeria Caro | [Coordination between people/tasks](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQDRPNkT3Y7FR5u71qQtUWnzAa2gV7JlqWOOFdujR4urVow?e=7NJAe9) | [Transcript](https://github.com/ISIS3510-Team12/Wiki/wiki/MS2%E2%80%90Interview-Transcript%E2%80%90Colaboration#valeria-caro)|
 | Shaiel Jimenez | — |[Transcript](https://github.com/ISIS3510-Team12/Wiki/wiki/MS2%E2%80%90Interview-Transcript%E2%80%90Marketplace#shaiel-jim%C3%A9nez) |
-| Cristian Ochoa | — |[Transcript](https://github.com/ISIS3510-Team12/Wiki/wiki/MS2%E2%80%90Interview-Transcript%E2%80%90StudentBrigade#cristian-ochoa) |
+| Cristian Ochoa | [Student brigade](https://uniandes-my.sharepoint.com/:u:/g/personal/v_caro_uniandes_edu_co/IQCGqTEeI4vWSYjiNQf707xRAaEdyrN4lMjnEoNFFEi8-vo?e=oWFJOH) |[Transcript](https://github.com/ISIS3510-Team12/Wiki/wiki/MS2%E2%80%90Interview-Transcript%E2%80%90StudentBrigade#cristian-ochoa) |
 | Victoria González Ch | [Campus interactive app](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQCbG-5KTLOaSJ3kU7-lwGdvAaXT-quAmUhFLkqW4PB513g?e=yGbFgz) | [Transcript](https://github.com/ISIS3510-Team12/Wiki/wiki/MS2%E2%80%90Interview-Transcript%E2%80%90Campus#victoria-gonz%C3%A1lez)|
 
 
