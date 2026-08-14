@@ -110,10 +110,10 @@ Each group member conducted an interview on one of the different problems select
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1 | Gabriel needs to contact the brigade or emergency services when something happens in his classroom or nearby. | He uses the landline phone available in every classroom, dialing 00 to be connected directly to emergency services. | This channel is fast and direct, requiring no search for a number or app; he already trusts it because he used it successfully when a classmate fainted in class. | Gabriel, his classmates, professors, and the university emergency line. |
+| 2 | Gabriel is confronted with a sudden panic or emergency situation. | He tends to freeze and stay still rather than run or react with strong emotional distress, and reports what happened through the nearest known, trusted channel. | Having to search for a number or handle an unfamiliar app mid-emergency feels like an added distraction on top of the panic itself; he rates this scenario a 5 out of 5 in stress and confusion. | Gabriel and other bystanders who may also freeze or not know how to react. |
+| 3 | Gabriel is asked to compare using a mobile app versus the existing classroom phones to report an emergency. | He prefers the phone because it's a direct line with no extra steps; he sees the app's only real value as sending alerts or displaying information, not as the main reporting tool. | He worries an app's panic button could be pressed by many people at once (e.g., 50 calls from one classroom), overwhelming the response channels instead of helping; a phone avoids this risk. | Gabriel, other students in a shared space, and the brigade receiving the reports. |
+| 4 | Many students at Uniandes, including during the August 10 earthquake, don't follow or demand the existing safety protocols even when the response channels themselves work fine. | Students search for information informally or don't act at all (e.g., professors kept teaching, students didn't insist on evacuating) instead of relying on established protocols. | The channels and protocols exist and function, but they are poorly communicated (no onboarding, no reminders), so people don't know how to access them, and even when they know them, there's no culture of enforcing them. | Students, professors, and the broader campus community. |
 
 #### Interview 6 - Victoria González Ch - Campus interactive map
 
