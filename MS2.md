@@ -133,7 +133,9 @@ Each group member conducted an interview on one of the different problems select
 [Explanation of the problem selection and the user types defined]
 
 ### Journey Map 1
+**Problem:** Coordination between people/tasks
 
+<img width="1920" height="1080" alt="Journey Map 1" src="https://github.com/user-attachments/assets/2078bd29-4be1-415f-a26d-d974febbddf2" />
 
 
 ### Journey Map 2
