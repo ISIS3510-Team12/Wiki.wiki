@@ -428,7 +428,15 @@ Podcast
 
 ### Journey Map 1
 
-<img alt="Journey Map 1" src="https://github.com/user-attachments/assets/a06ccf61-8f86-49a2-abcb-591e50f21036" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/a06ccf61-8f86-49a2-abcb-591e50f21036">
+    <img
+      src="https://github.com/user-attachments/assets/a06ccf61-8f86-49a2-abcb-591e50f21036"
+      width="100%"
+      alt="Coordination between people/tasks journey map"
+    >
+  </a>
+</p>
 
 ### [User 2 Name] Journey Map
 [Image or link]
