@@ -434,13 +434,15 @@ Podcast
 
 **Problem:** Coordination between people/tasks
 
+
 <div align="center">
   <img
-    src="https://github.com/user-attachments/assets/0e376fb3-fd58-47f9-b291-8991a9d12334"
+    src="https://github.com/user-attachments/assets/e8b3968a-6f4d-4f51-afc6-4f2d87ba24ce"
     alt="Journey Map 2"
     width="100%"
   />
 </div>
+
 
 [Back to top](#ms2--design-thinking-process-practice)
 
