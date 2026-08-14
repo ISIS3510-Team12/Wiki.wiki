@@ -426,8 +426,9 @@ Podcast
 ## Journey Maps
 [Explanation of the problem selection and the user types defined]
 
-### [User 1 Name] Journey Map
-[Image or link]
+### Journey Map 1
+
+<img alt="Journey Map 1" src="https://github.com/user-attachments/assets/a06ccf61-8f86-49a2-abcb-591e50f21036" />
 
 ### [User 2 Name] Journey Map
 [Image or link]
