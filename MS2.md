@@ -101,10 +101,10 @@ Each group member conducted an interview on one of the different problems select
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1 | Daniel needs specific course materials (such as graphing calculators, lab kits, or art/design supplies) that are required only for a single semester. | He first asks close friends if they have already taken the class to see if he can borrow the items or if they are genuinely necessary before deciding to buy them new. | Buying expensive, specialized materials for short-term use feels like a waste of money and a significant financial strain on his budget. | Daniel and his close friend circle. |
+| 2 | Daniel is required to buy uncommon materials on short notice (such as specific acrylic cuts or laser-cut supplies for design classes). | He has to travel across Bogotá to hunt down specialty stores, hoping he can find the exact items on time without being overcharged. | Buying last-minute materials in an unfamiliar city creates high stress and frustration, especially when prices vary and he risks being ripped off. | Daniel, other out-of-town students ("foráneos"), and local specialty vendors. |
+| 3 | Daniel ends up holding onto specialized course supplies and projects after the semester finishes. | He keeps the aesthetic final projects as keepsakes, and either stores leftover materials or gives them away for free to friends who need them. | He prefers helping friends over making a profit, but lacks an organized system to pass these items along to other students outside his immediate network. | Daniel and his student friends. |
+| 4 | Daniel needs specialized tools for courses (like biology lab consumables or graphing calculators) that he feels the university should provide. | He buys them out-of-pocket because there is no clear university-wide lending pool or course material schedule provided in advance. | Having to supply basic lab/course materials creates frustration, as he feels these resources should be furnished by the institution or reused across semesters. | Daniel, university course instructors, and lab administrators. |
 
 #### Interview 5 - Cristian Ochoa - Student Brigade
 
