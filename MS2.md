@@ -359,7 +359,9 @@ Podcast
 ## Brainstorming Process
 [Description of the process: meeting, voting, idea grouping]
 
-- Problem poll/vote
+- Problem poll/vote: After the interview process was done, and the findings and conclusions were shared, we as a group did a poll to decide the problematic we will be trying to solve during the semester, choosing Coordination between people/tasks.
+<img width="221" height="206" alt="image" src="https://github.com/user-attachments/assets/b7d16d59-8710-48e7-9086-0040a5551e92" />
+
 - Brainstorming session (image/link)
 - Grouping by theme (image/link)
 - Conclusions on priority ideas vs. nice-to-haves
