@@ -428,22 +428,19 @@ Podcast
 
 ### Journey Map 1
 
-<p align="center">
-  <a href="https://github.com/user-attachments/assets/a06ccf61-8f86-49a2-abcb-591e50f21036">
-    <img
-      src="https://github.com/user-attachments/assets/a06ccf61-8f86-49a2-abcb-591e50f21036"
-      width="100%"
-      alt="Coordination between people/tasks journey map"
-    >
-  </a>
-</p>
 
-<p align="center">
-  <em>Click the image for a clearer view.</em>
-</p>
 
-### [User 2 Name] Journey Map
-[Image or link]
+### Journey Map 2
+
+**Problem:** Coordination between people/tasks
+
+<div align="center">
+  <img
+    src="https://github.com/user-attachments/assets/0e376fb3-fd58-47f9-b291-8991a9d12334"
+    alt="Journey Map 1"
+    width="100%"
+  />
+</div>
 
 [Back to top](#ms2--design-thinking-process-practice)
 
