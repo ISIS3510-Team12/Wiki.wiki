@@ -377,10 +377,10 @@ Podcast
 
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1 | Jeronimo needs to do multiple assignments for his university courses that take a different amount of time to complete | Jeronimo tries to organize himself with to-do lists, trying to do them as early in the day and as soon as they are assigned | He wants to finish early so that he has time left for himself and to hang out with friends | Most university students who want a healthy academic-leisure balance |
+| 2 | Jeronimo has to do a group work with people he doesn't know really well | He wants to know them first and then assign tasks to each one to complete their goal | By knowing everyone first, they can divide work according to the strong points of each individual and finish faster and with less conflicts that way | Students working in group projects where they don't know each other |
+| 3 | Jeronimo needs to reunite with his group to see how they're doing with their tasks and/or assign new tasks | He asks everyone for their schedule | He wants to find a time where everyone is free and can meet up | Students trying to coordinate for group work |
+| 4 | Jeronimo wants to make an elaborate plan with friends, like a trip, where everyone has to contribute in some way | Each one agrees to take a responsability, like budget management, itinerary planning, etc. They also take turns on repetitive things they have to do, like paying for meals and transportation. If someone can't do it, they compensate for it in another equivalent way (like cleaning up after the group) | To avoid unforseen situations and avoid conflicts between the friend group | Group of friends, people organizing an event or activity |
 
 #### Interview 3 - Valeria Caro - Coordination between people/tasks
 
