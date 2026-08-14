@@ -436,7 +436,7 @@ Podcast
 
 <div align="center">
   <img
-    src="https://github.com/user-attachments/assets/cc06aa14-5bad-477c-9502-cc00b2152761"
+    src="https://github.com/user-attachments/assets/133b8f23-9d7c-4013-83b2-aa8d36a8536c"
     alt="Journey Map 2"
     width="100%"
   />
