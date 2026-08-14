@@ -87,6 +87,88 @@ Each group member conducted an interview on one of the different problems select
 
 ### Coordination between people/tasks - Valeria Caro
 
+*Part 1: Background*
+
+*Profile Questions*
+
+1. What is your name, and what is your major?
+    - Purpose: Understand the participant's academic background and provide context for their responses.
+
+2. How often do you have group assignments during a semester?
+    - Purpose: Understand how frequently the participant works in groups.
+
+
+*Part 2: Current Experience*
+
+*General Experience Questions*
+
+3. Tell me about the last time you had to complete a group assignment for a class. What was the process like from the moment the group was formed until you submitted the assignment?
+    - Purpose: Understand a recent real experience and how the group organized the work from beginning to end.
+
+4. How do you decide who is responsible for each part of the assignment?
+    - Purpose: Understand how responsibilities are divided among group members.
+
+5. How do you normally communicate during a group assignment?
+    - Purpose: Identify which messaging apps the participant uses during a group assignment.
+
+6. How do you keep track of what each group member still needs to do?
+    - Purpose: Understand how students track tasks, responsibilities, and progress.
+
+7. How do you manage important dates, meetings, or deadlines?
+    - Purpose: Understand how students organize deadlines, meetings, and other important dates.
+
+8. How do you share files, documents, or important information with each other?
+    - Purpose: Understand how students share and manage files and information.
+
+9. What part of organizing a group assignment do you find the most difficult or frustrating?
+    - Purpose: Identify the main problems, difficulties, or frustrations students experience.
+
+
+*Part 3: Tools and Problems*
+
+*Tool Usage Questions*
+
+10. What tools do you currently use to organize group assignments, and what do you use each one for?
+    - Purpose: Identify the tools students currently use and understand the role of each tool.
+
+11. What works well for you with those tools, and what do you find inconvenient or difficult?
+    - Purpose: Understand the strengths and limitations of the tools students currently use.
+
+*Problem Questions*
+
+12. What usually happens when someone in the group forgets a task or deadline, or does not complete their part?
+    - Purpose: Understand how groups handle forgotten, delayed, or incomplete responsibilities.
+
+13. What do you do when you need to find a decision, file, or piece of information that was mentioned earlier in the group?
+    - Purpose: Understand how students search for previously shared information.
+
+14. Have you ever lost important information among messages or across different applications? Tell me what happened.
+    - Purpose: Identify whether information gets lost between messages or applications and understand the consequences.
+
+
+*Part 4: Organization Needs*
+
+*Validation Questions*
+
+15. Based on what you have told me, would you say that having conversations, files, dates, and tasks spread across different tools makes it harder for the group to stay organized? Why?
+    - Purpose: Validate whether using multiple separate tools creates organization problems for students.
+
+16. If you could change one thing about the way your groups currently organize themselves, what would you change?
+    - Purpose: Identify the improvement students consider most important.
+
+17. How important would it be for you to easily turn something that comes up in a conversation into a task or reminder without having to switch applications? Why?
+    - Purpose: Evaluate how useful students would find a direct connection between conversations, tasks, and reminders.
+
+
+*Part 5: Ideal Experience and Closing*
+
+*Closing Questions*
+
+18. If you could design the ideal way to organize a university group assignment, how would it work?
+    - Purpose: Understand what students consider an ideal way to organize collaborative academic work without limiting them to a specific solution.
+
+19. Is there any problem related to group assignments that I have not asked you about but that you consider important?
+    - Purpose: Discover additional problems, needs, or experiences that were not covered by the previous questions.
 
 
 ### MarketPlace - Shaiel Jimenez & Diego Munevar
