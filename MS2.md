@@ -142,12 +142,7 @@ Each group member conducted an interview on one of the different problems select
 
 **Problem:** Coordination between people/tasks
 
-<div align="center">
-  <img
-    src="https://github.com/user-attachments/assets/133b8f23-9d7c-4013-83b2-aa8d36a8536c"
-    alt="Journey Map 2"
-  />
-</div>
+<img width="100%" alt="Journey Map 2" src="https://github.com/user-attachments/assets/5511dffd-ea06-4ccf-a0f6-bf973a70e404" />
 
 
 [Back to top](#ms2--design-thinking-process-practice)
