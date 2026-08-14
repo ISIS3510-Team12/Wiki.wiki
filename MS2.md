@@ -89,7 +89,7 @@ Each group member conducted an interview on one of the different problems select
 
 
 
-### MarketPlace - Shaiel Jimenez
+### MarketPlace - Shaiel Jimenez & Diego Munevar
 
 *Part 1: Introduction*
 
