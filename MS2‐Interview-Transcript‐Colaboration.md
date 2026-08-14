@@ -187,3 +187,91 @@
 . Thank you for having me
 
 ### Valeria Caro
+
+**Interviewer** - Valeria Caro
+
+**Respondent** - Wyo Hann Chu
+
+**Interviewer:** Well, then first, what is your name and what degree are you studying?
+
+**Participant:** Hello, my name is Wyo Hann Chu and I am now studying for a Master's in Systems Engineering.
+
+**Interviewer:** How often do you have group work during a semester?
+
+**Participant:** Several times, at least three or four times per semester.
+
+**Interviewer:** Well, tell me about the last time you had to do a group project for a class. How was the process from when the group was formed until the activities were turned in?
+
+**Participant:** Normally, it was like first in the class, seeing who is there, seeing if we could put together a group of people who were willing to do the work. After that, most of the coordination was all via WhatsApp—WhatsApp groups. We would send things there, send screenshots of "Bloque Neón" to see if we were missing anything, and basically, we did everything via WhatsApp.
+
+**Interviewer:** Okay. How do you decide who does each part of the work?
+
+**Participant:** Normally, I decided who did each part of the work. "You do this, I do this, I do this," assuming levels of difficulty so that it would be equitable with respect to the person's intellectual level.
+
+**Interviewer:** How do you normally communicate during teamwork?
+
+**Participant:** WhatsApp, purely WhatsApp, like "are you finished yet?" and honestly, it’s not efficient.
+
+**Interviewer:** How do you find out what each member has pending?
+
+**Participant:** It's very difficult, honestly. Not until the person tells me "I'm finished" or "I'm doing something." There isn't a good way to track it.
+
+**Interviewer:** And related to that, how do you handle dates and meetings?
+
+**Participant:** When there are two days or one day left to deliver, we see what's missing, and if there's a lot, we meet to do it. If someone already finished everything, then that’s it. But we didn't really organize them much.
+
+**Interviewer:** And how do you share files, documents, or important information for the activities?
+
+**Participant:** WhatsApp documents. We upload PDFs there or download them from "Bloque Neón."
+
+**Interviewer:** Well, what part of organizing group work do you find most frustrating—something that tires you out?
+
+**Participant:** It tires me, for example, not knowing if I'm stepping on someone else's toes, like being on the same task and wasting time on that. That is the most frustrating thing—if I'm doing something and they say, "No, I already did this, the idea was for you to do that."
+
+**Interviewer:** Do you have a concrete example in a subject where this happened to you?
+
+**Participant:** Yes. For example, in a course I told a classmate, "Don't touch the frontend, just change the style of your component." And he did the exact opposite. By trying to do more, he did less and broke the global CSS of the application. That was an experience—at 11:48 PM when we had to deliver at midnight.
+
+**Interviewer:** What tools do you currently use to organize group work, and what do you use each one for?
+
+**Participant:** At most, maybe OneDrive when making documents or reports, or GitHub if there are code deliverables where we use a git repository for everything.
+
+**Interviewer:** And when you have to organize tasks?
+
+**Participant:** Task planning... I don't know. I feel like it's just word of mouth; we haven't had a correct tool to do that.
+
+**Interviewer:** Of the tools you use, what do you find most uncomfortable? For example, with OneDrive or GitHub, what seems complex to use?
+
+**Participant:** From OneDrive, maybe the fact that people don't know how to not overwrite others' work or they delete things. From GitHub, maybe when people are incompetent and don't know how to handle merge conflicts.
+
+**Interviewer:** What usually happens when someone in the group misses a task, a date, or doesn't fulfill their part?
+
+**Participant:** We roast them. I won't kick them out of the group, but I'll do their part for them. That happens because otherwise, one ends up running at the last minute. They get a scolding.
+
+**Interviewer:** What do you do when you need to find a version of a file or information that was mentioned previously in the group?
+
+**Participant:** The WhatsApp search tool and seeing if by chance I remember what I named it. Since the file might just be called "documents.pdf," the probability of finding it is difficult.
+
+**Interviewer:** Have you ever lost important information between messages or different applications?
+
+**Participant:** Someone once deleted group messages for everyone, deleting an important message. Or when switching from project one to project two, they delete things they think won't be used again, and they get lost.
+
+**Interviewer:** According to what you've told me, would you say that having conversations, files, dates, and tasks distributed among different tools makes group organization difficult?
+
+**Participant:** Yes, of course. Not having it unified, where I can see the trace of everything and the status of things, makes the process of working in a group difficult.
+
+**Interviewer:** If you could change just one thing about the way your groups are currently organized, what would you change?
+
+**Participant:** The order or assignment of tasks. I feel that is one of the most important things; once assigned, one can manage things better.
+
+**Interviewer:** How important would it be for you to easily convert something that arises in a conversation into a task or reminder without having to switch applications?
+
+**Participant:** It would be very useful, very easy, and very good. It should be focused only on students, like the tasks and things you have.
+
+**Interviewer:** If you could design the ideal way to organize a university group project, how would it work?
+
+**Participant:** I would create a general task that can have subtasks. I can assign one or more people to a subtask. Those small tasks also have associated documents, links, or files. I would track them like that.
+
+**Interviewer:** Is there any problem related to group work that I haven't asked you about and that you consider important?
+
+**Participant:** I've seen that people don't ask for help because they don't know how to do something. Out of embarrassment, they don't ask, and then they say so at the last minute.
