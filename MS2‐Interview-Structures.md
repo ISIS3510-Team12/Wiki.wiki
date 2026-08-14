@@ -244,6 +244,105 @@
 
 ### Student Brigade - Cristian Ochoa
 
+*Part 1: Introduction*
+
+*Legal Question*
+
+1. "You have agreed for this interview to be recorded, is that correct?"
+   - Purpose: Confirm recording consent on record, in compliance with interview ethics/legal requirements.
+
+*Welcome and Introduction*
+
+2. "Hi, how are you? I'm Cristian, and today I'll be asking you about your experience with emergencies, safety, and the Uniandes Brigade on campus. Thanks for taking the time to speak with me."
+   - Purpose: Put the interviewee at ease and establish the interview's tone and purpose.
+
+*Background Information*
+
+3. "Could you tell me your name and your role at the university?"
+   - Purpose: Establish basic context about the interviewee before going deeper.
+
+*Part 2: WHO — Profile, Context, and Background*
+
+4. What is your main relationship with the university (undergraduate/graduate student, professor, administrative staff, contractor)?
+   - Purpose: Understand the interviewee's role on campus, since exposure to emergencies and familiarity with protocols may vary by role.
+
+5. What is your usual schedule on campus (daytime, nighttime, weekends)?
+   - Purpose: Understand how much time the interviewee spends on campus and under what conditions, to contextualize their likelihood of encountering an emergency and their familiarity with different spaces.
+
+*Part 3: WHAT — Concrete Actions and Scenarios*
+
+*Previous Experience and Knowledge*
+
+6. Have you ever witnessed or experienced an incident or emergency at Uniandes (health issue, harassment, theft, fall, small fire, etc.)? Describe exactly what happened.
+   - Purpose: Collect a real, concrete incident to use as a basis for the What-How-Why situation analysis, rather than a hypothetical one.
+
+7. If you saw someone faint in a hallway today, what would be the first thing you would do, step by step?
+   - Purpose: Understand the interviewee's default action sequence in a concrete emergency scenario, independent of any tool or app.
+
+8. Do you know where the nearest emergency phone or security contact point is to the classroom/space where you spend the most time?
+   - Purpose: Assess current awareness of existing emergency infrastructure and channels.
+
+9. Do you have the university's Emergency Line number (or the brigade's extension) saved in your phone contacts?
+   - Purpose: Measure how accessible emergency contact information actually is in practice, not just in theory.
+
+*Interaction with the Proposed Solution (App)*
+
+10. In a risk scenario, what type of information would you report through an app (text, photo, voice note, selecting a category button)?
+    - Purpose: Understand what reporting format feels most natural or feasible to the user under stress.
+
+11. What information do you think the app should send automatically to the brigade without you having to type it (e.g. GPS location/floor, personal data, emergency contact)?
+    - Purpose: Identify which data points users expect to be automated versus manually entered, informing the app's design priorities.
+
+12. If you are not the affected person but a witness, what actions would you take in the app to report someone else's situation?
+    - Purpose: Explore the third-party reporting flow, which may require different information or steps than a first-person report.
+
+*Part 4: HOW — Behavior, Body Language, and Emotions*
+
+*Emotional and Behavioral Reaction*
+
+13. When you face a panic or urgent situation, how do you react physically (freeze, act quickly, look for others, shout for help)?
+    - Purpose: Understand the interviewee's instinctive behavioral response, which affects how usable a solution needs to be under stress.
+
+14. On a scale of 1 to 5, how stressful or confusing would it be for you to search for a phone number or a help point during an emergency?
+    - Purpose: Quantify the cognitive/emotional load of the current process, to compare against a potential app-based solution.
+
+15. How does your behavior on campus change depending on whether you are alone or with others when a risky event occurs?
+    - Purpose: Explore whether social context changes the interviewee's willingness or ability to act or ask for help.
+
+*Evaluation of Current vs. Digital Channels*
+
+16. If you tried to ask for help right now, what would be the biggest obstacles or "friction points" you'd encounter on campus (e.g. no signal, not knowing which building you're in, no guards nearby)?
+    - Purpose: Surface concrete pain points in the existing emergency response process.
+
+17. If you report an emergency through an app and 3 minutes pass with no visible response, how would you react or what would you do next?
+    - Purpose: Understand trust and fallback behavior when a digital channel appears unresponsive, and whether the interviewee would abandon it for another method.
+
+*Part 5: WHY — Motivations, Beliefs, and Root Cause*
+
+18. Why would you prefer (or not prefer) to use a mobile app instead of calling by phone or physically looking for a guard?
+    - Purpose: Understand the underlying reasoning behind channel preference, beyond just stated behavior.
+
+19. Why do you think many students currently don't use or are unaware of the emergency protocols/phone numbers that exist at the university?
+    - Purpose: Identify the root cause of low adoption — whether it's a lack of information, trust, accessibility, or habit — to guide where the solution should focus.
+
+*Part 6: Closing*
+
+*Additional Reflections*
+
+20. Is there anything about what we talked about that you'd like to add — something we didn't cover?
+    - Purpose: Give the interviewee space to surface additional pains or experiences not captured by the structured questions.
+
+21. Thinking back on the experiences you shared, is there anything you wish had gone differently?
+    - Purpose: Identify concrete improvement opportunities directly from the interviewee's own retrospective judgment.
+
+*Thank You and Next Steps*
+
+22. "Thank you so much for your time and your answers — they'll be very valuable in shaping our project."
+    - Purpose: Close the interview respectfully and reinforce the value of their contribution.
+
+23. "Would it be alright if we reached out again in the future, in case we have follow-up questions as the project develops?"
+    - Purpose: Secure consent for potential future contact/validation interviews.
+
 ### Campus interactive map - Victoria González Ch
 
 *Part 1: Background*
