@@ -350,14 +350,14 @@ Podcast
 
 ## Individual Interview Evidence
 
-| Interviewer | Audio File |
-| --- |---|
-| Diego Munevar  | [Marketplace](https://uniandes-my.sharepoint.com/:u:/g/personal/d_munevar_uniandes_edu_co/IQBTHU_Yn8r6SbHwVC44WT-yAWjD3bPLhJ8L6nJ4wiO1iro?e=Rg4pWv)|
-| Manuela Lovera  | [Coordination between people/tasks](https://uniandes-my.sharepoint.com/:u:/g/personal/v_caro_uniandes_edu_co/IQDdQAgtAPuuS5ugJn6rPUvJAehyM5kQX78aDJs38NNksNM?e=5xiE6O) |
-| Valeria Caro  | [Coordination between people/tasks](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQDRPNkT3Y7FR5u71qQtUWnzAa2gV7JlqWOOFdujR4urVow?e=7NJAe9) |
-| Shaiel Jimenez |  |
-| Cristian Ochoa |  |
-| Victoria González Ch  | [Campus interactive app](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQCbG-5KTLOaSJ3kU7-lwGdvAaXT-quAmUhFLkqW4PB513g?e=yGbFgz) |
+| Interviewer | Audio File | Transcript |
+| --- | --- | --- |
+| Diego Munevar | [Marketplace](https://uniandes-my.sharepoint.com/:u:/g/personal/d_munevar_uniandes_edu_co/IQBTHU_Yn8r6SbHwVC44WT-yAWjD3bPLhJ8L6nJ4wiO1iro?e=Rg4pWv) | [Transcript](https://github.com/ISIS3510-Team12/Wiki/wiki/MS2%E2%80%90Interview-Transcript%E2%80%90Marketplace#diego-mun%C3%A9var) |
+| Manuela Lovera | [Coordination between people/tasks](https://uniandes-my.sharepoint.com/:u:/g/personal/v_caro_uniandes_edu_co/IQDdQAgtAPuuS5ugJn6rPUvJAehyM5kQX78aDJs38NNksNM?e=5xiE6O) | — |
+| Valeria Caro | [Coordination between people/tasks](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQDRPNkT3Y7FR5u71qQtUWnzAa2gV7JlqWOOFdujR4urVow?e=7NJAe9) | — |
+| Shaiel Jimenez | — | — |
+| Cristian Ochoa | — | — |
+| Victoria González Ch | [Campus interactive app](https://uniandes-my.sharepoint.com/:v:/g/personal/v_caro_uniandes_edu_co/IQCbG-5KTLOaSJ3kU7-lwGdvAaXT-quAmUhFLkqW4PB513g?e=yGbFgz) | — |
 
 
 [Back to top](#ms2--design-thinking-process-practice)
