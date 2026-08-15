@@ -150,10 +150,11 @@ Each group member conducted an interview on one of the different problems select
 ---
 
 ## Brainstorming Process
-[Description of the process: meeting, voting, idea grouping]
 
-- Problem poll/vote: After the interview process was done, and the findings and conclusions were shared, we as a group did a poll to decide the problematic we will be trying to solve during the semester, choosing Coordination between people/tasks.
-<img width="221" height="206" alt="image" src="https://github.com/user-attachments/assets/b7d16d59-8710-48e7-9086-0040a5551e92" />
+- Problem poll/vote: 
+After the interview process was done, and the findings and conclusions were shared, we as a group did a poll to decide the problematic we will be trying to solve during the semester, choosing Coordination between people/tasks.
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b7d16d59-8710-48e7-9086-0040a5551e92" />
 
 - Brainstorming session:
 During the Friday, August 14th class, we conducted a brainstorming session divided into two stages. First, we had a diverging session, where we explored different problems and ideas and discussed why we liked or disliked each of them. During this stage, we also took into account our own personal experiences with group work and coordination as a way to empathize with our users and better understand their possible needs and frustrations. We then moved into a converging session, where we used the findings from our interviews, together with our own experiences, to start developing ideas that directly addressed the problems identified by users. For example, one of the ideas that emerged was creating a way for teammates to get to know each other before actually starting to work together, helping them understand each other's skills, interests, and working styles.
