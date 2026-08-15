@@ -155,9 +155,18 @@ Each group member conducted an interview on one of the different problems select
 - Problem poll/vote: After the interview process was done, and the findings and conclusions were shared, we as a group did a poll to decide the problematic we will be trying to solve during the semester, choosing Coordination between people/tasks.
 <img width="221" height="206" alt="image" src="https://github.com/user-attachments/assets/b7d16d59-8710-48e7-9086-0040a5551e92" />
 
-- Brainstorming session (image/link)
-- Grouping by theme (image/link)
+- Brainstorming session:
+During the Friday, August 14th class, we conducted a brainstorming session divided into two stages. First, we had a diverging session, where we explored different problems and ideas and discussed why we liked or disliked each of them. During this stage, we also took into account our own personal experiences with group work and coordination as a way to empathize with our users and better understand their possible needs and frustrations. We then moved into a converging session, where we used the findings from our interviews, together with our own experiences, to start developing ideas that directly addressed the problems identified by users. For example, one of the ideas that emerged was creating a way for teammates to get to know each other before actually starting to work together, helping them understand each other's skills, interests, and working styles.
+
+Following, here's the final result from the session:
+
+<img width="100%" alt="Brainstorm" src="https://github.com/user-attachments/assets/f172861d-5e85-43f3-8903-c0be2db037bc" />
+
 - Conclusions on priority ideas vs. nice-to-haves
+
+After reviewing the ideas generated during our brainstorming session, we separated them into priority ideas and nice-to-have features. We prioritized ideas that directly addressed the coordination problems identified during the interviews, especially those related to organizing tasks, distributing responsibilities, communicating with teammates, and coordinating schedules. These features were considered essential because they respond to concrete needs expressed by our users.
+
+On the other hand, ideas such as gamification, customization, team icebreakers,leaderboards, and task roulettes were considered nice-to-haves. Although these features could make the app more engaging and enjoyable, they are not essential to solving the main problem. We therefore decided that the core of our solution should focus on making coordination between people and tasks easier, while the more experimental and motivational features could be explored later if time and resources allow.
 
 [Back to top](#ms2--design-thinking-process-practice)
 
