@@ -174,10 +174,9 @@ On the other hand, ideas such as gamification, customization, team icebreakers,l
 ---
 
 ## Prototype
-[Description of the developed prototype and tools used]
+For the creation of the low-fidelity prototype, we evaluated the needs mentioned by our interviewees and used these insights to guide the main features and structure of the prototype. We used [Stitch](https://stitch.withgoogle.com) to quickly visualize and iterate on different interface ideas, allowing us to turn the needs identified during the interviews into a tangible prototype.
 
-- Prototype Link (Figma)
-- Prototype Video Link
-- Session/meeting image
+- [Prototype Link](https://www.figma.com/proto/8y7Pxhq0SZU1SyA5ajtnW8/Moviles?node-id=0-1&p=f&t=9F1eUOgme8qwudzC-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=7%3A395)
+- [Prototype Video Link](https://youtu.be/tMA50mNhZBo)
 
 [Back to top](#ms2--design-thinking-process-practice)
