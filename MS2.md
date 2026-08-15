@@ -161,7 +161,7 @@ During the Friday, August 14th class, we conducted a brainstorming session divid
 
 Following, here's the final result from the session:
 
-<img width="100%" alt="Brainstorm" src="https://github.com/user-attachments/assets/f172861d-5e85-43f3-8903-c0be2db037bc" />
+<img width="30%" alt="Brainstorm" src="https://github.com/user-attachments/assets/f172861d-5e85-43f3-8903-c0be2db037bc" />
 
 - Conclusions on priority ideas vs. nice-to-haves
 
