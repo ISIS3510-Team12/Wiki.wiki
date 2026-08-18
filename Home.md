@@ -13,3 +13,6 @@
 | [MS3](MS3) |  Defining a solution: problem, solution, empathy maps, and persona | August 22nd, 2026 — 5:00 AM |
 
 ---
+
+## Resources
+[Resources](Resources)
