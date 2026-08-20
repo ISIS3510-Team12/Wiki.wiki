@@ -30,10 +30,15 @@
 ### Brainstorming Method
 During one of our meetings, we gathered to look at our Journey maps we did in [MS2](TODO: LINK) and see potential features our uses would like in their app. In that sense, we used the two first steps in the Design Thinking Framework to brainstorm our fetures. We started off by empathizing with our personas and the diffculties they might encounter on their daily basis. After that we defined possible problems they could have and with that, we thought of ways to design around it.
 
+### Evidence
+
 Here's the result of our brainstorming process.
 
 <img width="100%" alt="Smart Features Brainstorming" src="https://github.com/user-attachments/assets/22a492ba-443f-49b0-ab80-831403e572fc" />
-### Evidence
+
+Our meeting was done via Zoom and we had all of the group members present.
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c5a3891d-59fb-4c74-9231-d84eaf270528" />
 
 ---
 
