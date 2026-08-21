@@ -95,7 +95,8 @@ Our meeting was done via Zoom and we had all of the group members present.
 
 [Persona Description]
 
-<img width="100%" alt="Persona 3" src="https://github.com/user-attachments/assets/7c00deee-1cb5-4f4c-863d-6ff779d70512" />
+
+<img width="100%" alt="Persona 3" src="https://github.com/user-attachments/assets/25d693aa-203c-4856-8337-4b0ce4a630bb" />
 
 ---
 
