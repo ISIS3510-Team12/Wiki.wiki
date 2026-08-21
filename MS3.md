@@ -2,7 +2,7 @@
 
 ## Useful Links:
 - Empathy Maps: https://canva.link/fk4nokye8fcojse
-- Personas: https://canva.link/ek6yqfp92yc4slz
+- Personas: https://canva.link/msy999smi8y1o70
 
 ## Introduction
 
