@@ -61,9 +61,27 @@ Our meeting was done via Zoom and we had all of the group members present.
 
 ### Problem Description
 
+The problem we chose was coordination between people and tasks, something most of us have experienced during group projects at Uni. From our interviews with Jeronimo and Chu, we found that students often have trouble keeping track of who is responsible for each task. Most groups use WhatsApp to ask who is doing what, but this can become confusing as the project gets bigger.
+
+Since there is no clear place to assign tasks and track progress, important information can easily get lost. People might do the same task twice, forget what they were supposed to do, or have trouble finding files that are spread across platforms like OneDrive, GitHub, and WhatsApp.
+
+There is also a personal side to the problem. Some students do not feel comfortable saying they are falling behind, so they wait until the deadline is very close. This can leave other group members with extra work. While there are many collaboration apps available, most of them feel too complicated for simple student projects. We wanted to create something simpler and more focused on how students actually work.
+
 ### Selection Process
 
-#### Convergence and Divergence Strategy
+We started with four possible problems, which were Coordination between people/tasks, Campus interactive map, Marketplace, and Student Brigade. Each member of the group interviewed someone about one of these problems. When we met again, we shared what we had learned so everyone could understand the different problems.
+
+After discussing the interviews, we used a simple group poll to choose which problem we wanted to work on. Coordination between people/tasks won clearly. It also made sense because everyone in the group had experienced problems with group projects before, so we could easily relate to the situation and understand why it was important.
+
+Here's the evidence of the group poll:
+
+<img width="442" height="412" alt="image" src="https://github.com/user-attachments/assets/74742cf6-4be8-4ce9-89a1-08bb6fee523f" />
+
+### Convergence and Divergence Strategy
+
+Our process started by exploring four different problems and collecting information through interviews. This was the divergence stage, since we wanted to consider different possibilities before making a decision. The interviews helped us base our ideas on real experiences instead of only our own assumptions.
+
+After comparing the information, we moved into the convergence stage. We looked at which problems appeared most often in the interviews and which ones we had also experienced ourselves. Coordination between people/tasks stood out in both areas, making it the most natural choice for the team.
 
 ---
 
