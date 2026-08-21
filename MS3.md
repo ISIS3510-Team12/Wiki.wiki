@@ -81,15 +81,21 @@ Our meeting was done via Zoom and we had all of the group members present.
 
 ### Persona 1 – [Persona Name]
 
+[Persona Description]
+
 ![Persona 1](IMAGE_URL)
 
 ### Persona 2 – [Persona Name]
 
+[Persona Description]
+
 ![Persona 2](IMAGE_URL)
 
-### Persona 3 – [Persona Name]
+### Persona 3 – [Ernesto Pérez]
 
-![Persona 3](IMAGE_URL)
+[Persona Description]
+
+<img width="100%" alt="Persona 3" src="https://github.com/user-attachments/assets/7c00deee-1cb5-4f4c-863d-6ff779d70512" />
 
 ---
 
