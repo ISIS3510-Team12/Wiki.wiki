@@ -102,7 +102,8 @@ After comparing the information, we moved into the convergence stage. We looked 
 
 ### Empathy Map 4
 
-![Empathy Map 4](IMAGE_URL)
+<img width="100%" alt="Empathy Map 4" src="https://github.com/user-attachments/assets/9b84ed7e-9618-4a17-8d09-0734b701e039" />
+
 
 ### Empathy Map 5
 <img width="100%" alt="Empathy Map 5" src="https://github.com/user-attachments/assets/169ded5c-9f5c-4b96-8187-cdb95ab0c7c8" />
