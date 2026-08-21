@@ -37,11 +37,19 @@
 ### Brainstorming Method
 During one of our meetings, we gathered to look at our Journey maps we did in [MS2](TODO: LINK) and see potential features our uses would like in their app. In that sense, we used the two first steps in the Design Thinking Framework to brainstorm our fetures. We started off by empathizing with our personas and the diffculties they might encounter on their daily basis. After that we defined possible problems they could have and with that, we thought of ways to design around it.
 
+Then, after reviewing the results of this first brainstorming session, we compared our ideas against the definition of a "smart" feature given in the course. Most of the ideas we had generated, like geolocation-triggered sessions, date-based reminders, and camera-based evidence collection, did not actually meet that definition. They reacted to a fixed condition, such as a location, a date, or a button press, instead of learning from data over time. The app was responding to the user's current situation, but it wasn't using accumulated data to predict behavior, adapt to individual patterns, or make a decision for the user. In other words, our ideas were more context-aware than smart.
+
+With this in mind, we went back to our original sticky notes and discarded the ones that were only context-aware. We then discussed and selected the features below.
+
 ### Evidence
 
-Here's the result of our brainstorming process.
+Here's the result of our first brainstorming process.
 
 <img width="100%" alt="Smart Features Brainstorming" src="https://github.com/user-attachments/assets/22a492ba-443f-49b0-ab80-831403e572fc" />
+
+Then, after realizing our first ideas proposed were not truly "smart" features, we rethought them and this is the result from it:
+
+<img width="100%" alt="Smart Features Brainstorming" src="https://github.com/user-attachments/assets/faff1b79-7794-491a-84e5-08cb12026e40" />
 
 Our meeting was done via Zoom and we had all of the group members present.
 
