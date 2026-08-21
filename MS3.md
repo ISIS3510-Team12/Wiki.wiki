@@ -10,7 +10,6 @@
 
 ## Table of Contents
 
-- [Introduction](#introduction)
 - [Brainstorming](#brainstorming)
   - [Brainstorming method](#brainstorming-method)
   - [Evidence](#evidence)
@@ -20,7 +19,15 @@
     - [Convergence and Divergence strategy](#convergence-and-divergence-strategy)
   - [Selected Idea](#selected-idea)
 - [Empathy Maps](#empathy-maps)
+  - [Empathy Map 1](#empathy-map-1)
+  - [Empathy Map 2](#empathy-map-2)
+  - [Empathy Map 3](#empathy-map-3)
+  - [Empathy Map 4](#empathy-map-4)
+  - [Empathy Map 5](#empathy-map-5)
 - [Personas](#personas)
+  - [Persona 1](#persona-1)
+  - [Persona 2](#persona-2)
+  - [Persona 3](#persona-3)
 - [Solution](#solution)
 
 ---
@@ -54,23 +61,23 @@ Our meeting was done via Zoom and we had all of the group members present.
 
 ## Empathy Maps
 
-### Empathy Map 1 – [Prospective User]
+### Empathy Map 1
 
 ![Empathy Map 1](IMAGE_URL)
 
-### Empathy Map 2 – [Prospective User]
+### Empathy Map 2
 
 ![Empathy Map 2](IMAGE_URL)
 
-### Empathy Map 3 – [Prospective User]
+### Empathy Map 3
 
 ![Empathy Map 3](IMAGE_URL)
 
-### Empathy Map 4 – [Prospective User]
+### Empathy Map 4
 
 ![Empathy Map 4](IMAGE_URL)
 
-### Empathy Map 5 – [Prospective User]
+### Empathy Map 5
 
 ![Empathy Map 5](IMAGE_URL)
 
@@ -79,21 +86,21 @@ Our meeting was done via Zoom and we had all of the group members present.
 
 ## Personas
 
-### Persona 1 – [Persona Name]
+### Persona 1
 
 [Persona Description]
 
 ![Persona 1](IMAGE_URL)
 
-### Persona 2 – [Persona Name]
+### Persona 2
 
 [Persona Description]
 
 ![Persona 2](IMAGE_URL)
 
-### Persona 3 – Ernesto Pérez
+### Persona 3
 
-[Persona Description]
+Ernesto Pérez is an **Industrial Engineering student from Bogotá** who is helpful and independent. He likes staying organized and supporting his classmates, but group projects become difficult when responsibilities and progress are unclear. After experiencing poorly organized teamwork in his first semester, he now prefers clear coordination that helps everyone know what to do without constant reminders.
 
 <img width="100%" alt="Persona 3" src="https://github.com/user-attachments/assets/1679768f-2746-41da-98c6-80e671852875" />
 
