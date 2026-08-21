@@ -71,7 +71,8 @@ Our meeting was done via Zoom and we had all of the group members present.
 
 ### Empathy Map 3
 
-![Empathy Map 3](IMAGE_URL)
+<img width="100%" alt="Empathy Map 3" src="https://github.com/user-attachments/assets/362c5b11-172d-470b-b15e-69fbb38fc716" />
+
 
 ### Empathy Map 4
 
@@ -96,11 +97,12 @@ Our meeting was done via Zoom and we had all of the group members present.
 
 ### Persona 2
 
-#### Persona name
+#### Catalina Ramírez
 
-[Persona Description]
+Catalina Ramírez is an **Business Administration student from Bogotá** who, although she’s naturally organized, often feels overwhelmed in practice. She’s good with everyday apps and manages to balance her responsibilities when tasks are well-distributed, but she struggles greatly when multiple deadlines pile up at the same time. After repeatedly finding herself working under pressure during group projects, she is now looking for simple, low-effort ways to see what she has pending before it becomes overwhelming.
 
-![Persona 2](IMAGE_URL)
+<img width="100%" alt="Persona 2" src="https://github.com/user-attachments/assets/fdc7497e-7437-4b30-a994-3fe0d0cd581f" />
+
 
 ### Persona 3
 
