@@ -78,9 +78,8 @@ Our meeting was done via Zoom and we had all of the group members present.
 ![Empathy Map 4](IMAGE_URL)
 
 ### Empathy Map 5
-
-![Empathy Map 5](IMAGE_URL)
-
+![Empathy Map 5]
+<img width="100%" alt="Empathy Map 5" src="https://github.com/user-attachments/assets/169ded5c-9f5c-4b96-8187-cdb95ab0c7c8" />
 
 ---
 
