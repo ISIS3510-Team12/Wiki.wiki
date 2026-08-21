@@ -91,7 +91,7 @@ Our meeting was done via Zoom and we had all of the group members present.
 
 ![Persona 2](IMAGE_URL)
 
-### Persona 3 – [Ernesto Pérez]
+### Persona 3 – Ernesto Pérez
 
 [Persona Description]
 
