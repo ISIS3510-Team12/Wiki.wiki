@@ -88,17 +88,23 @@ Our meeting was done via Zoom and we had all of the group members present.
 
 ### Persona 1
 
+#### Persona name
+
 [Persona Description]
 
 ![Persona 1](IMAGE_URL)
 
 ### Persona 2
 
+#### Persona name
+
 [Persona Description]
 
 ![Persona 2](IMAGE_URL)
 
 ### Persona 3
+
+#### Ernesto Pérez
 
 Ernesto Pérez is an **Industrial Engineering student from Bogotá** who is helpful and independent. He likes staying organized and supporting his classmates, but group projects become difficult when responsibilities and progress are unclear. After experiencing poorly organized teamwork in his first semester, he now prefers clear coordination that helps everyone know what to do without constant reminders.
 
