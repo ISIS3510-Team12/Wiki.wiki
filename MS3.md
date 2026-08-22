@@ -89,7 +89,7 @@ After comparing the information, we moved into the convergence stage. We looked 
 
 ### Empathy Map 1
 
-![Empathy Map 1](IMAGE_URL)
+<img width="100%" alt="Empathy Map 1" src="https://github.com/user-attachments/assets/71c36c28-b4ee-4ad6-83db-bcb99baf8036" />
 
 ### Empathy Map 2
 
@@ -99,16 +99,16 @@ After comparing the information, we moved into the convergence stage. We looked 
 
 <img width="100%" alt="Empathy Map 3" src="https://github.com/user-attachments/assets/362c5b11-172d-470b-b15e-69fbb38fc716" />
 
-
 ### Empathy Map 4
 
 <img width="100%" alt="Empathy Map 4" src="https://github.com/user-attachments/assets/9b84ed7e-9618-4a17-8d09-0734b701e039" />
 
-
 ### Empathy Map 5
+
 <img width="100%" alt="Empathy Map 5" src="https://github.com/user-attachments/assets/169ded5c-9f5c-4b96-8187-cdb95ab0c7c8" />
 
 ### Empathy Map 6
+
 <img width="100%" alt="Plantilla" src="https://github.com/user-attachments/assets/07fefb34-72c0-4d39-92a9-49c31a781a64" />
 ---
 
@@ -116,17 +116,17 @@ After comparing the information, we moved into the convergence stage. We looked 
 
 ### Persona 1
 
-#### Persona name
+#### Andrés Gómez
 
-[Persona Description]
+Andrés Gómez is a Systems Engineering student from Bogotá who is independent and efficiency oriented. He is comfortable managing his own responsibilities and prefers to solve problems on his own rather than constantly coordinating with his group. After repeatedly having to cover for classmates who fell behind, he is now looking for a simple way to trust that the group is making progress without the need for constant messages or follow-ups.
 
-![Persona 1](IMAGE_URL)
+<img width="100%" alt="Persona 1" src="https://github.com/user-attachments/assets/d4040fc1-4a0a-461d-889d-6540010571af" />
 
 ### Persona 2
 
 #### Catalina Ramírez
 
-Catalina Ramírez is an **Business Administration student from Bogotá** who, although she’s naturally organized, often feels overwhelmed in practice. She’s good with everyday apps and manages to balance her responsibilities when tasks are well-distributed, but she struggles greatly when multiple deadlines pile up at the same time. After repeatedly finding herself working under pressure during group projects, she is now looking for simple, low-effort ways to see what she has pending before it becomes overwhelming.
+Catalina Ramírez is an Business Administration student from Bogotá who, although she’s naturally organized, often feels overwhelmed in practice. She’s good with everyday apps and manages to balance her responsibilities when tasks are well-distributed, but she struggles greatly when multiple deadlines pile up at the same time. After repeatedly finding herself working under pressure during group projects, she is now looking for simple, low-effort ways to see what she has pending before it becomes overwhelming.
 
 <img width="100%" alt="Persona 2" src="https://github.com/user-attachments/assets/fdc7497e-7437-4b30-a994-3fe0d0cd581f" />
 
@@ -135,7 +135,7 @@ Catalina Ramírez is an **Business Administration student from Bogotá** who, al
 
 #### Ernesto Pérez
 
-Ernesto Pérez is an **Industrial Engineering student from Bogotá** who is helpful and independent. He likes staying organized and supporting his classmates, but group projects become difficult when responsibilities and progress are unclear. After experiencing poorly organized teamwork in his first semester, he now prefers clear coordination that helps everyone know what to do without constant reminders.
+Ernesto Pérez is an Industrial Engineering student from Bogotá who is helpful and independent. He likes staying organized and supporting his classmates, but group projects become difficult when responsibilities and progress are unclear. After experiencing poorly organized teamwork in his first semester, he now prefers clear coordination that helps everyone know what to do without constant reminders.
 
 <img width="100%" alt="Persona 3" src="https://github.com/user-attachments/assets/1679768f-2746-41da-98c6-80e671852875" />
 
