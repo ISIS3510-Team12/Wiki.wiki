@@ -33,7 +33,7 @@
 ---
 
 ## Brainstorming
-
+#### Done by: Everyone
 ### Brainstorming Method
 During one of our meetings, we gathered to look at our Journey maps we did in [MS2](TODO: LINK) and see potential features our uses would like in their app. In that sense, we used the two first steps in the Design Thinking Framework to brainstorm our fetures. We started off by empathizing with our personas and the diffculties they might encounter on their daily basis. After that we defined possible problems they could have and with that, we thought of ways to design around it.
 
@@ -58,7 +58,7 @@ Our meeting was done via Zoom and we had all of the group members present.
 ---
 
 ## Problem and Solution Selection
-
+#### Done by: Everyone
 ### Problem Description
 
 The problem we chose was coordination between people and tasks, something most of us have experienced during group projects at Uni. From our interviews with Jeronimo and Chu, we found that students often have trouble keeping track of who is responsible for each task. Most groups use WhatsApp to ask who is doing what, but this can become confusing as the project gets bigger.
@@ -87,28 +87,29 @@ After comparing the information, we moved into the convergence stage. We looked 
 
 ## Empathy Maps
 
-### Empathy Map 1
 
+### Empathy Map 1
+#### Done by: Manuela Lovera
 <img width="100%" alt="Empathy Map 1" src="https://github.com/user-attachments/assets/71c36c28-b4ee-4ad6-83db-bcb99baf8036" />
 
 ### Empathy Map 2
-
+#### Done by: Diego Munévar
 <img width="100%" alt="Empathy Map 2" src="https://github.com/user-attachments/assets/6b28c728-c1a0-43e2-ba91-1654dcc2f5df" />
 
 ### Empathy Map 3
-
+#### Done by: Cristian Ochoa
 <img width="100%" alt="Empathy Map 3" src="https://github.com/user-attachments/assets/362c5b11-172d-470b-b15e-69fbb38fc716" />
 
 ### Empathy Map 4
-
+#### Done by: Victoria González
 <img width="100%" alt="Empathy Map 4" src="https://github.com/user-attachments/assets/9b84ed7e-9618-4a17-8d09-0734b701e039" />
 
 ### Empathy Map 5
-
+#### Done by: Shaiel Jiménez
 <img width="100%" alt="Empathy Map 5" src="https://github.com/user-attachments/assets/169ded5c-9f5c-4b96-8187-cdb95ab0c7c8" />
 
 ### Empathy Map 6
-
+#### Done by: Valeria Caro
 <img width="100%" alt="Plantilla" src="https://github.com/user-attachments/assets/07fefb34-72c0-4d39-92a9-49c31a781a64" />
 
 ## Personas
@@ -116,13 +117,13 @@ After comparing the information, we moved into the convergence stage. We looked 
 ### Persona 1
 
 #### Andrés Gómez
-
+#### Done by: Victoria González & Shaiel Jiménez
 Andrés Gómez is a Systems Engineering student from Bogotá who is independent and efficiency oriented. He is comfortable managing his own responsibilities and prefers to solve problems on his own rather than constantly coordinating with his group. After repeatedly having to cover for classmates who fell behind, he is now looking for a simple way to trust that the group is making progress without the need for constant messages or follow-ups.
 
 <img width="100%" alt="Persona 1" src="https://github.com/user-attachments/assets/d4040fc1-4a0a-461d-889d-6540010571af" />
 
 ### Persona 2
-
+#### Done by: Cristian Ochoa & Manuela Lovera
 #### Catalina Ramírez
 
 Catalina Ramírez is an Business Administration student from Bogotá who, although she’s naturally organized, often feels overwhelmed in practice. She’s good with everyday apps and manages to balance her responsibilities when tasks are well-distributed, but she struggles greatly when multiple deadlines pile up at the same time. After repeatedly finding herself working under pressure during group projects, she is now looking for simple, low-effort ways to see what she has pending before it becomes overwhelming.
@@ -131,7 +132,7 @@ Catalina Ramírez is an Business Administration student from Bogotá who, althou
 
 
 ### Persona 3
-
+#### Done by: Valeria Caro & Diego Munévar
 #### Ernesto Pérez
 
 Ernesto Pérez is an Industrial Engineering student from Bogotá who is helpful and independent. He likes staying organized and supporting his classmates, but group projects become difficult when responsibilities and progress are unclear. After experiencing poorly organized teamwork in his first semester, he now prefers clear coordination that helps everyone know what to do without constant reminders.
@@ -141,7 +142,7 @@ Ernesto Pérez is an Industrial Engineering student from Bogotá who is helpful 
 ---
 
 ## Solution
-
+#### Done by: Everyone
 Our proposed solution is a smart task coordination platform designed for university students mainly focusing on those working on group projects, but also attending the needs of individual work. The platform would provide a single place where students can organize tasks, assign responsibilities, monitor progress, and keep track of deadlines, reducing the need to rely on scattered WhatsApp, slack, teams, email, conversations and other platforms.
 
 The main difference from a traditional task-management application is that the system would learn from the user's previous activity and the group's progress. Based on information such as task difficulty, estimated completion time, previous performance, deadlines, available time, and completed tasks, the system could help students decide which tasks should receive attention first. It could also identify patterns in how the student works and use them to provide personalized recommendations and estimates.
