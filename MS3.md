@@ -3,7 +3,7 @@
 ## Useful Links:
 - Empathy Maps: https://canva.link/fk4nokye8fcojse
 - Personas: https://canva.link/msy999smi8y1o70
-
+- Kanban Board: https://github.com/orgs/ISIS3510-Team12/projects/4/views/1
 ## Introduction
 
 ---
