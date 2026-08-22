@@ -110,7 +110,6 @@ After comparing the information, we moved into the convergence stage. We looked 
 ### Empathy Map 6
 
 <img width="100%" alt="Plantilla" src="https://github.com/user-attachments/assets/07fefb34-72c0-4d39-92a9-49c31a781a64" />
----
 
 ## Personas
 
