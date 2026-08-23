@@ -8,8 +8,7 @@
 
 ## Table of Contents
 
-- [Problem Description](#problem-description)
-- [Proposed Solution](#proposed-solution)
+- [Problem and Proposed Solution](#problem-and-proposed-solution)
 - [Analytics Persona](#analytics-persona)
 - [Problems-Alternatives-Solutions (PAS)](#problems-alternatives-solutions-pas)
 - [Context Canvas](#context-canvas)
@@ -23,13 +22,7 @@
 
 ---
 
-## Problem Description
-
-**Done by:** 
-
----
-
-## Proposed Solution
+## Problem and Proposed Solution
 
 **Done by:** 
 
