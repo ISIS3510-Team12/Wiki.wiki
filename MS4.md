@@ -4,6 +4,7 @@
 - Analytic Persona: https://canva.link/9brnun9thhqf786
 - Context Canvas: https://canva.link/riak5ytdvpb5lxr
 - VD Map: https://canva.link/x8ifs84l9cv0oaf
+- Kanban Board: https://github.com/orgs/ISIS3510-Team12/projects/4/views/1
 
 ## Table of Contents
 
