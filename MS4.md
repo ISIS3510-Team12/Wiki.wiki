@@ -1,5 +1,10 @@
 # MS4 - Integrating Analytics
 
+## Useful Links:
+- Analytic Persona: https://canva.link/9brnun9thhqf786
+- Context Canvas: https://canva.link/riak5ytdvpb5lxr
+- VD Map: https://canva.link/x8ifs84l9cv0oaf
+
 ## Table of Contents
 
 - [Problem Description](#problem-description)
