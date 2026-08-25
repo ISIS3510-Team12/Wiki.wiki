@@ -26,8 +26,6 @@
   >
   > Before upgrading, make sure the project and all plugins are compatible.
   >
-  > To avoid this migration for now, use **Flutter 3.41 or below**.
-  >
   > See: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers
 
 ### Tools
