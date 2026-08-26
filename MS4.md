@@ -36,26 +36,20 @@
 
 ## Problems-Alternatives-Solutions (PAS)
 
-**Done by:** 
-
-| # | Problem | Alternative | Solution |
-|---|---|---|---|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
-| 4 |  |  |  |
-| 5 |  |  |  |
-| 6 |  |  |  |
-| 7 |  |  |  |
-| 8 |  |  |  |
-| 9 |  |  |  |
-| 10 |  |  |  |
-| 11 |  |  |  |
-| 12 |  |  |  |
-
----
-
-## Context Canvas
+| #  | Problem | Alternative | Solution | Done by |
+| -- | ------- | ----------- | -------- | ------- |
+| 1  | When responsibilities are agreed verbally or through chat, they are easily misunderstood, so group members end up doing overlapping work without realizing it.|Students coordinate who does what through messages with tools like WhatsApp|A shared place where every task has an explicit owner, status, deadline, giving the whole group one place to see who is doing what at any moment.|Diego         |
+| 2  |Students are bad at estimating how long their tasks will actually take, so deadlines get planned with guessing.|People estimate by eye and plan with generic tools like Google Calendar, Notion, or Excel sheets |Use past activity data to suggest a realistic duration per task and warn the group if there's a risk of not completing it|Diego|
+| 3  |         |             |          |         |
+| 4  |         |             |          |         |
+| 5  |         |             |          |         |
+| 6  |         |             |          |         |
+| 7  |         |             |          |         |
+| 8  |         |             |          |         |
+| 9  |         |             |          |         |
+| 10 |         |             |          |         |
+| 11 |         |             |          |         |
+| 12 |         |             |          |         |
 
 **Done by:** 
 
