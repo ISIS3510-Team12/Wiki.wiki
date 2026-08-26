@@ -88,9 +88,9 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Diego and Manuela** 
 
-1. 
+1. How many days have passed since the user recorded their progress on their tasks on the app?
 
-2. 
+2. From the tasks registered by the user, how many of them has the user actually marked as completed on the app?
 
 3. 
 
