@@ -45,7 +45,7 @@ In this way the solution addresses the main problem of coordination between peop
 
 ## Analytics Persona
 
-**Done by:** 
+**Done by: Everyone** 
 
 ---
 
@@ -66,21 +66,27 @@ In this way the solution addresses the main problem of coordination between peop
 | 11 |         |             |          |         |
 | 12 |         |             |          |         |
 
-**Done by:** 
+---
+
+## Context Canvas
+
+**Done by: Everyone** 
 
 ---
 
 ## Business Questions
 
-**Done by:** 
-
 ### Type 1 Questions
+
+**Done by: Victoria** 
 
 1. 
 
 ---
 
 ### Type 2 Questions
+
+**Done by: Diego and Manuela** 
 
 1. 
 
@@ -94,6 +100,8 @@ In this way the solution addresses the main problem of coordination between peop
 
 ### Type 3 Questions
 
+**Done by: Shaiel and Valeria** 
+
 1. 
 
 2. 
@@ -104,11 +112,15 @@ In this way the solution addresses the main problem of coordination between peop
 
 ### Type 4 Questions
 
+**Done by: Valeria** 
+
 1. 
 
 ---
 
 ### Type * Question
+
+**Done by: Cristian** 
 
 1. 
 
@@ -116,6 +128,6 @@ In this way the solution addresses the main problem of coordination between peop
 
 ## VD Map
 
-**Done by:** 
+**Done by: Everyone** 
 
 ---
