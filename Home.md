@@ -10,8 +10,9 @@
 | -------- | ----------- | -------- |
 | [MS1](MS1) | Selection of open-source mobile apps for the App Report – Part 1 analysis. | — |
 | [MS2](MS2) | Design Thinking Process Practice | August 15th, 2026 — 5:00 AM |
-| [MS3](MS3) |  Defining a solution: problem, solution, empathy maps, and persona | August 22nd, 2026 — 5:00 AM |
-| [MS4](MS4) | Integrating Analytics | August 29th, 2026 - 5:00 AM |
+| [MS3](MS3) |  Defining a solution: problem, solution, empathy maps, and persona | August 22th, 2026 — 5:00 AM |
+| [MS4](MS4) | Integrating Analytics | August 29th, 2026 — 5:00 AM |
+| [SPRINT1](Sprint1) | Solution context and design | September 5th, 2026 — 5:00 AM |
 ---
 
 ## Resources
