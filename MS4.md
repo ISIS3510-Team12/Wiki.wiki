@@ -55,7 +55,7 @@ In this way the solution addresses the main problem of coordination between peop
 | -- | ------- | ----------- | -------- | ------- |
 | 1  | When responsibilities are agreed verbally or through chat, they are easily misunderstood, so group members end up doing overlapping work without realizing it.|Students coordinate who does what through messages with tools like WhatsApp|A shared place where every task has an explicit owner, status and deadline, giving the whole group one place to see who is doing what at any moment.|Diego|
 | 2  |Students are bad at estimating how long their tasks will actually take, so deadlines get planned with guessing.|People estimate by eye and plan with generic tools like Google Calendar, Notion, or Excel sheets |Use past activity data to suggest a realistic duration per task and warn the group if there's a risk of not completing it|Diego|
-| 3  |         |             |          |         |
+| 3  | Sometimes, students have a lot of tasks that need to be done, but they don't know where to start and which one to prioritize | They try to prioritize by one aspect only (like how long it may take, its deadline, its perceived importance, etc). It may be different each time, resulting in various outcomes | Use user input on all important aspects of the tasks and then use them to make a consistent to-do order of all tasks | Manuela |
 | 4  |         |             |          |         |
 | 5  |         |             |          |         |
 | 6  |         |             |          |         |
