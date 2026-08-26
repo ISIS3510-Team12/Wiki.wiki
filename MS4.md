@@ -80,7 +80,7 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Victoria** 
 
-1. 
+1. What is the average response time for generating a personalized task organization based on the user's available time, pending tasks, task duration, and upcoming deadlines?
 
 ---
 
