@@ -106,8 +106,8 @@ In this way the solution addresses the main problem of coordination between peop
 
 2. 
 
-3. Which task features are opened frequently but rarely used afterward?
-   - This helps us see which task features people use but don't actually get much value from, so we can check whether those features need to be prioritized or removed.
+3. Which features are opened frequently but rarely used afterward?
+   - This helps us see which features people use but don't actually get much value from, so we can check whether those features need to be prioritized or removed.
 
 ---
 
@@ -115,7 +115,7 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Valeria** 
 
-1. Which task features receive the highest number of user interactions?
+1. Which features receive the highest number of user interactions?
    - Identifying which features students interact with the most gives us usage insights, which we can offer to educational or productivity platforms interested in understanding what tools students actually want.
 
 ---
