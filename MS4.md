@@ -122,7 +122,7 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Cristian** 
 
-1. 
+1. What are the time periods with the highest concentration of task updates on the platform, and how many tasks change their status from “in progress” to “completed” during those periods compared to outside of them?
 
 ---
 
