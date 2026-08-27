@@ -106,7 +106,8 @@ In this way the solution addresses the main problem of coordination between peop
 
 2. 
 
-3. 
+3. Which task features are opened frequently but rarely used afterward?
+   - This helps us see which task features people use a lot but don't actually get much value from, so we can check whether those features need to be prioritized or removed.
 
 ---
 
