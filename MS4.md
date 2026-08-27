@@ -114,7 +114,8 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Valeria** 
 
-1. 
+1. Which task features receive the highest number of user interactions?
+   - Identifying which features students interact with the most gives us usage insights, which we can offer to educational or productivity platforms interested in understanding what tools students actually want.
 
 ---
 
