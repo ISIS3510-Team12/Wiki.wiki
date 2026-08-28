@@ -115,8 +115,8 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Valeria** 
 
-1. Which features receive the highest number of user interactions?
-   - Identifying which features students interact with the most gives us usage insights, which we can offer to educational or productivity platforms interested in understanding what tools students actually want.
+1. Which types of tasks are most commonly blocked by dependencies or unfinished work?
+   - Identifying which types of tasks are most commonly blocked by dependencies or unfinished work can provide useful data about where coordination problems happen most often, which could be valuable to educational or productivity platforms focused on improving collaborative work.
 
 ---
 
