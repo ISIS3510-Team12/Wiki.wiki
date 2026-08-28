@@ -100,7 +100,7 @@ In this way the solution addresses the main problem of coordination between peop
 3. How often does a user reopen the same task 3 or more times in a day without completing it? 
    - If frequency is high, we can suggest splitting the task into subtasks to make workload feel manageable.
 
-4. How many times does a user open a task detail and close it without updating its progress?
+4. How many times per week does a user open a task detail and close it without updating its progress?
    - If rate is high, we can simplify the update flow so the group has a clearer view of progress
  
 ---
