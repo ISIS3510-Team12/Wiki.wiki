@@ -47,6 +47,8 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Everyone** 
 
+<img width="100%" alt="Persona 1" src="https://github.com/user-attachments/assets/ddfee565-433b-4589-81a1-3219d75ed433" />
+
 ---
 
 ## Problems-Alternatives-Solutions (PAS)
