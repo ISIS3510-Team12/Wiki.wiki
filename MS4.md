@@ -8,7 +8,7 @@
 
 ## Table of Contents
 
-- [Problem and Proposed Solution](#problem-and-proposed-solution)
+- [Problem and Solution](#problem-and-solution)
 - [Analytics Persona](#analytics-persona)
 - [Problems-Alternatives-Solutions (PAS)](#problems-alternatives-solutions-pas)
 - [Context Canvas](#context-canvas)
@@ -22,7 +22,7 @@
 
 ---
 
-## Problem and Proposed Solution
+## Problem and Solution
 
 ### Problem
 The problem we chose was coordination between people and tasks, something most of us have experienced during group projects at Uni. From our interviews with Jeronimo and Chu, we found that students often have trouble keeping track of who is responsible for each task. Most groups use WhatsApp to ask who is doing what, but this can become confusing as the project gets bigger.
