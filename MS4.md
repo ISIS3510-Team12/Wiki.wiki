@@ -133,7 +133,8 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Cristian** 
 
-1. What are the time periods with the highest concentration of task updates on the platform, and how many tasks change their status from “in progress” to “completed” during those periods compared to outside of them?
+1. What are the time periods with the highest concentration of task updates on the platform?
+   - Identifying when students are most productive helps the platform detect natural periods of concentration and provide smarter reminders and prioritization suggestions. In addition, these patterns can also help universities and edtech companies better align deadlines, workloads, and study tools with students’ actual work habits.
 
 ---
 
