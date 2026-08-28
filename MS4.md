@@ -82,7 +82,7 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Victoria** 
 
-1. What is the average response time for generating a personalized task organization based on the user's available time, pending tasks, task duration, and upcoming deadlines?
+1. What is the average processing time for generating a personalized task?
    - This helps us measure how quickly the app can process the user's data and generate a personalized task plan, allowing us to identify performance issues and improve the responsiveness of the app.
 
 ---
