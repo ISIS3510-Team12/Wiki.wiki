@@ -96,10 +96,12 @@ In this way the solution addresses the main problem of coordination between peop
 2. Does the user have any upcoming tasks?
    - If yes, then we can send reminders so that the user doesn't miss out on the deadlines and complete them as he had planned
 
-3. 
+3. How often does a user reopen the same task 3 or more times in a day without completing it? 
+   - If frequency is high, we can suggest splitting the task into subtasks to make workload feel manageable.
 
-4. 
-
+4. How many times does a user open a task detail and close it without updating its progress?
+   - If rate is high, we can simplify the update flow so the group has a clearer view of progress
+ 
 ---
 
 ### Type 3 Questions
