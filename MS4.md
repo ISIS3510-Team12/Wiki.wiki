@@ -116,7 +116,7 @@ In this way the solution addresses the main problem of coordination between peop
 **Done by: Valeria** 
 
 1. Which types of tasks are most commonly blocked by dependencies or unfinished work?
-   - Identifying which types of tasks are most commonly blocked by dependencies or unfinished work can provide useful data about where coordination problems happen most often, which could be valuable to educational or productivity platforms focused on improving collaborative work.
+   - Identifying which tasks are frequently blocked by dependencies or unfinished work can show where coordination problems happen most, which could be valuable data for platforms focused on improving collaborative work.
 
 ---
 
