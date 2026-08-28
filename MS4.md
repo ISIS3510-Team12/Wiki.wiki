@@ -124,8 +124,8 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Valeria** 
 
-1. Which types of tasks are most commonly blocked by dependencies or unfinished work?
-   - Identifying which tasks are frequently blocked by dependencies or unfinished work can show where coordination problems happen most, which could be valuable data for platforms focused on improving collaborative work.
+1. Which types of tasks are created most frequently by students?
+   - Identifying which types of tasks students create most often can provide useful data about the kinds of academic work they manage regularly, which could be valuable to educational or productivity platforms interested in student work habits.
 
 ---
 
