@@ -144,4 +144,7 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Everyone** 
 
+<img width="100%" alt="VDM (3)" src="https://github.com/user-attachments/assets/a91bc295-05c3-4e1f-bb74-1c93b0b81cf6" />
+
+
 ---
