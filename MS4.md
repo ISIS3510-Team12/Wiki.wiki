@@ -74,6 +74,8 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Everyone** 
 
+<img width="100%" alt="Context Canvas" src="https://github.com/user-attachments/assets/834e0ebc-31aa-418e-b348-39f6f5eea52e" />
+
 ---
 
 ## Business Questions
