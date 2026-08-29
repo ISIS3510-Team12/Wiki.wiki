@@ -96,8 +96,8 @@ In this way the solution addresses the main problem of coordination between peop
 1. How many days have passed since the user recorded their progress on their tasks on the app?
    - This helps us know how often our users use that functionality and if it is necessary to make a reminder for the user to continue tracking.
 
-2. Does the user have any upcoming tasks?
-   - If yes, then we can send reminders so that the user doesn't miss out on the deadlines and complete them as he had planned
+2. Which upcoming tasks does the user have due in the next week?
+   - We can send reminders so that the user doesn't miss out on the deadlines and complete them as he had planned
 
 3. How often does a user reopen the same task 3 or more times in a day without completing it? 
    - If frequency is high, we can suggest splitting the task into subtasks to make workload feel manageable.
