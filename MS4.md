@@ -111,11 +111,11 @@ In this way the solution addresses the main problem of coordination between peop
 
 **Done by: Shaiel and Valeria** 
 
-1. What tasks are most likely to be delayed based on the user's previous performance, task difficulty, and current progress?
-   - This helps us identify tasks that have a higher probability of being delayed, allowing the app to warn the user early and recommend which tasks should receive more attention.
+1. How long does it take users to complete a task after first opening it?
+   - This helps us identify if the reminders being sent to the user are as effective as we'd hope or if changes in the phrasing need to be done.
 
-2. How likely is a group to complete a project on time based on its current progress, remaining tasks, and previous performance?
-   - This helps us predict whether the group is at risk of missing the deadline, allowing the app to alert the members and suggest actions to get back on track.
+2. How long do users spend in a specific feature before abandoning it?
+   - This helps us predict whether the feature that was implemented was good enough or if users are abandoning it because it does not meet their needs.
 
 3. Which features are opened frequently but rarely used afterward?
    - This helps us see which features people use but don't actually get much value from, so we can check whether those features need to be prioritized or removed.
