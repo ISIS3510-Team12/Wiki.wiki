@@ -2,6 +2,8 @@
 
 ## Useful Links
 - Functional & Quality Scenarios: [Excel Sheets](https://uniandes-my.sharepoint.com/:x:/r/personal/v_caro_uniandes_edu_co/Documents/ISIS-3510-Team-12/Sprint%201/SPRINT1/Sprint-1-Scenarios.xlsx?d=w550b0560fe8f40fd86c8fd37b53f5f47&csf=1&web=1&e=Itpc1t)
+- VD MAP: https://canva.link/k9esfnh9hn42eul
+- Personas: https://canva.link/dyggdkzml3l8fvf
 - Kanban Board: https://github.com/orgs/ISIS3510-Team12/projects/4/views/1
 ---
 
@@ -57,6 +59,9 @@
 ## Personas
 
 ### Prospective Personas
+
+- [ ] TODO: Make Andrés and Ernesto more distinct by clarifying the differences in their goals, needs, and pain points.
+
 
 ### Analytics Persona
 
