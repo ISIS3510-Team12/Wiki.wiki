@@ -2,6 +2,7 @@
 
 ## Useful Links
 - Functional & Quality Scenarios: [Excel Sheets](https://uniandes-my.sharepoint.com/:x:/r/personal/v_caro_uniandes_edu_co/Documents/ISIS-3510-Team-12/Sprint%201/SPRINT1/Sprint-1-Scenarios.xlsx?d=w550b0560fe8f40fd86c8fd37b53f5f47&csf=1&web=1&e=Itpc1t)
+- Kanban Board: https://github.com/orgs/ISIS3510-Team12/projects/4/views/1
 ---
 
 ## Table of Contents
