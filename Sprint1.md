@@ -101,16 +101,18 @@
 
 | Persona Action | System Reaction | Execution Context | Done by |
 | --- | --- | --- | --- |
-|  |  |  |  |
-
+| A student creates a task with their name, due date and prefered priority | The app creates and saves the task on their workspace and organizes it automatically on the tasks view according to the date and priority given by the user | The student is logged on the app | Manuela |
+| A student marks a task as complete | The app changes the status of the tasks to completed and updates the user's task and progress view | The student is logged on the app, the task exists on his task list and is currently incompleted | Manuela |
+|  |  |  |  |  |  |
 ---
 
 ## Quality Scenarios
 
 | Scenario Name | Quality Attributes Involved | App Status and Context | Changes in the Context | System Reaction to the Changes in the Context | Done by |
 | --- | --- | --- | --- | --- | --- |
+| Poor internet connection while the user is making changes | Eventual Connectivity, Availability, Resilience | The mobile app is currently in use with unsaved changes as the user is currently creating/editing personal anf group tasks on their workspace | The user loses the internet connection on their device and the app is unable to save the new changes to the server storage | The mobile  app allows the user to continue viewing and editing offline the availlable information that the app already had before the connection lost, saves changes locally and synchronizes changes automatically once the connection is restablished | Manuela |
+| Multiple team members editing at the same time | Performance, Scalability | A shared workspace in the mobile app is currently in use by all team members | Multiple team members start creating an editing group tasks at the same time | As long as the mobile app has an internet connection, the system should synchronize the changes for all active users within 2-3 seconds without overwriting updates (notifiying users that there have been changes to the element they are currently editing to avoid this)  | Manuela |
 |  |  |  |  |  |  |
-
 ---
 
 ## Ethics Video
