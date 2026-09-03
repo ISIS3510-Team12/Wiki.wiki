@@ -15,5 +15,12 @@
 | [SPRINT1](Sprint1) | Solution context and design | September 5th, 2026 — 5:00 AM |
 ---
 
+### Sprint 2
+
+| Activity | Description | Due Date |
+| -------- | ----------- | -------- |
+| | |  |
+
+
 ## Resources
 [Resources](Resources)
