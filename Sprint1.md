@@ -115,7 +115,8 @@ This will help the app to gradually built its user base by offering access to fr
 | --- | --- | --- | --- |
 | A student creates a task with their name, due date and prefered priority | The app creates and saves the task on their workspace and organizes it automatically on the tasks view according to the date and priority given by the user | The student is logged on the app | Manuela |
 | A student marks a task as complete | The app changes the status of the tasks to completed and updates the user's task and progress view | The student is logged on the app, the task exists on his task list and is currently incompleted | Manuela |
-|  |  |  |  |  |  |
+| The student opens an existing task and changes its assignee to another team member | The app updates the assignment, reflects the change on the team board, and notifies the affected teammates | The student is logged on the app and is viewing the group project board | Valeria |
+| The student opens a task they still need to do, chooses a time to work on it, and confirms the time | The app creates a calendar entry containing the tasks information and deadline and associates the scheduled time with the task | The student is logged on the app and is reviewing their pending tasks and deadlines | Valeria |
 ---
 
 ## Quality Scenarios
