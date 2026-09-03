@@ -40,7 +40,17 @@
 
 ### Revenue Model
 
-**Done by:**
+The mobile app is based on a Freemium revenue model that combines a free, ad-supported tier with a paid subscription tier.
+
+**Free tier**
+The free tier users can access to most core features of the app at no cost, although with some limitations in their usage. This tier is monetized mainly by in-app video an interstitial adds, which would generate advertising revenue form the user base.
+
+**Paid Subscription tier**
+The paid users have unlimited access to all app features. They also may access premium features (that may be developed at a later date one the core features are in place) that users can't access on the free tier. Revenue in this tier is generated from the subscriptions the users pay.
+
+This will help the app to gradually built its user base by offering access to free users to the core functionalities of the app to get them engaged, and offering an upgrade to their experience through the paid tier.
+
+**Done by:** Manuela
 
 ### Value Proposition
 
