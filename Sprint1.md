@@ -99,6 +99,8 @@ Our value proposition is to give students their time back by taking the burden o
 ---
 
 ## Context Canvas
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/62514368-f238-4299-a4de-2126a353a546" />
+
 
 ---
 
@@ -111,9 +113,24 @@ Our value proposition is to give students their time back by taking the burden o
 
 ### Analytics Persona
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d3dee48e-a2f8-4245-af25-8caa464ccce2" />
+
 ---
 
 ## Empathy Maps
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/19c3a0c1-ace7-46ff-b24c-8c89627d0b5d" />
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/60a9b27b-ae76-4b3b-a009-a3f84fcd00b8" />
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/92cf295f-c4db-4d60-a902-38ea6c07c8b2" />
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f4fda8fa-4318-456b-ac30-b3a6944e8362" />
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/359fd8dd-eab0-48bd-aac6-7736105c4700" />
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/62037ae7-64d3-4899-b6bd-d716bacd1fa9" />
+
 
 ---
 
@@ -184,6 +201,9 @@ Our value proposition is to give students their time back by taking the burden o
 ---
 
 ## VD Map
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7248c8be-791e-4883-a602-818690129cf3" />
+
 
 ---
 
