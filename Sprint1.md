@@ -177,8 +177,8 @@ Our value proposition is to give students their time back by taking the burden o
 3. Which features are opened frequently but rarely used afterward?
    - This helps us see which features people use but don't actually get much value from, so we can check whether those features need to be prioritized or removed.
 
-4. Which features are not used for what they are meant to, and therefore are not completely understood by the users?
-   - This helps us understand how we can make feature functionality, mode, or use more straightforward and intuitive for users, helping them take proper advantage of it, or replant the functionality of the feature to comply with the use given by the user.
+4. Which features are frequently used differently from their intended purpose or are rarely used by users?
+   - This helps us identify features whose functionality or purpose may not be clear to users, allowing us to make them more intuitive and easier to use. It can also help determine whether a feature should be redesigned, updated, replaced, or deprecated based on how users actually interact with it.
 
 **Done by:** Valeria and Shaiel
 
@@ -187,8 +187,8 @@ Our value proposition is to give students their time back by taking the burden o
 1. Which types of tasks are created most frequently by students?
    - Identifying which types of tasks students create most often can provide useful data about the kinds of academic work they manage regularly, which could be valuable to educational or productivity platforms interested in student work habits.
 
-2. On average, how close to the deadline do students finish the tasks?
-   - Understanding how close to a deadline students tend to finish a task helps to understand and plan better how the time and tasks can be organized and distributed. 
+2. On average, how much time before the deadline do students complete their tasks?
+   - Understanding how much time students typically have left when completing tasks can help external enterprises, like universities, identify patterns in task completion and time management, allowing them to improve workload planning, task allocation, and deadline management for collaborative teams.
 
 **Done by:** Valeria
 
@@ -197,7 +197,8 @@ Our value proposition is to give students their time back by taking the burden o
 1. What are the time periods with the highest concentration of task updates on the platform?
    - Identifying when students are most productive helps the platform detect natural periods of concentration and provide smarter reminders and prioritization suggestions. In addition, these patterns can also help universities and edtech companies better align deadlines, workloads, and study tools with students’ actual work habits.
 
-2. 
+2. Which types of group tasks experience the most delays, and which task-management features do students use when trying to address those delays?
+   - Identifying the tasks and features associated with project delays can help the platform improve or introduce features that better support students when they fall behind. Additionally, aggregated insights could help universities and edtech companies understand common collaboration challenges and improve how group projects are structured and managed.
 
 **Done by:** Cristian
 
