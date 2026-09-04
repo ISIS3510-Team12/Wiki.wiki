@@ -1,6 +1,6 @@
 ## Useful Link
 
-- UI/UX Design: [Figma](https://www.figma.com/design/TuuPBYiObY8RTpEblRYvIa/Moviles-UI-UX?node-id=301-7&t=USLrx9Z6YOeO0CWo-1)
+- UI/UX Design: [Figma](https://www.figma.com/design/6Mcb1OWzjhx3vTDsBddTSn/Android-App?node-id=27-2801&t=6zjuIM4VfeYIXli5-1)
 
 # Figma
 
