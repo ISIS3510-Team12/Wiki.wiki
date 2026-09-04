@@ -177,7 +177,8 @@ Our value proposition is to give students their time back by taking the burden o
 3. Which features are opened frequently but rarely used afterward?
    - This helps us see which features people use but don't actually get much value from, so we can check whether those features need to be prioritized or removed.
 
-4. 
+4. Which features are not used for what they are meant to, and therefore are not completely understood by the users?
+  - This helps us understand how we can make feature functionality, mode, or use more straightforward and intuitive for users, helping them take proper advantage of it, or replant the functionality of the feature to comply with the use given by the user.
 
 **Done by:** Valeria and Shaiel
 
@@ -202,8 +203,6 @@ Our value proposition is to give students their time back by taking the burden o
 ---
 
 ## VD Map
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7248c8be-791e-4883-a602-818690129cf3" />
 
 
 ---
