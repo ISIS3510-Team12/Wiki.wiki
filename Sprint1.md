@@ -217,6 +217,9 @@ Our value proposition is to give students their time back by taking the burden o
 | A student marks a task as complete | The app changes the status of the tasks to completed and updates the user's task and progress view | The student is logged on the app, the task exists on his task list and is currently incompleted | Manuela |
 | The student opens an existing task and changes its assignee to another team member | The app updates the assignment, reflects the change on the team board, and notifies the affected teammates | The student is logged on the app and is viewing the group project board | Valeria |
 | The student opens a task they still need to do, chooses a time to work on it, and confirms the time | The app creates a calendar entry containing the tasks information and deadline and associates the scheduled time with the task | The student is logged on the app and is reviewing their pending tasks and deadlines | Valeria |
+| A student tries to start a task that depends on a teammate's unfinished task | The app blocks the task from being marked as "in progress" and shows which task and teammate it depends on | The student is logged in, viewing a group task marked as dependent on another task | Cristian |
+| A student marks that they are struggling with a task | The app updates the task's status visibly for the rest of the group and notifies teammates that the task may need support | The student is logged in and has an assigned task that is not yet completed | Cristian |
+| - | - | - | - |
 ---
 
 ## Quality Scenarios
@@ -227,7 +230,9 @@ Our value proposition is to give students their time back by taking the burden o
 | Multiple team members editing at the same time | Performance, Scalability | A shared workspace in the mobile app is currently in use by all team members | Multiple team members start creating an editing group tasks at the same time | As long as the mobile app has an internet connection, the system should synchronize the changes for all active users within 2-3 seconds without overwriting updates (notifiying users that there have been changes to the element they are currently editing to avoid this)  | Manuela |
 | Unauthorized access to a group project | Security, Data Protection | The app has an authenticated session and the requested project contains tasks, attachments, assignments, and information restricted to its group members | An authenticated student attempts to access a project for which they are not a member | The backend verifies the student's permissions and rejects the request. No project information, tasks, attachments, or member information is returned to the unauthorized student | Valeria |
 | Scheduling a task without calendar permission | Usability, Resilience | The app is open on the task scheduling feature and is attempting to access the device calendar | The operating system reports that calendar permission has not been granted or was previously revoked. | The app explains why calendar access is needed and allows the student to continue using the rest of the task-management functionality. It does not crash or repeatedly request permission. | Valeria |
-
+| Simultaneous task status updates from multiple devices | Consistency, Performance | A student is logged into the app on both their phone and a tablet | The student updates the same task's progress from both devices within a short time window | The system resolves the conflict using the most recent update (last write wins) and reflects the same final state on both devices without duplicating or losing data | Cristian |
+| Push notification permission denied | Usability, Resilience | The app attempts to send a deadline reminder or teammate alert | The student has denied notification permissions at the OS level | The app relies on in-app alerts and a visible badge instead of push notifications | Cristian |
+| - | - | - | - | - | - |
 ---
 
 ## Ethics Video
