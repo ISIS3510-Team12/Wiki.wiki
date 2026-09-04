@@ -4,6 +4,6 @@
 
 # Figma
 
-The Figma file contains the project's UI/UX resources, including the Material 3 guide, color palette, icons, reusable components, low-fidelity and high-fidelity prototype screens.
+The Figma file contains the project's UI/UX resources, including the Material 3 guide, color palette, icons, reusable components, and high-fidelity prototype screens.
 
 
