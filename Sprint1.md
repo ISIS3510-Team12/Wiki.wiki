@@ -33,6 +33,21 @@
 ---
 
 ## Problem Description
+### Problem
+The problem we chose was coordination between people and tasks, something most of us have experienced during group projects at Uni. From our interviews with Jeronimo and Chu, we found that students often have trouble keeping track of who is responsible for each task. Most groups use WhatsApp to ask who is doing what, but this can become confusing as the project gets bigger.
+
+Since there is no clear place to assign tasks and track progress, important information can easily get lost. People might do the same task twice, forget what they were supposed to do, or have trouble finding files that are spread across platforms like OneDrive, GitHub, and WhatsApp.
+
+There is also a personal side to the problem. Some students do not feel comfortable saying they are falling behind, so they wait until the deadline is very close. This can leave other group members with extra work. While there are many collaboration apps available, most of them feel too complicated for simple student projects. We wanted to create something simpler and more focused on how students actually work.
+
+### Solution
+Our proposed solution is a smart task coordination platform designed for university students mainly focusing on those working on group projects, but also attending the needs of individual work. The platform would provide a single place where students can organize tasks, assign responsibilities, monitor progress, and keep track of deadlines, reducing the need to rely on scattered WhatsApp, slack, teams, email, conversations and other platforms.
+
+The main difference from a traditional task-management application is that the system would learn from the user's previous activity and the group's progress. Based on information such as task difficulty, estimated completion time, previous performance, deadlines, available time, and completed tasks, the system could help students decide which tasks should receive attention first. It could also identify patterns in how the student works and use them to provide personalized recommendations and estimates.
+
+For example, the system could estimate how long a task is likely to take, recommend which pending task should be prioritized, and predict whether the group is likely to finish a project on time based on its current progress. It could also use information from previous tasks to suggest similar tasks or help automatically organize a student's workload around their available time. This would allow the platform to support students not only by storing information, but by using the gathered data to make useful predictions and recommendations.
+
+In this way the solution addresses the main problem of coordination between people and tasks while keeping the experience simple and focused mainly on student group projects. Instead of requiring students to constantly check different conversations, remember responsibilities, or manually determine what to work on next, the system would provide a centralized view of the project and intelligently assist them in keeping the work organized and on track.
 
 ---
 
