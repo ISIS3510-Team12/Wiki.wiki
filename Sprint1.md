@@ -71,7 +71,9 @@ This will help the app to gradually built its user base by offering access to fr
 
 ### Value Proposition
 
-**Done by:**
+Our value proposition is to give students their time back by taking the burden of group-project coordination off their shoulders. Our app provides an automatic, self-organizing tool that simplifies the management of tasks, deadlines, responsibilities, and progress. By automating part of the coordination process, it reduces the stress and time spent distributing tasks, organizing activities, and having long or potentially unproductive conversations. This allows students to spend less time coordinating and more time actually working, while maintaining a healthier balance between their academic responsibilities and personal lives. Ultimately, the app promotes more efficient and collaborative teamwork.
+
+**Done by:** Victoria González Ch
 
 ---
 
@@ -121,19 +123,63 @@ This will help the app to gradually built its user base by offering access to fr
 
 #### Type 1 Question
 
-**Done by:**
+1. What is the average processing time for generating a personalized task?
+     - This helps us measure how quickly the app can process the user's data and generate a personalized task plan, allowing us to identify performance issues and improve the responsiveness of the app.
+
+2. 
+
+
+**Done by:** Victoria 
+
+#### Type 2 Question
+
+1. How many days have passed since the user recorded their progress on their tasks on the app?
+   - This helps us know how often our users use that functionality and if it is necessary to make a reminder for the user to continue tracking.
+
+2. Which upcoming tasks does the user have due in the next week?
+   - We can send reminders so that the user doesn't miss out on the deadlines and complete them as he had planned
+
+3. How often does a user reopen the same task 3 or more times in a day without completing it?
+   - If frequency is high, we can suggest splitting the task into subtasks to make workload feel manageable.
+
+4. How many times per week does a user open a task detail and close it without updating its progress?
+   - If rate is high, we can simplify the update flow so the group has a clearer view of progress
+
+**Done by:** Manuela and Diego 
+
 
 #### Type 3 Question
 
-**Done by:**
+1. How long does it take users to complete a task after first opening it?
+   - This helps us identify if the reminders being sent to the user are as effective as we'd hope or if changes in the phrasing need to be done.
+
+2. How long do users spend in a specific feature before abandoning it?
+   - This helps us predict whether the feature that was implemented was good enough or if users are abandoning it because it does not meet their needs.
+
+3. Which features are opened frequently but rarely used afterward?
+   - This helps us see which features people use but don't actually get much value from, so we can check whether those features need to be prioritized or removed.
+
+4. 
+
+**Done by:** Valeria and Shaiel
 
 #### Type 4 Question
 
-**Done by:**
+1. Which types of tasks are created most frequently by students?
+   - Identifying which types of tasks students create most often can provide useful data about the kinds of academic work they manage regularly, which could be valuable to educational or productivity platforms interested in student work habits.
+
+2. 
+
+**Done by:** Valeria
 
 #### Type * Question
 
-**Done by:**
+1. What are the time periods with the highest concentration of task updates on the platform?
+   - Identifying when students are most productive helps the platform detect natural periods of concentration and provide smarter reminders and prioritization suggestions. In addition, these patterns can also help universities and edtech companies better align deadlines, workloads, and study tools with students’ actual work habits.
+
+2. 
+
+**Done by:** Cristian
 
 ---
 
