@@ -178,7 +178,7 @@ Our value proposition is to give students their time back by taking the burden o
    - This helps us see which features people use but don't actually get much value from, so we can check whether those features need to be prioritized or removed.
 
 4. Which features are not used for what they are meant to, and therefore are not completely understood by the users?
-  - This helps us understand how we can make feature functionality, mode, or use more straightforward and intuitive for users, helping them take proper advantage of it, or replant the functionality of the feature to comply with the use given by the user.
+   - This helps us understand how we can make feature functionality, mode, or use more straightforward and intuitive for users, helping them take proper advantage of it, or replant the functionality of the feature to comply with the use given by the user.
 
 **Done by:** Valeria and Shaiel
 
@@ -187,7 +187,8 @@ Our value proposition is to give students their time back by taking the burden o
 1. Which types of tasks are created most frequently by students?
    - Identifying which types of tasks students create most often can provide useful data about the kinds of academic work they manage regularly, which could be valuable to educational or productivity platforms interested in student work habits.
 
-2. 
+2. On average, how close to the deadline do students finish the tasks?
+   - Understanding how close to a deadline students tend to finish a task helps to understand and plan better how the time and tasks can be organized and distributed. 
 
 **Done by:** Valeria
 
