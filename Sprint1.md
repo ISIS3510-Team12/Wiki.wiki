@@ -143,7 +143,8 @@ Our value proposition is to give students their time back by taking the burden o
 1. What is the average processing time for generating a personalized task?
      - This helps us measure how quickly the app can process the user's data and generate a personalized task plan, allowing us to identify performance issues and improve the responsiveness of the app.
 
-2. 
+2. What percentage of task updates are successfully synchronized between group members?
+    - This helps us measure the reliability of the synchronization process and identify problems that could cause team members to see outdated task information.
 
 
 **Done by:** Victoria 
