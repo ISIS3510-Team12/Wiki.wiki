@@ -108,7 +108,13 @@ Our value proposition is to give students their time back by taking the burden o
 
 ### Prospective Personas
 
-- [ ] TODO: Make Andrés and Ernesto more distinct by clarifying the differences in their goals, needs, and pain points.
+#### Persona 1
+
+##### Andrés Gómez
+
+Andrés Gómez is a Systems Engineering student from Bogotá who is independent and efficiency oriented. He is comfortable managing his own responsibilities and prefers to solve problems on his own rather than constantly coordinating with his group. After repeatedly having to cover for classmates who fell behind, he is now looking for a simple way to trust that the group is making progress without the need for constant messages or follow-ups.
+
+<img width="100%" alt="Persona 1" src="https://github.com/user-attachments/assets/d4040fc1-4a0a-461d-889d-6540010571af" />
 
 
 ### Analytics Persona
