@@ -143,9 +143,8 @@ Our value proposition is to give students their time back by taking the burden o
 1. What is the average processing time for generating a personalized task?
      - This helps us measure how quickly the app can process the user's data and generate a personalized task plan, allowing us to identify performance issues and improve the responsiveness of the app.
 
-2. What percentage of task updates are successfully synchronized between group members?
-    - This helps us measure the reliability of the synchronization process and identify problems that could cause team members to see outdated task information.
-
+2. What percentage of task updates are not reflected in the other group members' task views?
+    - This helps us identify how often task changes fail to propagate to other group members, which could cause users to see outdated task information.
 
 **Done by:** Victoria 
 
@@ -197,8 +196,8 @@ Our value proposition is to give students their time back by taking the burden o
 1. What are the time periods with the highest concentration of task updates on the platform?
    - Identifying when students are most productive helps the platform detect natural periods of concentration and provide smarter reminders and prioritization suggestions. In addition, these patterns can also help universities and edtech companies better align deadlines, workloads, and study tools with students’ actual work habits.
 
-2. Which types of group tasks experience the most delays, and which task-management features do students use when trying to address those delays?
-   - Identifying the tasks and features associated with project delays can help the platform improve or introduce features that better support students when they fall behind. Additionally, aggregated insights could help universities and edtech companies understand common collaboration challenges and improve how group projects are structured and managed.
+2. Which task-management features are most frequently used in projects with a high number of completed tasks?
+   - Identifying which features are most commonly used in highly active projects can help the platform evaluate which tools best support task management and collaboration. In addition, aggregated insights could help universities and edtech companies understand which digital tools are associated with more active project management.
 
 **Done by:** Cristian
 
