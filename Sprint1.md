@@ -143,8 +143,8 @@ Our value proposition is to give students their time back by taking the burden o
 1. What is the average processing time for generating a personalized task?
      - This helps us measure how quickly the app can process the user's data and generate a personalized task plan, allowing us to identify performance issues and improve the responsiveness of the app.
 
-2. What percentage of task updates are not reflected in the other group members' task views?
-    - This helps us identify how often task changes fail to propagate to other group members, which could cause users to see outdated task information.
+2. What is the average screen-load time for each major screen (task list, task detail, group dashboard)?
+   - This helps identify the slow screens that are dragging down the responsiveness, separating it from backend processing time.
 
 **Done by:** Victoria 
 
@@ -176,8 +176,8 @@ Our value proposition is to give students their time back by taking the burden o
 3. Which features are opened frequently but rarely used afterward?
    - This helps us see which features people use but don't actually get much value from, so we can check whether those features need to be prioritized or removed.
 
-4. Which features are frequently used differently from their intended purpose or are rarely used by users?
-   - This helps us identify features whose functionality or purpose may not be clear to users, allowing us to make them more intuitive and easier to use. It can also help determine whether a feature should be redesigned, updated, replaced, or deprecated based on how users actually interact with it.
+4. Which features have an average session time under 5 seconds?
+   - This helps us identify features that might be too empty or lack enough content, which might mean that they should be redesigned with more value in mind.
 
 **Done by:** Valeria and Shaiel
 
