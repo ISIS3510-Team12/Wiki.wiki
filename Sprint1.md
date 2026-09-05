@@ -246,6 +246,6 @@ Our value proposition is to give students their time back by taking the burden o
 ---
 
 ## [Ethics Video](https://youtu.be/FopivSkfh8w)
-
+Link here: https://youtu.be/FopivSkfh8w
 **Done by: Everyone**
 
