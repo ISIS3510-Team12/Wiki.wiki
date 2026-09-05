@@ -110,11 +110,26 @@ Our value proposition is to give students their time back by taking the burden o
 
 #### Persona 1
 
-##### Andrés Gómez
+#### Andrés Gómez
 
 Andrés Gómez is a Systems Engineering student from Bogotá who is independent and efficiency oriented. He is comfortable managing his own responsibilities and prefers to solve problems on his own rather than constantly coordinating with his group. After repeatedly having to cover for classmates who fell behind, he is now looking for a simple way to trust that the group is making progress without the need for constant messages or follow-ups.
 
 <img width="100%" alt="Persona 1" src="https://github.com/user-attachments/assets/d4040fc1-4a0a-461d-889d-6540010571af" />
+
+#### Persona 2
+#### Catalina Ramírez
+
+Catalina Ramírez is a Business Administration student from Bogotá who often feels lost during group projects, especially when responsibilities are not clearly defined. She is comfortable using everyday apps and can work independently when she knows exactly what is expected from her, but she struggles when tasks, priorities, or requirements are communicated informally or change along the way. After repeatedly having to ask teammates what she should do next or realizing too late that she misunderstood a task, she is looking for a simple way to clearly see her responsibilities, priorities, and expected outcomes without depending constantly on others for clarification.
+
+<img width="100%" alt="Persona 2" src="https://github.com/user-attachments/assets/c9f2bf48-854f-4dd6-9ee4-d7e5d84140b7" />
+
+#### Persona 3
+#### Ernesto Pérez
+
+Ernesto Pérez is an Industrial Engineering student from Bogotá who is helpful and independent. He likes staying organized and supporting his classmates, but group projects become difficult when responsibilities and progress are unclear. After experiencing poorly organized teamwork in his first semester, he now prefers clear coordination that helps everyone know what to do without constant reminders.
+
+
+<img width="100%" alt="Persona 3" src="https://github.com/user-attachments/assets/cffac7ac-aa16-4b16-b1fb-0e42fa45a04f" />
 
 
 ### Analytics Persona
