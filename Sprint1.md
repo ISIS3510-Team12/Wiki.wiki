@@ -204,6 +204,7 @@ Our value proposition is to give students their time back by taking the burden o
 ---
 
 ## VD Map
+<img width="70%" alt="VDM (1)" src="https://github.com/user-attachments/assets/69275eba-2a46-42f4-96a0-1e07e9c9121f" />
 
 
 ---
