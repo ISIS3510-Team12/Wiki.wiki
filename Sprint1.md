@@ -245,6 +245,7 @@ Our value proposition is to give students their time back by taking the burden o
 | The input from the user is invalid     | Usability             | The user is entering a new task inside the application                                      | The user leaves required fields empty or enters information in an invalid format.                    | The application highlights the invalid fields and provides clear instructions about what needs to be corrected before allowing the task to be created.       | Diego |
 ---
 
-## Ethics Video
+## [Ethics Video](https://youtu.be/FopivSkfh8w)
 
-**Done by:**
+**Done by: Everyone**
+
