@@ -18,7 +18,7 @@
 
 ## Extended Value Proposition
 
-**Done by: Everyone**
+**Done by:**
 
 [Complement the value proposition defined in MS6, considering the additional value generated through the Smart Features and CAS Features of the solution.]
 
@@ -243,7 +243,7 @@ For a group of 6 members:
 
 ## Figma Prototype
 
-**Done by: **
+**Done by:**
 
 The complete UI/UX prototype can be accessed through the following Figma link.
 
