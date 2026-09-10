@@ -45,7 +45,7 @@
 
 ### Icons
 
-
+For the icons in our app we're utilising the [Material syumbols & icons](https://fonts.google.com/icons) from Google fonts, that are directly integrated in the Material Design system to maintain consistency on the appearance of the app, rather than using other external sources of icons.
 
 ---
 
