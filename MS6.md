@@ -8,6 +8,7 @@
 ## Table of Contents
 
 - [Value Proposition](#value-proposition)
+- [Name of the app](#name-of-the-app)
 - [UI/UX Design](#uiux-design)
   - [Color Palette](#color-palette)
   - [Typography](#typography)
@@ -27,6 +28,13 @@ Our value proposition is to give students their time back by taking the burden o
 Our solution differs from existing alternatives through its specific focus on accessible group-work coordination for students. While tools such as Notion, Trello, and Spond provide useful features for organization and collaboration, they are designed around broader or different use cases. Notion is a powerful productivity and collaboration platform that includes note-taking, task management, and collaborative workspaces, but it is not primarily focused on automatically coordinating academic group projects. Trello allows users to organize personal and group tasks through visual boards, but its general focus on team and workflow management does not specifically address the coordination needs of students. Spond allows users to coordinate activities, create events, communicate with members, and set reminders, but it is primarily designed for clubs and sports teams and does not provide the task-management functionality specifically needed for academic group projects.
 
 Therefore, our solution differentiates itself by combining task management, deadline organization, responsibility distribution, progress tracking, and automatic coordination in a tool specifically designed around students' group-project needs. Rather than simply providing another place to store tasks, our app actively helps students organize their collaborative work, reducing the coordination effort required from the group.
+
+
+---
+
+## Name of the app
+
+We named our app Juggle because students often have to juggle multiple tasks, deadlines, and responsibilities at the same time. Our app helps make that juggling easier by organizing and coordinating group work, allowing students to focus more on getting their work done and less on managing it.
 
 ---
 
