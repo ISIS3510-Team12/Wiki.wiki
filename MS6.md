@@ -20,6 +20,8 @@
 
 ## Value Proposition
 
+Our value proposition is to give students their time back by taking the burden of group-project coordination off their shoulders. Our app provides an automatic, self-organizing tool that simplifies the management of tasks, deadlines, responsibilities, and progress. By automating part of the coordination process, it reduces the stress and time spent distributing tasks, organizing activities, and having long or potentially unproductive conversations. This allows students to spend less time coordinating and more time actually working, while maintaining a healthier balance between their academic responsibilities and personal lives. Instead of other possible non-interactive solutions such as Notion, this gives the general public an easy way to organize themselves. Ultimately, the app promotes more efficient and collaborative teamwork. 
+
 **Done by:**
 
 [Describe the value proposition of the solution.]
@@ -45,7 +47,7 @@
 
 ### Icons
 
-For the icons in our app we're utilising the [Material symbols & icons](https://fonts.google.com/icons) from Google fonts, that are directly integrated in the Material Design system to maintain consistency on the appearance of the app, rather than using other external sources of icons.
+For the icons in our app, we're utilising the [Material symbols & icons](https://fonts.google.com/icons) from Google fonts, that are directly integrated in the Material Design system to maintain consistency on the appearance of the app, rather than using other external sources of icons.
 
 ---
 
