@@ -36,6 +36,8 @@ Therefore, our solution differentiates itself by combining task management, dead
 
 ### Color Palette
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/14233ac7-64d1-4357-b708-f2c55df72edc" />
+
 
 ---
 
