@@ -38,6 +38,21 @@ Therefore, our solution differentiates itself by combining task management, dead
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/346c227c-7a1b-4c51-af42-84ac6936c357" />
 
+**Purple (#5455A9) / Primary (P):**
+Purple communicates creativity, intelligence, and innovation, which fits an app designed to provide a smarter approach to organizing group projects. Its deeper tone also gives the interface a sense of trust and structure, making it suitable as the main brand color and for important actions.
+
+**Teal (#397376) / Secondary (S):**
+Teal creates a sense of calmness, balance, and collaboration. Since the app aims to reduce the stress associated with group-project coordination, this color supports a more relaxed experience. It also contrasts with the purple, helping distinguish secondary actions and information.
+
+**Orange (#DF6835) / Tertiary (T):**
+Orange introduces energy, motivation, and attention to the palette. It can be used strategically for elements that require attention, such as deadlines, recommendations, or important task states. This makes it appropriate for an app that encourages students to take action and stay on top of their work.
+
+**Gray (#78767D) / Neutral (N):**
+This medium gray provides a balanced and neutral foundation for the interface. It can be used for secondary text, borders, inactive elements, or supporting information without competing with the primary colors.
+
+**Light gray (#948F99) / Neutral Variant (NV):**
+This lighter neutral provides visual hierarchy and subtle contrast while maintaining the overall calm appearance of the interface. It can be used for backgrounds, disabled states, dividers, or less prominent interface elements.
+
 ---
 
 ### Typography
