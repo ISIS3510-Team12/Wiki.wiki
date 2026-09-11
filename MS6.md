@@ -28,9 +28,6 @@ Therefore, our solution differentiates itself by combining task management, dead
 
 **Done by:**
 
-[Describe the value proposition of the solution.]
-
-[Explain what makes the proposed solution different from existing alternatives.]
 
 ---
 
@@ -57,8 +54,9 @@ For the icons in our app, we're utilising the [Material symbols & icons](https:/
 
 ### Images & Illustrations
 
+[Brief explanation on brand design]
 
-
+<img width="100%" alt="Brand" src="https://github.com/user-attachments/assets/dac6abca-1d75-4d57-a174-a4c5f1cb3cb5" />
 
 ---
 
@@ -73,6 +71,6 @@ For the icons in our app, we're utilising the [Material symbols & icons](https:/
 
 [Description on each pattern]
 
-<img width="100%" alt="Navigation Patterns (1)" src="https://github.com/user-attachments/assets/b0bd7396-d6fa-40bd-bf56-dea36ffdef10" />
+<img width="100%" alt="Navigational Patterns" src="https://github.com/user-attachments/assets/3c06d637-00cf-41ab-a128-c881a0e54ce6" />
 
 ---
