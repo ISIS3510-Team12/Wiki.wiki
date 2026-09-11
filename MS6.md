@@ -45,7 +45,7 @@
 
 ### Icons
 
-For the icons in our app we're utilising the [Material syumbols & icons](https://fonts.google.com/icons) from Google fonts, that are directly integrated in the Material Design system to maintain consistency on the appearance of the app, rather than using other external sources of icons.
+For the icons in our app we're utilising the [Material symbols & icons](https://fonts.google.com/icons) from Google fonts, that are directly integrated in the Material Design system to maintain consistency on the appearance of the app, rather than using other external sources of icons.
 
 ---
 
@@ -65,7 +65,8 @@ For the icons in our app we're utilising the [Material syumbols & icons](https:/
 
 ### Navigational Patterns
 
+[Description on each pattern]
 
-
+<img width="100%" alt="Navigation Patterns (1)" src="https://github.com/user-attachments/assets/b0bd7396-d6fa-40bd-bf56-dea36ffdef10" />
 
 ---
