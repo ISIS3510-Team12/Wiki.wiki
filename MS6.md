@@ -34,7 +34,9 @@ Therefore, our solution differentiates itself by combining task management, dead
 
 ## Name of the app
 
-We decided to name our app Juggle because it is a playful way of implying that students often have to juggle multiple tasks, deadlines, and responsibilities at the same time. Our app helps make that juggling easier by organizing and coordinating group work, allowing students to focus more on getting their work done and less on managing it.
+We decided to name our app Juggle because students often have to juggle multiple tasks, deadlines, and responsibilities at the same time. Our app helps make that juggling easier by organizing and coordinating group work, allowing students to focus more on getting their work done and less on managing it.
+
+At the same time, “Juggle” gives the app a playful and approachable personality. Instead of presenting group-project management as another stressful responsibility, the name makes the experience feel more dynamic and student-friendly. This playful tone is reflected in our overall design approach, making Juggle feel less like a traditional productivity tool and more like a friendly companion for navigating group work.
 
 ---
 
