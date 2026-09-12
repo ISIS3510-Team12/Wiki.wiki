@@ -48,6 +48,8 @@ At the same time, “Juggle” gives the app a playful and approachable personal
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/346c227c-7a1b-4c51-af42-84ac6936c357" />
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0237a091-7c6c-437f-9b16-fa9a192f9359" />
+
 **Purple (#5455A9) / Primary (P):**
 Purple communicates creativity, intelligence, and innovation, which fits an app designed to provide a smarter approach to organizing group projects. Its deeper tone also gives the interface a sense of trust and structure, making it suitable as the main brand color and for important actions.
 
@@ -98,7 +100,7 @@ For the icons in our app, we're utilising the [Material symbols & icons](https:/
 
 ### Navigational Patterns
 
-<img width="100%" alt="Navigational Patterns" src="https://github.com/user-attachments/assets/3c06d637-00cf-41ab-a128-c881a0e54ce6" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/24a03b81-b0c3-4027-9579-bab82accac6c" />
 
 **1. Navigation Drawer:**
 The Navigation Drawer is a side menu that gives access to sections that do not need to be constantly visible. We chose it, for example, to organize the user's different groups and projects without taking up permanent space in the interface. Since students may participate in several group projects at the same time, the drawer makes it easy to switch between groups and see relevant information, such as pending tasks, while keeping the main screen clean and focused.
