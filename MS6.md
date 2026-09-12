@@ -89,9 +89,7 @@ For the icons in our app, we're utilising the [Material symbols & icons](https:/
 
 ### Images & Illustrations
 
-First of all, the Juggle logo is derived from the app’s name itself. In addition, the two “g”s have a loop, and that loop became two little balls that seem to be floating in the air, connected by a curved line—which perfectly captures the idea of juggling tasks without dropping any of them. The text is in lowercase, with simple, clean shapes inspired by Rubik’s Cube, so it blends in with the rest of the app. The purple conveys a sense of seriousness and focus, which makes sense since it’s an app designed for college work, and the orange of the little balls adds a touch of energy, the same color used for important buttons and deadline notifications.
-
-Translated with DeepL.com (free version)
+First of all, the Juggle logo is derived from the app’s name itself. In addition, the two "g"s have a loop, and that loop became two little balls that seem to be floating in the air, connected by a curved line, which captures the idea of juggling tasks without dropping any of them. The text is in lowercase, with simple, clean shapes, so it blends in with the rest of the app. The purple conveys a sense of seriousness and focus, which makes sense since it’s an app designed for college work, and the orange of the little balls adds a touch of energy, the same color used for important buttons and deadline notifications.
 
 <img width="100%" alt="Brand" src="https://github.com/user-attachments/assets/dac6abca-1d75-4d57-a174-a4c5f1cb3cb5" />
 
