@@ -75,6 +75,8 @@ During the creation of our prototype, we used the [Material 3 Design Kit](https:
 
 In terms of Typography, we decided on using Space Grotesk for headlines and larger display texts, along with Rubik for the body text. We chose Space Grotesk for headlines because its modern and slightly technical shapes give structure and personality to titles, which fits Juggle as a smart coordination tool while staying friendly. We chose Rubik for body, labels and secondary information because its rounded shapes stay highly readable at small sizes and in long task lists, which is key when students check tasks quickly between classes. We avoided serif fonts to improve readability, since sans serif shapes stay clearer on small phone screens and at a glance. Both fonts are mapped to the Material 3 type scale in our Figma file, so Space Grotesk covers Display and Headline roles while Rubik covers Body and Label roles with consistent sizes, weights and line heights across screens.
 
+<img width="90%" alt="image" src="https://github.com/user-attachments/assets/ca9ba61c-e135-4319-9b5a-c1ac133e41d9" />
+
 ---
 
 ### Icons
