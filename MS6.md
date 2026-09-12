@@ -99,7 +99,7 @@ First of all, the Juggle logo is derived from the app’s name itself. In additi
 
 - [Prototype Figma](https://www.figma.com/proto/6Mcb1OWzjhx3vTDsBddTSn/Android-App?node-id=168-2734&p=f&t=PJKvDScJaZzLVhJx-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=168%3A2734)
 
-- [Video Prototype]()
+- [Video Prototype](https://youtu.be/XD4iKViKcDU)
 
 ---
 
