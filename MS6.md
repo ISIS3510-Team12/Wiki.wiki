@@ -63,17 +63,21 @@ This medium gray provides a balanced and neutral foundation for the interface. I
 **Light gray (#948F99) / Neutral Variant (NV):**
 This lighter neutral provides visual hierarchy and subtle contrast while maintaining the overall calm appearance of the interface. It can be used for backgrounds, disabled states, dividers, or less prominent interface elements.
 
+During the creation of our prototype, we used the Material 3 Design Kit (https://m3.material.io/develop/foundation/tools/figma-m3-design-kit) directly inside Figma, so all screens are built with standard Material components, tokens and styles. Because we used the Material 3 Design Kit, we had to use the Material Theme Builder (https://m3.material.io/theme-builder) tool to import the colors inside our project. We entered Purple #5455A9 as Primary, Teal #397376 as Secondary and Orange #DF6835 as Tertiary as seed colors, and the tool generated the full tonal palettes with light and dark roles plus the matching on colors. We then imported those tokens and styles into Figma and applied minor modifications to fit the Juggle brand, such as tuning the neutrals Gray #78767D and Light gray #948F99 for backgrounds and secondary text and keeping Orange reserved for deadlines and key actions. This workflow keeps the prototype consistent with Material 3 guidelines while giving Juggle its own calm and student friendly look.
+
 ---
 
 ### Typography
 
-
+In terms of Typography, we decided on using Rubik for the headers and display fonts, along with Inter for the body text. We chose Rubik for headlines because its rounded shapes feel playful and approachable, which matches the friendly personality of Juggle and helps headers stand out without feeling strict. We chose Inter for body, labels and secondary information because it stays highly readable at small sizes and in long task lists, which is key when students check tasks quickly between classes. We avoided serif fonts to improve readability, since sans serif shapes stay clearer on small phone screens and at a glance. Both fonts are mapped to the Material 3 type scale in our Figma file, so Rubik covers Display and Headline roles while Inter covers Body and Label roles with consistent sizes, weights and line heights across screens.
 
 ---
 
 ### Icons
 
 For the icons in our app, we're utilising the [Material symbols & icons](https://fonts.google.com/icons) from Google fonts, that are directly integrated in the Material Design system to maintain consistency on the appearance of the app, rather than using other external sources of icons.
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/efab7909-5514-43fb-91b1-eb79400ef784" />
 
 ---
 
