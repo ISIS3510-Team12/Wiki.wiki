@@ -50,6 +50,8 @@ At the same time, “Juggle” gives the app a playful and approachable personal
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/0237a091-7c6c-437f-9b16-fa9a192f9359" />
 
+This image applies the Material Design 3 color system, mapping a custom brand palette (indigo, teal, orange, grey) onto Material's standard color roles (Primary, Secondary, Tertiary, Error, Surface, etc.) rather than using Material's default color scheme.
+
 **Purple (#5455A9) / Primary (P):**
 Purple communicates creativity, intelligence, and innovation, which fits an app designed to provide a smarter approach to organizing group projects. Its deeper tone also gives the interface a sense of trust and structure, making it suitable as the main brand color and for important actions.
 
