@@ -94,8 +94,22 @@ For the icons in our app, we're utilising the [Material symbols & icons](https:/
 
 ### Navigational Patterns
 
-[Description on each pattern]
-
 <img width="100%" alt="Navigational Patterns" src="https://github.com/user-attachments/assets/3c06d637-00cf-41ab-a128-c881a0e54ce6" />
+
+**1. Navigation Drawer:**
+The Navigation Drawer is a side menu that gives access to sections that do not need to be constantly visible. We chose it, for example, to organize the user's different groups and projects without taking up permanent space in the interface. Since students may participate in several group projects at the same time, the drawer makes it easy to switch between groups and see relevant information, such as pending tasks, while keeping the main screen clean and focused.
+
+**2. Navigation Bar:**
+The Navigation Bar is a persistent menu at the bottom of the screen that provides quick access to the app's main destinations. We chose it for Juggle's four main sections Home, Tasks, Groups, and Calendar because these are areas students are likely to access frequently. Keeping them always available makes it easier to move between personal tasks, group work, and deadlines, reducing the effort required to manage different aspects of a project.
+
+**3. App Bar:**
+The App Bar is the top section of the interface that provides consistent access to important information or actions. We use it mainly to display the Juggle identity and the user's profile, creating a consistent point of reference throughout the app without taking attention away from the student's work. This helps maintain a simple and recognizable interface while still giving users quick access to their account.
+
+**4. Tabs:**
+Tabs allow related content to be divided into different views within the same screen. We chose them for Upcoming Tasks and Recent Activity because students need both to plan their work and understand what has happened in their groups, but this type of information does not need separate screens. This allows users to quickly switch between planning and monitoring their group activity without adding unnecessary navigation.
+
+**5. Bottom Sheet:** 
+A Bottom Sheet is a panel that appears from the bottom of the screen to provide additional actions or information without leaving the current context. We use it for Juggle's Quick Actions, such as adding a task or creating a new group, because these are frequent actions that should be easy to access but do not need to permanently occupy space on the Home screen. This allows students to quickly perform common group-work actions while keeping the main interface clean and focused.
+
 
 ---
