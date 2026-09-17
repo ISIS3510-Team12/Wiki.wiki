@@ -10,7 +10,7 @@
 - [Extended Value Proposition](#extended-value-proposition)
   - [Smart Features](#smart-features)
   - [CAS Features](#cas-features)
-- [MS6 UI/UX Design](#ms6-uiux-design)
+- [UI/UX Design](#uiux-design)
 - [UI/UX Prototype](#uiux-prototype)
 - [Figma Prototype](#figma-prototype)
 
