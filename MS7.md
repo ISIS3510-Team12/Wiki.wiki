@@ -61,7 +61,7 @@ For a group of 6 members:
 
 ---
 
-### Auth View
+### Auth View (Landing, Sign In and Sign Up)
 
 **Done by: Valeria**
 
