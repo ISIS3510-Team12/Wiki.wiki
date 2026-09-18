@@ -216,15 +216,3 @@ The following views are part of the application's authentication flow. The flow 
 
 
 ---
-
-## Figma Prototype
-
-**Done by:**
-
-The complete UI/UX prototype can be accessed through the following Figma link.
-
-- [ ] TODO: Add prototype link
-
-[Open UI/UX Figma Prototype]()
-
----
