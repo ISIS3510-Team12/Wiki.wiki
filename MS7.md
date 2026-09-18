@@ -61,18 +61,43 @@ For a group of 6 members:
 
 ---
 
-### View 1 - [View Name]
+### Auth View
 
-**Done by:**
+**Done by: Valeria**
 
-[Insert mockup]
+<table align="center">
+  <tr>
+    <td align="center">
+      <img
+        src="https://github.com/user-attachments/assets/4783ee6c-3524-45b2-8bfc-c5a88e22efa1"
+        width="220"
+        alt="Landing View"
+      />
+      <br>
+      <strong>Landing</strong>
+    </td>
+    <td align="center">
+      <img
+        src="https://github.com/user-attachments/assets/ea74af0f-81a1-4b94-b4d0-9c40481f9ec8"
+        width="220"
+        alt="Sign Up View"
+      />
+      <br>
+      <strong>Sign Up</strong>
+    </td>
+    <td align="center">
+      <img
+        src="https://github.com/user-attachments/assets/138f0e6a-de97-4958-852f-48c4af6a8ea0"
+        width="220"
+        alt="Sign In View"
+      />
+      <br>
+      <strong>Sign In</strong>
+    </td>
+  </tr>
+</table>
 
-[Brief description of the view.]
-
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
+The following views are part of the application's authentication flow. The flow begins with the landing view, where users can click Get Started to navigate to the sign-up screen. From the sign-up screen, users who already have an account can navigate to the sign-in screen to access the application.
 
 ---
 
@@ -84,10 +109,6 @@ For a group of 6 members:
 
 [Brief description of the view.]
 
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
 
 ---
 
@@ -99,10 +120,6 @@ For a group of 6 members:
 
 [Brief description.]
 
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
 
 ---
 
@@ -114,10 +131,6 @@ For a group of 6 members:
 
 [Brief description.]
 
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
 
 ---
 
@@ -129,10 +142,6 @@ For a group of 6 members:
 
 [Brief description.]
 
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
 
 ---
 
@@ -144,11 +153,6 @@ For a group of 6 members:
 
 [Brief description.]
 
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
-
 ---
 
 ### View 7 - [View Name]
@@ -158,11 +162,6 @@ For a group of 6 members:
 [Insert mockup]
 
 [Brief description.]
-
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
 
 ---
 
@@ -174,11 +173,6 @@ For a group of 6 members:
 
 [Brief description.]
 
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
-
 ---
 
 ### View 9 - [View Name]
@@ -189,10 +183,6 @@ For a group of 6 members:
 
 [Brief description.]
 
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
 
 ---
 
@@ -204,11 +194,6 @@ For a group of 6 members:
 
 [Brief description.]
 
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
-
 ---
 
 ### View 11 - [View Name]
@@ -218,11 +203,6 @@ For a group of 6 members:
 [Insert mockup]
 
 [Brief description.]
-
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
 
 ---
 
@@ -234,10 +214,6 @@ For a group of 6 members:
 
 [Brief description.]
 
-**UI/UX aspects shown:**
-
-- [Aspect]
-- [Aspect]
 
 ---
 
