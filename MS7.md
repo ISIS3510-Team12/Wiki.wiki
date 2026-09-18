@@ -131,24 +131,24 @@ The following views are part of the application's authentication flow. The flow 
 
 ---
 
-### View 4 - [View Name]
+### View 4 - Task Overview
 
-**Done by:**
+**Done by: Diego**
 
-[Insert mockup]
+<img width="305" height="684" alt="image" src="https://github.com/user-attachments/assets/c865c5b5-804b-41c7-9ff3-a89fc589feb7" />
 
-[Brief description.]
+The idea of this Task overview is to have an idea of all the pending tasks for you and your specified group, that way you have a control of each separate group and know at a glance who might need help and which tasks for your group are urgent.
 
 
 ---
 
-### View 5 - [View Name]
+### View 5 - All Tasks
 
-**Done by:**
+**Done by: Diego**
 
-[Insert mockup]
+<img width="305" height="683" alt="image" src="https://github.com/user-attachments/assets/7be79ea3-ebdd-414e-9af8-8c9a8fb730fb" />
 
-[Brief description.]
+The idea of the All Tasks view is to provide a complete overview of every task across the user's groups in one place. This allows users to quickly search, review, and keep track of their responsibilities without having to switch between different group views. Tasks can be distinguished by their status, responsible member, and deadline, making it easier to identify what needs to be completed and prioritize upcoming work.
 
 
 ---
