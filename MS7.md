@@ -18,7 +18,7 @@
 
 ## Extended Value Proposition
 
-**Done by:**
+**Done by: Everyone**
 
 Our value proposition is to give students their time back by taking the burden of group-project coordination off their shoulders. Our app provides an automatic, self-organizing tool that simplifies the management of tasks, deadlines, responsibilities, and progress. By automating part of the coordination process, it reduces the stress and time students spend distributing tasks, organizing activities, and having long or potentially unproductive conversations. This allows students to spend less time coordinating and more time actually working, while maintaining a healthier balance between their academic responsibilities and personal lives. Ultimately, the app promotes more efficient and collaborative teamwork.
 
@@ -28,7 +28,7 @@ Therefore, our solution differentiates itself by combining task management, dead
 
 ### Smart Features
 
-**Done by:**
+**Done by: Everyone**
 
 The smart features extend this value by learning from previous activity to support decisions students would otherwise make by guessing. Duration estimates become more realistic because they are based on how long similar tasks actually took in the past which builds trust in plans and reduces replanning. Prioritization becomes consistent because pending work is ordered with the same criteria every time which lowers stress when deadlines pile up and makes it clear what to do next. Risk warnings and work period suggestions appear early because remaining workload is compared with available time and past completion patterns which helps groups act before delay becomes urgent and avoids last minute overload.
 
@@ -36,7 +36,7 @@ The smart features extend this value by learning from previous activity to suppo
 
 ### CAS Features
 
-**Done by:**
+**Done by: Everyone**
 
 The context aware features extend this value by reacting to the immediate situation without requiring history. Reminders and urgency highlights appear at the right moment based on deadline proximity so long term tasks are not forgotten and attention goes where it is most needed. Blocked tasks show their dependencies and attached resources stay with the task itself so files and responsibilities are not lost across chats. The board remains usable with or without connection and falls back to visible in app alerts when system notifications are unavailable so coordination continues even when context changes.
 
