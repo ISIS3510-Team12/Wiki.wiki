@@ -120,18 +120,28 @@ The following views are part of the application's authentication flow. The flow 
 
 ---
 
-### View 3 - [View Name]
+### View 3 - Profile Main View
 
-**Done by:**
+**Done by: Cristian**
 
-[Insert mockup]
+<img width="366" height="764" alt="profile_main_view" src="https://github.com/user-attachments/assets/1ed9a80a-8d60-45f2-9860-98424f70528c" />
 
-[Brief description.]
+This Profile view acts as your account's home base. It shows who you are at a glance and branches out into everything you might need to manage your personal details, recent activity, and app preferences.
 
 
 ---
 
-### View 4 - Task Overview
+### View 4 - Notifications view
+
+**Done by: Cristian**
+
+<img width="358" height="760" alt="notifications_view" src="https://github.com/user-attachments/assets/646cc93d-a385-4159-8085-deddd6760e75" />
+
+Notifications exist so nothing that happens in your groups slips past you. Each entry tells you exactly who did what and when, letting you spot urgent updates quickly and clear out the ones you've already handled.
+
+---
+
+### View 5 - Task Overview
 
 **Done by: Diego**
 
@@ -142,7 +152,7 @@ The idea of this Task overview is to have an idea of all the pending tasks for y
 
 ---
 
-### View 5 - All Tasks
+### View 6 - All Tasks
 
 **Done by: Diego**
 
@@ -151,15 +161,6 @@ The idea of this Task overview is to have an idea of all the pending tasks for y
 The idea of the All Tasks view is to provide a complete overview of every task across the user's groups in one place. This allows users to quickly search, review, and keep track of their responsibilities without having to switch between different group views. Tasks can be distinguished by their status, responsible member, and deadline, making it easier to identify what needs to be completed and prioritize upcoming work.
 
 
----
-
-### View 6 - [View Name]
-
-**Done by:**
-
-[Insert mockup]
-
-[Brief description.]
 
 ---
 
