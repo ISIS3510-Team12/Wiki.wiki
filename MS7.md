@@ -124,7 +124,7 @@ The following views are part of the application's authentication flow. The flow 
 
 **Done by: Cristian**
 
-<img width="1080" height="2424" alt="profile_main_view" src="https://github.com/user-attachments/assets/67e1ab65-cd0c-4279-b151-bd9532f1618b" />
+<img width="305" height="685" alt="profile_main_view" src="https://github.com/user-attachments/assets/67e1ab65-cd0c-4279-b151-bd9532f1618b" />
 
 This Profile view acts as your account's home base. It shows who you are at a glance and branches out into everything you might need to manage your personal details, recent activity, and app preferences.
 
@@ -135,7 +135,7 @@ This Profile view acts as your account's home base. It shows who you are at a gl
 
 **Done by: Cristian**
 
-<img width="1080" height="2424" alt="notifications_view" src="https://github.com/user-attachments/assets/40021edb-af87-4d21-827b-743ca907de75" />
+<img width="305" height="685" alt="notifications_view" src="https://github.com/user-attachments/assets/40021edb-af87-4d21-827b-743ca907de75" />
 
 Notifications exist so nothing that happens in your groups slips past you. Each entry tells you exactly who did what and when, letting you spot urgent updates quickly and clear out the ones you've already handled.
 
