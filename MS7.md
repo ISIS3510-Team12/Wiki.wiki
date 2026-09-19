@@ -208,6 +208,7 @@ This view is where the user can create a group. It lets the user choose a group 
 
 **Done by:** Victoria 
 
+<img width="278" height="592" alt="image" src="https://github.com/user-attachments/assets/3d6ac683-98d4-4824-b34f-cc9223a968db" />
 
 
 The Create Project view allows users to create a new project by providing its essential information, including the project name, description, and deadline. This view provides a simple way to define and organize a new project within a group.
