@@ -163,13 +163,13 @@ The idea of the All Tasks view is to provide a complete overview of every task a
 
 ---
 
-### View 7 - [View Name]
+### View 7 - Calendar
 
-**Done by:**
+**Done by: Shaiel**
 
-[Insert mockup]
+<img width="278" height="592" alt="image" src="https://github.com/user-attachments/assets/79da2b2a-a113-4880-83df-50166bde1950" />
 
-[Brief description.]
+This view shows the user's schedule on a scrollable day strip (draggable, with prev/next day arrows) grouped by month, making a scrollable calendar. Tapping any day filters the "Your schedule" list below to show only the tasks due that day, each card showing the task title, an optional priority tag, the assigned member, and its due label.
 
 ---
 
@@ -183,13 +183,13 @@ The idea of the All Tasks view is to provide a complete overview of every task a
 
 ---
 
-### View 9 - [View Name]
+### View 9 - Group Detail
 
-**Done by:**
+**Done by: Shaiel**
 
-[Insert mockup]
+<img width="277" height="593" alt="image" src="https://github.com/user-attachments/assets/627c7e33-1e58-46b1-ac15-a16caa01d0ff" />
 
-[Brief description.]
+This view shows a group's name and description, a scrollable row of member avatars, and the group's related projects/tasks as a list of cards (with due labels and an importance indicator where applicable). Includes a "Create project" action to add new work to the group.
 
 
 ---
