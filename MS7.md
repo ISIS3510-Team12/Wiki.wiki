@@ -204,23 +204,22 @@ This view is where the user can create a group. It lets the user choose a group 
 
 ---
 
-### View 11 - [View Name]
+### View 11 - Create Project
 
-**Done by:**
+**Done by:** Victoria 
 
-[Insert mockup]
 
-[Brief description.]
+
+The Create Project view allows users to create a new project by providing its essential information, including the project name, description, and deadline. This view provides a simple way to define and organize a new project within a group.
 
 ---
 
-### View 12 - [View Name]
+### View 12 - Project Detail
 
-**Done by:**
+**Done by:** Victoria
 
-[Insert mockup]
+<img width="277" height="593" alt="Captura de pantalla 2026-09-18 205754" src="https://github.com/user-attachments/assets/fc7d623a-dc6f-4bb2-8a48-cfccd3cc3ec1" />
 
-[Brief description.]
-
+The Project Detail view provides an overview of a specific project, allowing users to review its main information and track its progress. It brings together the project's details and related tasks in one place, helping users keep track of what needs to be completed.
 
 ---
