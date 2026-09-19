@@ -173,13 +173,13 @@ This view shows the user's schedule on a scrollable day strip (draggable, with p
 
 ---
 
-### View 8 - [View Name]
+### View 8 - All Groups
 
-**Done by:**
+**Done by: Manuela**
 
-[Insert mockup]
+<img width="278" height="592" alt="WhatsApp Image 2026-09-18 at 8 50 25 PM" src="https://github.com/user-attachments/assets/d58c44a1-835d-4fbb-9646-04960abe967a" />
 
-[Brief description.]
+This view provides a complete overview of all the groups the user belongs to. It is the means in which the user can easily access and keep track of all the groups and in which the user is able to search and select the group to navigate to the group detail where they will find the tasks, projects and users related to it. It is also the view where the user will found an action button to create new groups (navigate to "Create Group").
 
 ---
 
@@ -194,13 +194,13 @@ This view shows a group's name and description, a scrollable row of member avata
 
 ---
 
-### View 10 - [View Name]
+### View 10 - Create Group
 
-**Done by:**
+**Done by: Manuela**
 
-[Insert mockup]
+<img width="278" height="592" alt="WhatsApp Image 2026-09-18 at 8 50 37 PM" src="https://github.com/user-attachments/assets/14624ca1-178f-4055-ab96-2b6aae6cfca6" />
 
-[Brief description.]
+This view is where the user can create a group. It lets the user choose a group name, provide a description and select the members that will be part of the group. When the user is done creating the group, they will be able to visualize it in the "All Groups" view.
 
 ---
 
