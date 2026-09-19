@@ -11,8 +11,7 @@
   - [Smart Features](#smart-features)
   - [CAS Features](#cas-features)
 - [UI/UX Design](#uiux-design)
-- [UI/UX Prototype](#uiux-prototype)
-- [Figma Prototype](#figma-prototype)
+- [UI/UX Native](#uiux-native)
 
 ---
 
@@ -57,66 +56,25 @@ These aspects are applied to the prototype presented below.
 
 ---
 
-## UI/UX Prototype
+## UI/UX Native
 
-The UI/UX concepts and design decisions defined in MS6 are applied to the prototype and demonstrated through the following views.
-
-> Required views: **2 × X**, where X is the number of members of the group.
-
-For a group of 6 members:
-
-> **12 views are required.**
-
----
-
-### Auth View (Landing, Sign In and Sign Up)
+### View 1 - Sign In
 
 **Done by: Valeria**
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img
-        src="https://github.com/user-attachments/assets/4783ee6c-3524-45b2-8bfc-c5a88e22efa1"
-        width="220"
-        alt="Landing View"
-      />
-      <br>
-      <strong>Landing</strong>
-    </td>
-    <td align="center">
-      <img
-        src="https://github.com/user-attachments/assets/ea74af0f-81a1-4b94-b4d0-9c40481f9ec8"
-        width="220"
-        alt="Sign Up View"
-      />
-      <br>
-      <strong>Sign Up</strong>
-    </td>
-    <td align="center">
-      <img
-        src="https://github.com/user-attachments/assets/138f0e6a-de97-4958-852f-48c4af6a8ea0"
-        width="220"
-        alt="Sign In View"
-      />
-      <br>
-      <strong>Sign In</strong>
-    </td>
-  </tr>
-</table>
+<img width="305" height="685" alt="profile_main_view" src="https://github.com/user-attachments/assets/138f0e6a-de97-4958-852f-48c4af6a8ea0" />
 
-The following views are part of the application's authentication flow. The flow begins with the landing view, where users can click Get Started to navigate to the sign-up screen. From the sign-up screen, users who already have an account can navigate to the sign-in screen to access the application.
+This view corresponds to the Sign In View, where users already registered can authenticate.
 
 ---
 
-### View 2 - [View Name]
+### View 2 - Sign Up
 
-**Done by:**
+**Done by: Valeria**
 
-[Insert mockup]
+<img width="305" height="685" alt="profile_main_view" src="https://github.com/user-attachments/assets/ea74af0f-81a1-4b94-b4d0-9c40481f9ec8" />
 
-[Brief description of the view.]
-
+This view corresponds to the Sign-Up View, where users create their account.
 
 ---
 
