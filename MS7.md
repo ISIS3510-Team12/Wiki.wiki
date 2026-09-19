@@ -74,7 +74,7 @@ This view corresponds to the Sign In View, where users already registered can au
 
 <img width="305" height="685" alt="profile_main_view" src="https://github.com/user-attachments/assets/ea74af0f-81a1-4b94-b4d0-9c40481f9ec8" />
 
-This view corresponds to the Sign-Up View, where users create their account.
+This view corresponds to the Sign Up View, where users create their account.
 
 ---
 
