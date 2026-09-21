@@ -21,6 +21,7 @@
 | -------- | ----------- | -------- |
 | [MS6](MS6) | Value Proposition and UI/UX Design | September 12th, 2026 — 5:00 AM |
 | [MS7](MS7) | Extended Value Proposition and UI/UX Prototype |September 19th, 2026 — 5:00 AM |
+| [SPRINT2](Sprint2) | App Implementation | ? |
 
 
 ## Resources
