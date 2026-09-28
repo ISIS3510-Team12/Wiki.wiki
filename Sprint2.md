@@ -117,15 +117,21 @@
 
 ## Implemented Features
 
-| # | Feature Type | Implemented Functionality | Description | App | Done by |
-|---|---|---|---|---|---|
-| 1 | Sensor-Based Functionality |  |  |  |  |
-| 2 | Type 2 Business Question Functionality |  |  |  |  |
-| 3 | Context-Aware Functionality |  |  |  |  |
-| 4 | Smart Feature |  |  |  |  |
-| 5 | User Authentication |  |  |  |  |
-| 6 | External Services |  |  |  |  |
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Feature | View | Description | Feature Type | Done by
+-- | -- | -- | -- | --
+  |   |   | Sensor-Based Functionality | Flutter - Person / Kotlin - Person
+  |   |   | Type 2 Business Question Functionality | Flutter - Person / Kotlin - Person
+  |   |   | Context-Aware Functionality | Flutter - Person / Kotlin - Person
+  |   |   | Smart Feature | Flutter - Person / Kotlin - Person
+User Authentication | Signup and Signin | Firebase Authentication was implemented using email and password authentication, allowing users to create an account and sign in with their credentials. Google Sign-In was also integrated using OAuth 2.0, allowing users to authenticate with their Google account. | User Authentication | Flutter - Valeria / Kotlin - Diego
+  |   |   | External Services | Flutter - Person / Kotlin - Person
 
+</body></html><!--EndFragment-->
+</body>
+</html>
 ---
 
 ## Ethics Video
