@@ -2,7 +2,7 @@
 
 ## Useful Links
 
-- Power BI Dashboard: [BQ Dashboard](https://uniandes-my.sharepoint.com/:u:/r/personal/v_caro_uniandes_edu_co/Documents/ISIS-3510-Team-12/Sprint%202/BQ%20Dashboard.pbix?d=wdb6982b9baa04dafac66c67f4ded4f47&csf=1&web=1&e=Dj59UO)
+- Power BI Dashboard: [BQ Dashboard](https://uniandes-my.sharepoint.com/:u:/r/personal/v_caro_uniandes_edu_co/Documents/ISIS-3510-Team-12/Sprint%202/BQ%20Dashboard.pbix?d=wdb6982b9baa04dafac66c67f4ded4f47&csf=1&web=1&e=ZaRSDh)
 
 ## Table of Contents
 
