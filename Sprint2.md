@@ -117,14 +117,14 @@
 
 ## Implemented Features
 
-| Feature | View | Description | Feature Type | Done by |
-|---|---|---|---|---|
-|  |  |  | Sensor-Based Functionality | Flutter - Person / Kotlin - Person |
-|  |  |  | Type 2 Business Question Functionality | Flutter - Person / Kotlin - Person |
-|  |  |  | Context-Aware Functionality | Flutter - Person / Kotlin - Person |
-|  |  |  | Smart Feature | Flutter - Person / Kotlin - Person |
-| User Authentication | Signup and Signin | Allows the user to register and login using Firebase email/password authentication and the OAuth2 Google provider. | User Authentication | Flutter - Valeria / Kotlin - Diego |
-|  |  |  | External Services | Flutter - Person / Kotlin - Person |
+| Feature | View | Description | Feature Type | Responsible in Flutter | Responsible in Kotlin |
+|---|---|---|---|---|---|
+|  |  |  | Sensor-Based Functionality | Person | Person |
+|  |  |  | Type 2 Business Question Functionality | Person | Person |
+|  |  |  | Context-Aware Functionality | Person | Person |
+|  |  |  | Smart Feature | Person | Person |
+| User Authentication | Signup and Signin | Allows the user to register and login using Firebase email/password authentication and the OAuth2 Google provider. | User Authentication | Valeria | Diego |
+|  |  |  | External Services | Person | Person |
 ---
 
 ## Ethics Video
