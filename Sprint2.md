@@ -120,7 +120,7 @@
 | Feature | View | Description | Feature Type | Responsible in Flutter | Responsible in Kotlin |
 |---|---|---|---|---|---|
 |  |  |  | Sensor-Based Functionality | Person | Person |
-|  |  |  | Type 2 Business Question Functionality | Person | Person |
+|Due soon tasks|All view tasks  |Allows the user to answer the question of "Which upcoming tasks does the user have due in the next week?"  | Type 2 Business Question Functionality | ? | Diego |
 |  |  |  | Context-Aware Functionality | Person | Person |
 |  |  |  | Smart Feature | Person | Person |
 | User Authentication | Signup and Signin | Allows the user to register and login using Firebase email/password authentication and the OAuth2 Google provider. | User Authentication | Valeria | Diego |
