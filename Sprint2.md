@@ -9,6 +9,7 @@
 - [Business Questions](#business-questions)
 - [Analytics Pipeline](#analytics-pipeline)
 - [Architectural Design](#architectural-design)
+  - [General Architecture](#general-architecture)
   - [Kotlin Architecture](#kotlin-architecture)
   - [Flutter Architecture](#flutter-architecture)
 - [Implemented Views](#implemented-views)
