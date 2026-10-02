@@ -33,7 +33,7 @@
 
 ## Analytics Pipeline
 
-The analytics pipeline follows five steps: Data Source, Ingestion & Integration, Storage, Computation, and Presentation. It is used to collect and analyze Juggle app data in order to answer business questions.
+The analytics pipeline follows five steps: Data Source, Ingestion & Integration, Storage, Computation, and Presentation. It is used to collect and analyze  app data in order to answer business questions.
 
 ### Diagram
 
