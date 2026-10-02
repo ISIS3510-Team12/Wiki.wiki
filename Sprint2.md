@@ -97,11 +97,13 @@ The processed results are exported as **CSV data** and displayed in a dashboard 
   ![BQ4 Chart](path/to/bq4-chart.png)
 
 - **BQ5**
-  - **Type:** [BQ Type]
-  - **Question:** [Business Question 5]
-  - **Chart:** [Chart Type]
-
-  ![BQ5 Chart](path/to/bq5-chart.png)
+  - **Type:** 3
+  - **Question:** How long it takes for users to complete a task after first opening?
+  - **Chart:** Histogram
+  ---
+  
+  
+  <img width="700" alt="BQ_Dashboard" src="https://github.com/user-attachments/assets/d7fff8e3-b01f-4201-a077-f4d33a1fc6dd" />
 
 - **BQ6**
   - **Type:** [BQ Type]
