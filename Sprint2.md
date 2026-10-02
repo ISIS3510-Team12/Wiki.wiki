@@ -48,6 +48,37 @@
 
 <img width="100%" alt="Juggle Flutter Architecture - General" src="https://github.com/user-attachments/assets/ee8e8b8f-96d7-4497-80f8-dc3a09c0156c" />
 
+#### Description
+ 
+The mobile application architecture uses two Android versions of **Juggle** that provide the same functionality but are implemented with different technologies, supported by cloud-based backend services. It separates the frontend, authentication, backend logic, analytics, database, and storage into clear components. 
+ 
+#### 1. Frontend 
+ 
+- **Kotlin App:** Android version of Juggle implemented in Kotlin. 
+- **Flutter App:** Android version of Juggle implemented in Flutter using Dart. 
+- Both applications communicate with the backend through REST API requests. 
+ 
+#### 2. Authentication 
+ 
+- **Firebase Authentication:** Handles user registration and login using email/password or Google. 
+- After authentication, Firebase returns an **ID token**, which is included in API requests so the backend can verify the user. 
+ 
+#### 3. Backend / REST API 
+ 
+- **FastAPI:** Handles API requests, business logic, validation, authentication, authorization, and analytics. 
+- **Vercel:** Hosts and deploys the FastAPI backend. 
+ 
+#### 4. Database and Storage 
+ 
+- **Supabase Database:** Stores structured application data. 
+- **Supabase Storage:** Stores files such as images, documents, and uploaded assets. 
+- The backend manages database queries and storage operations. 
+ 
+#### 5. Analytics 
+ 
+- The backend includes a **custom analytics component** focused on answering business questions.
+
+
 ### Kotlin Architecture
 
 #### Overall Structure and Components
