@@ -44,6 +44,10 @@
 
 ## Architectural Design
 
+### General Architecture
+
+<img width="100%" alt="Juggle Flutter Architecture - General" src="https://github.com/user-attachments/assets/ee8e8b8f-96d7-4497-80f8-dc3a09c0156c" />
+
 ### Kotlin Architecture
 
 #### Overall Structure and Components
