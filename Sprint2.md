@@ -33,13 +33,82 @@
 
 ## Analytics Pipeline
 
-### Design Diagram
+The analytics pipeline follows five steps: Data Source, Ingestion & Integration, Storage, Computation, and Presentation. It is used to collect and analyze Juggle app data in order to answer business questions.
 
-### Implementation
+### Diagram
 
-### Rationale and Business Question Connection
+<img width="100%" alt="Juggle Flutter Architecture - Analytics Pipeline" src="https://github.com/user-attachments/assets/00e09769-896f-4254-9c13-3ed7cfa11406" />
 
-**Done by:**
+### **1. Data Source**
+
+The pipeline collects application data from Juggle, including:
+
+- **Tasks:** User-created task data.
+- **Screen Load Time:** Performance data related to how long screens take to load.
+
+### **2. Data Ingestion & Integration**
+
+The app receives data generated through user interaction and application activity, then sends the created records through the **REST API** to be stored in the database.
+
+### **3. Data Storage**
+
+The pipeline uses **Supabase PostgreSQL** as its storage layer.
+
+- **Supabase Database:** Stores the structured records collected by the application.
+
+### **4. Data Computation**
+
+The computation layer uses **FastAPI analytics and telemetry endpoints** to query and process the stored data.
+
+- These endpoints perform analytics queries and calculate the metrics required to answer business questions.
+
+### **5. Data Presentation**
+
+The processed results are exported as **CSV data** and displayed in a dashboard for analysis.
+
+### Presentation
+
+- **BQ1**
+  - **Type:** [BQ Type]
+  - **Question:** [Business Question 1]
+  - **Chart:** [Chart Type]
+
+  ![BQ1 Chart](path/to/bq1-chart.png)
+
+- **BQ2**
+  - **Type:** [BQ Type]
+  - **Question:** [Business Question 2]
+  - **Chart:** [Chart Type]
+
+  ![BQ2 Chart](path/to/bq2-chart.png)
+
+- **BQ3**
+  - **Type:** [BQ Type]
+  - **Question:** [Business Question 3]
+  - **Chart:** [Chart Type]
+
+  ![BQ3 Chart](path/to/bq3-chart.png)
+
+- **BQ4**
+  - **Type:** [BQ Type]
+  - **Question:** [Business Question 4]
+  - **Chart:** [Chart Type]
+
+  ![BQ4 Chart](path/to/bq4-chart.png)
+
+- **BQ5**
+  - **Type:** [BQ Type]
+  - **Question:** [Business Question 5]
+  - **Chart:** [Chart Type]
+
+  ![BQ5 Chart](path/to/bq5-chart.png)
+
+- **BQ6**
+  - **Type:** [BQ Type]
+  - **Question:** [Business Question 6]
+  - **Chart:** [Chart Type]
+
+  ![BQ6 Chart](path/to/bq6-chart.png)
 
 ---
 
