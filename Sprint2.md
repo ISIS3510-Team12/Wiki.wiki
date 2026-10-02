@@ -49,8 +49,20 @@
 #### Overall Structure and Components
 
 ##### Diagram
+<img width="70%" alt="Structure Diagram - Kotlin" src="https://github.com/user-attachments/assets/e17b2c62-4be3-4e59-adac-0064b0f1613c" />
 
 ##### Rationale
+The diagram shows how a request travels through the app and how the layers depend on each other. The idea is to separate responsibilities, so each layer only knows the one directly below it.
+
+We start at the UI, built with Jetpack Compose. The screens hold no business logic. They render state and report user events such as a tap or a search. When the state changes, the screen updates by itself because it observes the ViewModel. Shared components, such as the task card or the text fields, are reused across screens so the same visual element does not have to be written twice.
+
+The ViewModels hold that state and the logic that produces it. Each feature has its own ViewModel, and when the user does something it asks for data or sends a change. It exposes an immutable state that the UI observes, which keeps the screens simple and prevents the same logic from being duplicated in several places. If the logic changes, it changes in one place only.
+
+The Repositories are the boundary between the ViewModels and the data. The ViewModel works with domain objects and never deals with HTTP directly. The repository is the only layer that talks to the API and maps the responses into usable objects. This is why we could later replace the data source by changing only the repositories and leaving the rest of the app untouched.
+
+Below that, JuggleApi, the Retrofit interface, sends the requests, and the AuthInterceptor attaches the Firebase token before they reach the backend. Authentication is handled through Firebase.
+
+Finally, Dependencies is a Singleton that builds the repositories and the API once and provides them to the ViewModels, so the whole app shares one HTTP client and one authentication source.
 
 #### Component Interaction
 
