@@ -20,14 +20,14 @@
 
 ## Business Questions
 
-| # | Business Question | Type | App | Rationale | Changes After Feedback | Done by |
-|---|---|---|---|---|---|---|
-| 1 | Which types of tasks are created most frequently by students? | 4 |  |  |  | Valeria |
-| 2 | On average, how much time before deadline do students complete their tasks? | 4 |  |  |  | Manuela |
-| 3 | What is the average screen-load time for each major screen? | 1 |  |  |  | Victoria |
-| 4 | How many times per week does a user open a task detail and closes it without updating its progress? | 2 |  |  |  | Shaiel |
-| 5 | How long it takes for users to complete a task after first opening? | 3 |  |  |  | Diego |
-| 6 | Which upcoming tasks does the user have due in the next week? | 2 |  |  |  | Cristian |
+| # | Business Question | Type | Rationale | View | Done by |
+|---|---|---|---|---|---|
+| 1 | Which types of tasks are created most frequently by students? | 4 |  |  | Valeria |
+| 2 | On average, how much time before deadline do students complete their tasks? | 4 |  |  | Manuela |
+| 3 | What is the average screen-load time for each major screen? | 1 |  |  | Victoria |
+| 4 | How many times per week does a user open a task detail and closes it without updating its progress? | 2 |  |  | Shaiel |
+| 5 | How long it takes for users to complete a task after first opening? | 3 |  |  | Diego |
+| 6 | Which upcoming tasks does the user have due in the next week? | 2 |  |  | Cristian |
 
 ---
 
