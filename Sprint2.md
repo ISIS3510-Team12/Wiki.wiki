@@ -60,7 +60,12 @@
 
 #### Design Patterns and Architectural Tactics
 
-| # | Architectural Contribution | Design Pattern or Tactic | Rationale | Done by | Example |
+<img width="70%" alt="Design Patterns" src="https://github.com/user-attachments/assets/4a8730ca-dc7f-4a8f-bd9f-359d6b5b3c6c" />
+
+Here is the explanation of each of our Design Patterns:
+
+
+| # | Architectural Contribution | Design Pattern or Tactic | Rationale | Done by | Example| 
 | --- | --- | --- | --- | --- | --- |
 | 1 | Centralized creation of the shared services (one HTTP client, one authentication source, one instance of each repository) | Singleton | We used it so the app builds a single FirebaseAuth, HTTP client, and set of repositories in Dependencies.kt and reuses them everywhere. This avoids re-creating connections on every request and guarantees that every feature works with the same state. |Diego|<img alt="image" src="https://github.com/user-attachments/assets/2bfbc2bf-0eeb-4fe7-a22e-7d42a4406d65" />|
 | 2 | A simple entry point into a fairly complex data layer | Facade | We used it so Dependencies hides how Firebase, Retrofit, serialization, and the repositories are assembled behind a few properties, while each repository offers high level calls such as taskRepository.getAllTasks(...). This keeps our business logic separate from the data logic, so a change in an underlying detail stays behind the facade instead of spreading through the codebase. |Manuela|<img alt="image" src="https://github.com/user-attachments/assets/9f0b838c-22e5-4305-ba10-a51a3d79af2f" />|
