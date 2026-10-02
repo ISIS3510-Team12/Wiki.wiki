@@ -48,7 +48,7 @@ The pipeline collects application data from Juggle, including:
 
 ### **2. Data Ingestion & Integration**
 
-The app receives data generated through user interaction and application activity, then sends the created records through the **REST API** to be stored in the database.
+The app collects user and application data and sends it through the REST API to the database.
 
 ### **3. Data Storage**
 
@@ -65,8 +65,6 @@ The computation layer uses **FastAPI analytics and telemetry endpoints** to quer
 ### **5. Data Presentation**
 
 The processed results are exported as **CSV data** and displayed in a dashboard for analysis.
-
-### Presentation
 
 - **BQ1**
   - **Type:** [BQ Type]
