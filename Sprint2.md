@@ -67,11 +67,13 @@ The computation layer uses **FastAPI analytics and telemetry endpoints** to quer
 The processed results are exported as **CSV data** and displayed in a dashboard for analysis.
 
 - **BQ1**
-  - **Type:** [BQ Type]
-  - **Question:** [Business Question 1]
-  - **Chart:** [Chart Type]
+  - **Type:** 4
+  - **Question:** Which types of tasks are created most frequently by students?
+  - **Chart:** Bar Chart
+  ---
+    
+    <img width="700" alt="BQ_Dashboard" src="https://github.com/user-attachments/assets/a1253356-88d6-4c1e-afb8-ff1ab6a6263d" />
 
-  ![BQ1 Chart](path/to/bq1-chart.png)
 
 - **BQ2**
   - **Type:** [BQ Type]
@@ -119,7 +121,7 @@ The processed results are exported as **CSV data** and displayed in a dashboard 
 
 #### Description
  
-The mobile application architecture uses two Android versions of **Juggle** that provide the same functionality but are implemented with different technologies, supported by cloud-based backend services.
+The mobile application architecture uses two Android versions of **Juggle** that provide the same functionality but are implemented with different technologies, supported by backend services.
 
 #### 1. Frontend
 
