@@ -71,8 +71,7 @@ The processed results are exported as **CSV data** and displayed in a dashboard 
   - **Question:** Which types of tasks are created most frequently by students?
   - **Chart:** Bar Chart
   ---
-    
-    <img width="700" alt="BQ_Dashboard" src="https://github.com/user-attachments/assets/a1253356-88d6-4c1e-afb8-ff1ab6a6263d" />
+  <img width="800" alt="BQ Dashboard" src="https://github.com/user-attachments/assets/e21118b9-a27c-4f6c-99b0-e4b006b8981b" />
 
 
 - **BQ2**
@@ -101,16 +100,17 @@ The processed results are exported as **CSV data** and displayed in a dashboard 
   - **Question:** How long it takes for users to complete a task after first opening?
   - **Chart:** Histogram
   ---
-  
-  
-  <img width="700" alt="BQ_Dashboard" src="https://github.com/user-attachments/assets/d7fff8e3-b01f-4201-a077-f4d33a1fc6dd" />
+   <img width="800" alt="BQ Dashboard (1)" src="https://github.com/user-attachments/assets/86376f08-5973-4f99-ac81-e3f54f8cab1e" />
 
+  
 - **BQ6**
-  - **Type:** [BQ Type]
-  - **Question:** [Business Question 6]
-  - **Chart:** [Chart Type]
+  - **Type:** 2
+  - **Question:** Which upcoming tasks does the user have due in the next week?
+  - **Chart:** Task List
 
-  ![BQ6 Chart](path/to/bq6-chart.png)
+  ---
+   <img width="800" alt="BQ Dashboard (2)" src="https://github.com/user-attachments/assets/b02937b7-c41e-46b8-9c7f-03335cd40e11" />
+
 
 ---
 
