@@ -176,7 +176,19 @@ Finally, Dependencies is a Singleton that builds the repositories and the API on
 
 ##### Diagram
 
+<img width="70%" alt="Components Diagram - Kotlin" src="https://github.com/user-attachments/assets/4b97ecfc-e2b4-4b48-bd6a-f2263b840680" />
+
 ##### Rationale
+
+The diagram shows how the app is built and how the pieces fit together. Each part has one job and only talks to the part directly below it.
+At the top sits AppRoot, which decides which screen appears. Every screen the app can show is listed in one place, called NavigationDestination, so adding a new one means adding it to that list and nowhere else.
+
+Below that are the screens, grouped by feature, so each column is a complete piece of the app. Screens are deliberately simple. They show what is happening and report what the user did, such as a tap, a filter, or a form.
+
+That deciding happens in the ViewModels, one set per feature. When the user taps something, the ViewModel works out what it means and produces the new state, and the screen redraws to match. Because screens keep nothing of their own, there is only ever one version of what the user is looking at, and the logic for a feature stays gathered in one place.
+
+Underneath sit the repositories, where everything above them works with ordinary things like tasks and groups and knows nothing about the internet. They are the only part that makes requests, turning the answers back into something the app can use. JuggleApi handles those requests. Before any is sent, the AuthInterceptor adds the user's identity, so login is dealt with in one place and never by a screen. The request then travels to the backend.
+
 
 #### Design Patterns and Architectural Tactics
 
