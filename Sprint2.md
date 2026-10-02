@@ -50,7 +50,7 @@
 
 #### Description
  
-The mobile application architecture uses two Android versions of **Juggle** that provide the same functionality but are implemented with different technologies, supported by cloud-based backend services. It separates the frontend, authentication, backend logic, analytics, database, and storage into clear components. 
+The mobile application architecture uses two Android versions of **Juggle** that provide the same functionality but are implemented with different technologies, supported by cloud-based backend services.
  
 #### 1. Frontend 
  
