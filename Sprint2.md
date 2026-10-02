@@ -60,11 +60,11 @@
 
 #### Design Patterns and Architectural Tactics
 
-| # | Architectural Contribution | Design Pattern or Tactic | Rationale | Done by |
-| --- | --- | --- | --- | --- |
-| 1 | Centralized creation of the shared services (one HTTP client, one authentication source, one instance of each repository) | Singleton | We used it so the app builds a single FirebaseAuth, HTTP client, and set of repositories in Dependencies.kt and reuses them everywhere. This avoids re-creating connections on every request and guarantees that every feature works with the same state. |Diego|
-| 2 | A simple entry point into a fairly complex data layer | Facade | We used it so Dependencies hides how Firebase, Retrofit, serialization, and the repositories are assembled behind a few properties, while each repository offers high level calls such as taskRepository.getAllTasks(...). This keeps our business logic separate from the data logic, so a change in an underlying detail stays behind the facade instead of spreading through the codebase. |Manuela|
-| 3 | Abstraction of data querying and mapping between the domain and the data layers | Repository | We used it so the ViewModels work with domain objects instead of the JSONs themselves, where the repositories sit between them and JuggleApi with its DTOs. As a result, we could replace the data source by changing only the repository classes and leaving the rest of the app untouched. |Shaiel|
+| # | Architectural Contribution | Design Pattern or Tactic | Rationale | Done by | Example |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Centralized creation of the shared services (one HTTP client, one authentication source, one instance of each repository) | Singleton | We used it so the app builds a single FirebaseAuth, HTTP client, and set of repositories in Dependencies.kt and reuses them everywhere. This avoids re-creating connections on every request and guarantees that every feature works with the same state. |Diego|<img alt="image" src="https://github.com/user-attachments/assets/2bfbc2bf-0eeb-4fe7-a22e-7d42a4406d65" />|
+| 2 | A simple entry point into a fairly complex data layer | Facade | We used it so Dependencies hides how Firebase, Retrofit, serialization, and the repositories are assembled behind a few properties, while each repository offers high level calls such as taskRepository.getAllTasks(...). This keeps our business logic separate from the data logic, so a change in an underlying detail stays behind the facade instead of spreading through the codebase. |Manuela|<img alt="image" src="https://github.com/user-attachments/assets/9f0b838c-22e5-4305-ba10-a51a3d79af2f" />|
+| 3 | Abstraction of data querying and mapping between the domain and the data layers | Repository | We used it so the ViewModels work with domain objects instead of the JSONs themselves, where the repositories sit between them and JuggleApi with its DTOs. As a result, we could replace the data source by changing only the repository classes and leaving the rest of the app untouched. |Shaiel|<img alt="image" src="https://github.com/user-attachments/assets/76fb7439-0470-470d-8112-93368dc0e043" />|
 
 #### Architecture Implementation
 
