@@ -70,7 +70,7 @@ The mobile application architecture uses two Android versions of **Juggle** that
  
 #### 4. Database and Storage 
  
-- **Supabase Database:** Stores structured application data. 
+- **Supabase Database:** Stores structured application data such as users, records, and other persistent information. 
 - **Supabase Storage:** Stores files such as images, documents, and uploaded assets. 
 - The backend manages database queries and storage operations. 
  
