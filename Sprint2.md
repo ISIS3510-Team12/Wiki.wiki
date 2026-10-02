@@ -151,15 +151,16 @@ The mobile application architecture uses two Android versions of **Juggle** that
 - **Supabase Database:** Stores the application's structured data.
 - **Supabase Storage:** Handles files and uploaded assets.
 - The repositories perform the required database queries and storage operations.
+## Kotlin Architecture
 
-### Kotlin Architecture
+### Overall Structure and Components
 
-#### Overall Structure and Components
+#### Diagram
 
-##### Diagram
 <img width="70%" alt="Structure Diagram - Kotlin" src="https://github.com/user-attachments/assets/e17b2c62-4be3-4e59-adac-0064b0f1613c" />
 
-##### Rationale
+#### Rationale
+
 The diagram shows how a request travels through the app and how the layers depend on each other. The idea is to separate responsibilities, so each layer only knows the one directly below it.
 
 We start at the UI, built with Jetpack Compose. The screens hold no business logic. They render state and report user events such as a tap or a search. When the state changes, the screen updates by itself because it observes the ViewModel. Shared components, such as the task card or the text fields, are reused across screens so the same visual element does not have to be written twice.
@@ -172,15 +173,16 @@ Below that, JuggleApi, the Retrofit interface, sends the requests, and the AuthI
 
 Finally, Dependencies is a Singleton that builds the repositories and the API once and provides them to the ViewModels, so the whole app shares one HTTP client and one authentication source.
 
-#### Component Interaction
+### Component Interaction
 
-##### Diagram
+#### Diagram
 
 <img width="70%" alt="Components Diagram - Kotlin" src="https://github.com/user-attachments/assets/4b97ecfc-e2b4-4b48-bd6a-f2263b840680" />
 
-##### Rationale
+#### Rationale
 
 The diagram shows how the app is built and how the pieces fit together. Each part has one job and only talks to the part directly below it.
+
 At the top sits AppRoot, which decides which screen appears. Every screen the app can show is listed in one place, called NavigationDestination, so adding a new one means adding it to that list and nowhere else.
 
 Below that are the screens, grouped by feature, so each column is a complete piece of the app. Screens are deliberately simple. They show what is happening and report what the user did, such as a tap, a filter, or a form.
@@ -189,25 +191,31 @@ That deciding happens in the ViewModels, one set per feature. When the user taps
 
 Underneath sit the repositories, where everything above them works with ordinary things like tasks and groups and knows nothing about the internet. They are the only part that makes requests, turning the answers back into something the app can use. JuggleApi handles those requests. Before any is sent, the AuthInterceptor adds the user's identity, so login is dealt with in one place and never by a screen. The request then travels to the backend.
 
+### Design Patterns and Architectural Tactics
 
-#### Design Patterns and Architectural Tactics
+#### Diagram
 
 <img width="70%" alt="Design Patterns" src="https://github.com/user-attachments/assets/4a8730ca-dc7f-4a8f-bd9f-359d6b5b3c6c" />
 
+#### Explanation
+
 Here is the explanation of each of our Design Patterns:
 
+| # | Architectural Contribution | Design Pattern or Tactic | Rationale | Done by | Example |
+|---|---|---|---|---|---|
+| 1 | Centralized creation of the shared services (one HTTP client, one authentication source, one instance of each repository) | Singleton | We used it so the app builds a single FirebaseAuth, HTTP client, and set of repositories in Dependencies.kt and reuses them everywhere. This avoids re-creating connections on every request and guarantees that every feature works with the same state. | Diego | <img alt="image" src="https://github.com/user-attachments/assets/2bfbc2bf-0eeb-4fe7-a22e-7d42a4406d65" /> |
+| 2 | A simple entry point into a fairly complex data layer | Facade | We used it so Dependencies hides how Firebase, Retrofit, serialization, and the repositories are assembled behind a few properties, while each repository offers high level calls such as taskRepository.getAllTasks(...). This keeps our business logic separate from the data logic, so a change in an underlying detail stays behind the facade instead of spreading through the codebase. | Manuela | <img alt="image" src="https://github.com/user-attachments/assets/9f0b838c-22e5-4305-ba10-a51a3d79af2f" /> |
+| 3 | Abstraction of data querying and mapping between the domain and the data layers | Repository | We used it so the ViewModels work with domain objects instead of the JSONs themselves, where the repositories sit between them and JuggleApi with its DTOs. As a result, we could replace the data source by changing only the repository classes and leaving the rest of the app untouched. | Shaiel | <img alt="image" src="https://github.com/user-attachments/assets/76fb7439-0470-470d-8112-93368dc0e043" /> |
 
-| # | Architectural Contribution | Design Pattern or Tactic | Rationale | Done by | Example| 
-| --- | --- | --- | --- | --- | --- |
-| 1 | Centralized creation of the shared services (one HTTP client, one authentication source, one instance of each repository) | Singleton | We used it so the app builds a single FirebaseAuth, HTTP client, and set of repositories in Dependencies.kt and reuses them everywhere. This avoids re-creating connections on every request and guarantees that every feature works with the same state. |Diego|<img alt="image" src="https://github.com/user-attachments/assets/2bfbc2bf-0eeb-4fe7-a22e-7d42a4406d65" />|
-| 2 | A simple entry point into a fairly complex data layer | Facade | We used it so Dependencies hides how Firebase, Retrofit, serialization, and the repositories are assembled behind a few properties, while each repository offers high level calls such as taskRepository.getAllTasks(...). This keeps our business logic separate from the data logic, so a change in an underlying detail stays behind the facade instead of spreading through the codebase. |Manuela|<img alt="image" src="https://github.com/user-attachments/assets/9f0b838c-22e5-4305-ba10-a51a3d79af2f" />|
-| 3 | Abstraction of data querying and mapping between the domain and the data layers | Repository | We used it so the ViewModels work with domain objects instead of the JSONs themselves, where the repositories sit between them and JuggleApi with its DTOs. As a result, we could replace the data source by changing only the repository classes and leaving the rest of the app untouched. |Shaiel|<img alt="image" src="https://github.com/user-attachments/assets/76fb7439-0470-470d-8112-93368dc0e043" />|
+### Architecture Implementation (MVVM)
 
-#### Architecture Implementation
+We chose MVVM because it is the architecture Google recommends for Android and the one Jetpack, its official UI toolkit, is designed around. Separating the user interface, the logic and the data keeps each piece small on its own, and it makes features easier to work on in parallel, which matters for a project with several people contributing to it at once like this case.
 
 | # | Implemented Component | Description | Done by |
 |---|---|---|---|
-| 1 |  |  |  |
+| 1 | View | The screens the user sees and touches, built with Jetpack Compose and grouped by feature. They render the current state and report user actions such as taps, filters and form input, without making any decisions of their own | Everyone |
+| 2 | ViewModel | The logic layer between the screens and the data. Each feature has its own, and it receives the user's actions, works out what they mean, and produces the state that the screens redraw from. Keeping it separate means the logic for a feature is written once instead of being repeated across its screens | Everyone |
+| 3 | Model | The data layer, made up of the repositories, the Retrofit API and the serializable models. This is the only part that talks to the internet, and its job is to bring the answers back and turn them into objects the app can use. Everything above it works with ordinary things such as tasks, groups and projects | Everyone |
 
 ### Flutter Architecture
 
