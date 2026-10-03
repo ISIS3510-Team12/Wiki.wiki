@@ -82,11 +82,11 @@ The processed results are exported as **CSV data** and displayed in a dashboard 
   ![BQ2 Chart](path/to/bq2-chart.png)
 
 - **BQ3**
-  - **Type:** [BQ Type]
-  - **Question:** [Business Question 3]
-  - **Chart:** [Chart Type]
-
-  ![BQ3 Chart](path/to/bq3-chart.png)
+  - **Type:** 1
+  - **Question:** What is the average screen-load time for each major screen?
+  - **Chart:** Bar graph
+  ---
+  <img width="384" height="214" alt="image" src="https://github.com/user-attachments/assets/afab9a7e-73fd-473e-b9df-940f974accc7" />
 
 - **BQ4**
   - **Type:** [BQ Type]
