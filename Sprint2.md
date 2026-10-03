@@ -315,3 +315,5 @@ We chose MVVM (Model-View-ViewModel) because it separates the user interface fro
 ---
 
 ## Ethics Video
+Here you can find our Ethics video:
+https://youtu.be/eDBalcmK3J0
