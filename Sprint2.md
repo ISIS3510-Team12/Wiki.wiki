@@ -75,11 +75,11 @@ The processed results are exported as **CSV data** and displayed in a dashboard 
 
 
 - **BQ2**
-  - **Type:** [BQ Type]
-  - **Question:** [Business Question 2]
-  - **Chart:** [Chart Type]
+  - **Type:** 1
+  - **Question:** On average, how many hours before students complete their tasks?
+  - **Chart:** Histogram
 
-  ![BQ2 Chart](path/to/bq2-chart.png)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2d0fe20c-8791-413f-bdcb-28f77e12d1f0" />
 
 - **BQ3**
   - **Type:** 1
