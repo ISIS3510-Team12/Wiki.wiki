@@ -218,21 +218,33 @@ We chose MVVM because it is the architecture Google recommends for Android and t
 | 2 | ViewModel | The logic layer between the screens and the data. Each feature has its own, and it receives the user's actions, works out what they mean, and produces the state that the screens redraw from. Keeping it separate means the logic for a feature is written once instead of being repeated across its screens | Everyone |
 | 3 | Model | The data layer, made up of the repositories, the Retrofit API and the serializable models. This is the only part that talks to the internet, and its job is to bring the answers back and turn them into objects the app can use. Everything above it works with ordinary things such as tasks, groups and projects | Everyone |
 
-### Flutter Architecture
+## Flutter Architecture
 
-#### Overall Structure and Components
+### Overall Structure and Components
 
-##### Diagram
+#### Diagram
 
-##### Rationale
+<img width="70%" alt="Juggle Flutter Architecture - Overall" src="https://github.com/user-attachments/assets/f46aed91-6c45-4c3d-b2a1-4d6d88c1f624" />
 
-#### Component Interaction
+#### Rationale
 
-##### Diagram
+### Component Interaction
 
-##### Rationale
+#### Diagram
+
+#### Rationale
 
 #### Design Patterns and Architectural Tactics
+
+#### Diagram
+
+<img width="70%" alt="Juggle Flutter Architecture - Patterns" src="https://github.com/user-attachments/assets/a76b5d7f-53ba-4848-a1cb-d4bafb67f2f5" />
+
+#### Explanation
+
+### Architecture Implementation (MVVM)
+
+#### Explanation
 
 | # | Architectural Contribution | Design Pattern or Tactic | Rationale | Done by |
 |---|---|---|---|---|
