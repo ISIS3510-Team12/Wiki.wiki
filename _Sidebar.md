@@ -8,3 +8,5 @@
 ## Sprint 2
 ### Micro Sprints
 [MS6](MS6) | [MS7](MS7) 
+### Sprint 2
+[SPRINT2](Sprint2)
