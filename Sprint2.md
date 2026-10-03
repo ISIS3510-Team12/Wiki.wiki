@@ -293,12 +293,12 @@ We chose MVVM (Model-View-ViewModel) because it separates the user interface fro
 
 | # | View | Description | App | Done by |
 |---|---|---|---|---|
-| 1 |  |  |  | Valeria |
-| 2 |  |  |  | Manuela |
-| 3 |  |  |  | Victoria |
-| 4 |  |  |  | Shaiel |
-| 5 |  |  |  | Diego |
-| 6 |  |  |  | Cristian |
+| 1 |  |  | Flutter | Valeria |
+| 2 |  |  | Kotlin | Manuela |
+| 3 |  |  | Flutter | Victoria |
+| 4 |  |  | Kotlin | Shaiel |
+| 5 |  |  | Kotlin | Diego |
+| 6 |  |  | Flutter | Cristian |
 
 ---
 
