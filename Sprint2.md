@@ -308,7 +308,7 @@ We chose MVVM (Model-View-ViewModel) because it separates the user interface fro
 |---|---|---|---|---|---|
 |Take evidence of a task|Task creation and Task Detail  | Allows the user to use the camera to take a photo of an evidence in the completition of a task if needed.| Sensor-Based Functionality | Cristian | Diego |
 |Due soon tasks|All view tasks  |Allows the user to answer the question of "Which upcoming tasks does the user have due in the next week?"  | Type 2 Business Question Functionality | Cristian | Diego |
-|Notification of pending tasks based on saved location|Notifications drawer |Based on a saved location by the user, the app notifies them of their pending tasks for the day| Context-Aware Functionality | Person | Shaiel |
+|Notification of pending tasks based on saved location|Notifications drawer |Based on a saved location by the user, the app notifies them of their pending tasks for the day| Context-Aware Functionality | Cristian | Shaiel |
 |Prediction of risk in task completition based on pace|Project detail|Based on the pace the group has had in completing tasks, the app estimates if the current rate is not enough to mark all tasks as completed taking into account the deadline.| Smart Feature | Victoria | Manuela |
 | User Authentication | Signup and Signin | Allows the user to register and login using Firebase email/password authentication and the OAuth2 Google provider. | User Authentication | Valeria | Diego |
 |Connection to Map API|Preferred Location selection|Allows the user to search for and select a preferred location using a map API, which can then be used to provide location based task notifications. | External Services | Valeria | Shaiel |
