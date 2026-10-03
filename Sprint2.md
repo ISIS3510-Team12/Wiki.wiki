@@ -251,13 +251,13 @@ The Providers set up and share these Dio, Firebase Auth, and the repositories so
 
 The diagram shows how the app is organized by layers. Each view talks to its own ViewModel, and the ViewModels talk to a shared set of repositories. The views never reach the backend, Firebase, or device services directly.
 
-At the top is AppRoot. It wraps the app in a ProviderScope and a MaterialApp whose navigation is driven by GoRouter. That is the entry point: it provides dependencies to the rest of the app and decides which screen is shown.
+At the top is AppRoot. It wraps the app in a ProviderScope and a MaterialApp whose navigation is driven by GoRouter. That is the entry point, it provides dependencies to the rest of the app and decides which screen is shown.
 
 The View layer is the Flutter UI, grouped by feature. Auth has the landing, signin, and signup screens. Home and Calendar, Tasks, Projects, Groups, and Profile each have their own screens. Beside them sit the shell components the custom navigation bar, the custom app bar, the theme, and other shared widgets which are reused across screens instead of being written once per feature. A screen only renders state and reports what the user did.
 
 The ViewModel layer mirrors those features. Auth, Home, Calendar, Tasks, Projects, Groups, and Profile each have a ViewModel that holds the state and the logic for that screen. Two pieces sit beside the features rather than inside one of them: RouterNotifier, which tells GoRouter when navigation should change, and ArrivalReminderSync, which keeps arrival reminders in step with the rest of the app. A ViewModel does not know how data is fetched. It asks a repository and exposes the result for the screen to observe.
 
-The Model layer is where data actually lives. The repositories, exposed as Riverpod providers, cover auth, user, task, group, project, notifications, settings, telemetry, location, device location, and arrival reminders. They are the only layer that talks to the outside world. Dio, with the UserTokenInterceptor, sends requests to the FastAPI backend and attaches the Firebase ID token first. Firebase Auth is the source of that token. Domain models — Task, Project, Group, User are the objects the rest of the app works with. Device services cover GPS, geofencing, and notifications, which the repositories use for location and reminders.
+The Model layer is where data actually lives. The repositories, exposed as Riverpod providers, cover auth, user, task, group, project, notifications, settings, telemetry, location, device location, and arrival reminders. They are the only layer that talks to the outside world. Dio, with the UserTokenInterceptor, sends requests to the FastAPI backend and attaches the Firebase ID token first. Firebase Auth is the source of that token. Domain models Task, Project, Group, User are the objects the rest of the app works with. Device services cover GPS, geofencing, and notifications, which the repositories use for location and reminders.
 
 ### Design Patterns and Architectural Tactics
 
@@ -267,12 +267,11 @@ The Model layer is where data actually lives. The repositories, exposed as River
 
 #### Explanation
 
-| # | Architectural Contribution | Design Pattern or Tactic | Rationale | Done by |
-|---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-
+| # | Architectural Contribution | Design Pattern or Tactic | Rationale | Done by | Example |
+|---|---|---|---|---|---|
+| 1 | One shared instance of Firebase Auth and Google Sign-In is used by the whole app, so every feature sees the same signed-in user. | Singleton, exposed through a Riverpod Provider | Auth is a shared resource, not something each screen should own. Creating it once avoids opening a new connection to Firebase from every feature, and putting it behind a provider lets us replace it in tests. | Valeria | <img alt="Singleton" src="https://github.com/user-attachments/assets/5caac33e-1bd6-4d77-be2e-b389419a0ad8" /> |
+| 2 | Day and week views can be swapped without the ViewModel knowing how each one selects its tasks. | Strategy | Day and week filter tasks differently, but the screen should not care which one is active. An abstract getSchedule lets us add another view later by writing a new class instead of changing the ones that already work. | Victoria | <img alt="Strategy 1" src="https://github.com/user-attachments/assets/e5d4011a-1374-4368-b85c-68c4a32e1c27" /> <img alt="Strategy 2" src="https://github.com/user-attachments/assets/3cd3e494-8467-4659-b4c7-e687f3266d17" /> |
+| 3 | Data access is hidden behind repositories, so ViewModels work with domain objects and never see HTTP, JSON, or endpoint paths. | Repository | The screens should not depend on how the backend is shaped. The repository is the only place that calls Dio, merges the two task responses, and maps the JSON into Task objects. If the API changes, only the repository has to change. | Cristian | <img alt="Repository" src="https://github.com/user-attachments/assets/0870dd74-8e04-4d82-86bc-d653b3c7b32a" /> |
 
 ### Architecture Implementation (MVVM)
 
