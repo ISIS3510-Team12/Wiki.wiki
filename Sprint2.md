@@ -293,31 +293,31 @@ We chose MVVM (Model-View-ViewModel) because it separates the user interface fro
 
 | # | View | Description | Flutter name | Kotlin name |
 |---|---|---|---|---|
-| 1 | Initial Screen | Landing screen with the Juggle logo and a "Get started" button that leads to sign up. | Valeria | |
-| 2 | Sign In | Lets the user log in with email and password or with Google. | Valeria | |
-| 3 | Sign Up | Lets the user create an account with email and password or with Google. | Valeria | |
-| 4 | Home - Recent Activity | Home overview with today's counters and the "Recent activity" tab. | Valeria | |
-| 5 | Home - Upcoming Tasks | Home overview with today's counters and the "Upcoming tasks" tab. | Valeria | |
-| 6 | Home - Quick Actions Pop Up | Bottom sheet over Home with shortcuts to add a task or create a group. | Valeria | |
-| 7 | Profile | Shows the user's name and access to Profile Information, Notifications and Settings. | Valeria | |
-| 8 | Profile Information | Shows the user's first name, last name and email. | Cristian | |
-| 9 | Notifications | Lists the notifications the user has received. | Cristian | |
-| 10 | Settings | App preferences, including sound and vibration and the location reminders entry, and sign out. | Cristian | |
-| 11 | Location reminders | Lets the user pick a place on a map and a radius to be reminded of pending tasks when nearby. |  Cristian | |
-| 12 | Tasks | Tasks of the current group: the user's pending tasks and the group's pending tasks, with search. | Cristian | |
-| 13 | All tasks | Lists every task with filters such as due soon. | Cristian | |
-| 14 | Group Drawer | Side drawer to switch between groups, open all tasks or create a group. | Cristian | |
-| 15 | Create Task | Form to create a task: group, project, type, deadline, assignees, priority and photo. | Cristian | |
-| 16 | Edit Task | Form to change the details of an existing task. | Cristian | |
-| 17 | View Task | Task detail with status, deadline, reminder, assigned members, related tasks and actions. | Cristian | |
-| 18 | Groups | Searchable list of the user's groups with a button to create a new one. | Victoria | |
-| 19 | Group detail | Shows a group's members and related projects, with access to edit the group and create a project. | Victoria | |
-| 20 | New Group | Form to create a group with a name, a description and its members. | Victoria | |
-| 21 | Edit Group | Form to change a group's name, description and members. | Victoria | |
-| 22 | Project Detail | Shows a project's progress, deadline, current pace and its tasks filtered by status. | Victoria | |
-| 23 | Project Detail - Pace Warning | Project detail with a warning when the current pace will not finish all tasks before the deadline. | Victoria | |
-| 24 | Create Project | Form to create a project with a name, a description and a deadline. | Victoria | |
-| 25 | Calendar | Weekly calendar with the user's schedule for the selected day. | Victoria | |
+| 1 | Initial Screen | Landing screen with the Juggle logo and a "Get started" button that leads to sign up. | Valeria | Diego |
+| 2 | Sign In | Lets the user log in with email and password or with Google. | Valeria | Diego |
+| 3 | Sign Up | Lets the user create an account with email and password or with Google. | Valeria | Diego |
+| 4 | Home - Recent Activity | Home overview with today's counters and the "Recent activity" tab. | Valeria | Manuela |
+| 5 | Home - Upcoming Tasks | Home overview with today's counters and the "Upcoming tasks" tab. | Valeria | Manuela |
+| 6 | Home - Quick Actions Pop Up | Bottom sheet over Home with shortcuts to add a task or create a group. | Valeria | Manuela |
+| 7 | Profile | Shows the user's name and access to Profile Information, Notifications and Settings. | Valeria | Shaiel |
+| 8 | Profile Information | Shows the user's first name, last name and email. | Cristian | Shaiel |
+| 9 | Notifications | Lists the notifications the user has received. | Cristian | Manuela |
+| 10 | Settings | App preferences, including sound and vibration and the location reminders entry, and sign out. | Cristian | Shaiel |
+| 11 | Location reminders | Lets the user pick a place on a map and a radius to be reminded of pending tasks when nearby. |  Cristian | Shaiel |
+| 12 | Tasks | Tasks of the current group: the user's pending tasks and the group's pending tasks, with search. | Cristian | Diego |
+| 13 | All tasks | Lists every task with filters such as due soon. | Cristian | Diego |
+| 14 | Group Drawer | Side drawer to switch between groups, open all tasks or create a group. | Cristian | Diego |
+| 15 | Create Task | Form to create a task: group, project, type, deadline, assignees, priority and photo. | Cristian | Diego |
+| 16 | Edit Task | Form to change the details of an existing task. | Cristian | Diego |
+| 17 | View Task | Task detail with status, deadline, reminder, assigned members, related tasks and actions. | Cristian | Diego |
+| 18 | Groups | Searchable list of the user's groups with a button to create a new one. | Victoria | Manuela |
+| 19 | Group detail | Shows a group's members and related projects, with access to edit the group and create a project. | Victoria | Shaiel |
+| 20 | New Group | Form to create a group with a name, a description and its members. | Victoria | Manuela |
+| 21 | Edit Group | Form to change a group's name, description and members. | Victoria | Shaiel |
+| 22 | Project Detail | Shows a project's progress, deadline, current pace and its tasks filtered by status. | Victoria | Manuela |
+| 23 | Project Detail - Pace Warning | Project detail with a warning when the current pace will not finish all tasks before the deadline. | Victoria | Manuela |
+| 24 | Create Project | Form to create a project with a name, a description and a deadline. | Victoria | Manuela |
+| 25 | Calendar | Weekly calendar with the user's schedule for the selected day. | Victoria | Shaiel |
 
 ---
 
