@@ -244,9 +244,22 @@ The Providers set up and share these Dio, Firebase Auth, and the repositories so
 
 #### Diagram
 
+<img width="70%" alt="Juggle Flutter Architecture - Interaction" src="https://github.com/user-attachments/assets/0ad40b0e-9acd-4641-b986-93ee1c7ed565" />
+
 #### Rationale
 
-#### Design Patterns and Architectural Tactics
+
+The diagram shows how the app is organized by layers. Each view talks to its own ViewModel, and the ViewModels talk to a shared set of repositories. The views never reach the backend, Firebase, or device services directly.
+
+At the top is AppRoot. It wraps the app in a ProviderScope and a MaterialApp whose navigation is driven by GoRouter. That is the entry point: it provides dependencies to the rest of the app and decides which screen is shown.
+
+The View layer is the Flutter UI, grouped by feature. Auth has the landing, signin, and signup screens. Home and Calendar, Tasks, Projects, Groups, and Profile each have their own screens. Beside them sit the shell components the custom navigation bar, the custom app bar, the theme, and other shared widgets which are reused across screens instead of being written once per feature. A screen only renders state and reports what the user did.
+
+The ViewModel layer mirrors those features. Auth, Home, Calendar, Tasks, Projects, Groups, and Profile each have a ViewModel that holds the state and the logic for that screen. Two pieces sit beside the features rather than inside one of them: RouterNotifier, which tells GoRouter when navigation should change, and ArrivalReminderSync, which keeps arrival reminders in step with the rest of the app. A ViewModel does not know how data is fetched. It asks a repository and exposes the result for the screen to observe.
+
+The Model layer is where data actually lives. The repositories, exposed as Riverpod providers, cover auth, user, task, group, project, notifications, settings, telemetry, location, device location, and arrival reminders. They are the only layer that talks to the outside world. Dio, with the UserTokenInterceptor, sends requests to the FastAPI backend and attaches the Firebase ID token first. Firebase Auth is the source of that token. Domain models — Task, Project, Group, User are the objects the rest of the app works with. Device services cover GPS, geofencing, and notifications, which the repositories use for location and reminders.
+
+### Design Patterns and Architectural Tactics
 
 #### Diagram
 
