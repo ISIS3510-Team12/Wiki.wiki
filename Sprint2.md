@@ -89,11 +89,12 @@ The processed results are exported as **CSV data** and displayed in a dashboard 
   <img width="384" height="214" alt="image" src="https://github.com/user-attachments/assets/afab9a7e-73fd-473e-b9df-940f974accc7" />
 
 - **BQ4**
-  - **Type:** [BQ Type]
-  - **Question:** [Business Question 4]
-  - **Chart:** [Chart Type]
+  - **Type:** 2
+  - **Question:** How many times per week does a user open a task detail and closes it without updating its progress?
+  - **Chart:** Bar Chart / Distribution
 
-  ![BQ4 Chart](path/to/bq4-chart.png)
+<img width="70%" alt="BQ4" src="https://github.com/user-attachments/assets/b4a5ed24-8727-4b01-82e2-88db1e2ed02d" />
+
 
 - **BQ5**
   - **Type:** 3
