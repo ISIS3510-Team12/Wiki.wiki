@@ -242,15 +242,12 @@ We chose MVVM because it is the architecture Google recommends for Android and t
 
 #### Explanation
 
+
 ### Architecture Implementation (MVVM)
 
 #### Explanation
 
-| # | Architectural Contribution | Design Pattern or Tactic | Rationale | Done by |
-|---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
+
 
 #### Architecture Implementation
 
