@@ -344,3 +344,9 @@ https://www.youtube.com/watch?v=LFA7VD-WpQc
 
 ### Flutter
 https://youtu.be/Wb9te7efo-U
+
+## Releases
+### Kotlin
+https://github.com/ISIS3510-Team12/Kotlin/releases/tag/Sprint-2
+### Flutter
+https://github.com/ISIS3510-Team12/Flutter/releases/tag/1.1
