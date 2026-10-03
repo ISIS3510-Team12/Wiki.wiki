@@ -22,12 +22,12 @@
 
 | # | Business Question | Type | Rationale | View | Done by |
 |---|---|---|---|---|---|
-| 1 | Which types of tasks are created most frequently by students? | 4 |  |  | Valeria |
-| 2 | On average, how much time before deadline do students complete their tasks? | 4 |  |  | Manuela |
-| 3 | What is the average screen-load time for each major screen? | 1 |  |  | Victoria |
-| 4 | How many times per week does a user open a task detail and closes it without updating its progress? | 2 |  |  | Shaiel |
-| 5 | How long it takes for users to complete a task after first opening? | 3 |  |  | Diego |
-| 6 | Which upcoming tasks does the user have due in the next week? | 2 |  |  | Cristian |
+| 1 | Which types of tasks are created most frequently by students? | 4 | Reveals the nature of the academic workload students manage on a regular basis, which is valuable for educational and productivity platforms interested in understanding student working habits. | Visualization only | Valeria |
+| 2 | On average, how much time before deadline do students complete their tasks? | 4 | Helps universities and productivity platforms identify time management patterns, so they can improve workload planning, task allocation and deadline management for collaborative teams. | Visualization only | Manuela |
+| 3 | What is the average screen-load time for each major screen? | 1 | Identifies the screens that undermine responsiveness, separating the application's own loading time from the time the backend takes to respond. | Visualization only | Victoria |
+| 4 | How many times per week does a user open a task detail and closes it without updating its progress? | 2 | A high rate indicates that the progress update flow is ineffective, which suggests it should be simplified so that the group obtains a clearer view of the work completed. | Visualization only | Shaiel |
+| 5 | How long it takes for users to complete a task after first opening? | 3 | Indicates whether the reminders are as effective as expected, or whether their wording and timing require adjustment to encourage users to finish sooner. | Visualization only | Diego |
+| 6 | Which upcoming tasks does the user have due in the next week? | 2 | Enables the application to remind users before they fall behind, so that they meet their deadlines and complete their work as planned. | Implemented in view "All tasks" | Cristian |
 
 ---
 
