@@ -228,6 +228,18 @@ We chose MVVM because it is the architecture Google recommends for Android and t
 
 #### Rationale
 
+The diagram shows how the app is put together and how information moves between its different parts.
+
+At the top are the screens Home, Tasks, Calendar, Projects, and the other pages. They display information and pass user actions, like taps or filter changes, to the app logic. Reusable widgets such as the task card and navigation bar can be shared across screens. GoRouter handles moving between pages and responds when the app’s state changes.
+
+The ViewModels manage the state behind each feature. They use Riverpod AsyncNotifiers to load or update data when a user takes an action. They also apply things like schedule views and task filters. The screens observe this state and update when it changes, without needing to handle the underlying logic themselves.
+
+When a ViewModel needs data, it calls a repository. Repositories handle things like tasks, projects, users, notifications, and settings. They decide where the data comes from: Firebase Auth, local storage, or the backend. This keeps the ViewModels from needing to know the details of those services.
+
+For requests to the FastAPI backend, the app uses Dio. A token interceptor adds the user’s Firebase ID token to each request, so the backend can verify who is making the call. The repositories can also save data locally using shared preferences or check the current user through Firebase Auth.
+
+The Providers set up and share these Dio, Firebase Auth, and the repositories so features use the same configured dependencies throughout the app.
+
 ### Component Interaction
 
 #### Diagram
