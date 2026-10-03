@@ -336,3 +336,7 @@ We chose MVVM (Model-View-ViewModel) because it separates the user interface fro
 ## Ethics Video
 Here you can find our Ethics video:
 https://youtu.be/eDBalcmK3J0
+
+## Demos
+### Kotlin
+https://www.youtube.com/watch?v=LFA7VD-WpQc
