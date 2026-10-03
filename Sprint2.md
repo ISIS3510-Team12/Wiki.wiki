@@ -277,11 +277,15 @@ The Model layer is where data actually lives. The repositories, exposed as River
 
 #### Explanation
 
+We chose MVVM (Model-View-ViewModel) because it separates the user interface from the logic that manages each feature and from the data access layer. In our Flutter application, this separation makes the code easier to maintain and allows different team members to work on different features without having to modify the same parts of the application. We use Riverpod to manage the ViewModels and their state, while repositories handle communication with the backend.
+
 #### Architecture Implementation
 
 | # | Implemented Component | Description | Done by |
 |---|---|---|---|
-| 1 |  |  |  |
+| 1 | View | The screens and widgets the user sees and interacts with, built with Flutter and organized by feature. They display the current state provided by the ViewModel and report user actions such as taps, searches, form input, and navigation. The Views do not contain the business or data-access logic. | Everyone |
+| 2 | ViewModel | The logic layer between the Views and the data. Each feature has its own ViewModel, implemented with Riverpod's AsyncNotifier and AsyncValue to manage loading, success, and error states. ViewModels process user actions, request data from repositories, and expose the state that the Views use to render the interface. | Everyone |
+| 3 | Model | The data layer that represents the application's entities and handles communication with the backend through repositories and Dio. It includes models such as tasks, groups, users, and projects, as well as repositories responsible for sending requests to the FastAPI backend and converting the responses into objects the application can use. | Everyone |
 
 ---
 
@@ -305,7 +309,7 @@ The Model layer is where data actually lives. The repositories, exposed as River
 |Take evidence of a task|Task creation and Task Detail  | Allows the user to use the camera to take a photo of an evidence in the completition of a task if needed.| Sensor-Based Functionality | Cristian | Diego |
 |Due soon tasks|All view tasks  |Allows the user to answer the question of "Which upcoming tasks does the user have due in the next week?"  | Type 2 Business Question Functionality | Cristian | Diego |
 |Notification of pending tasks based on saved location|Notifications drawer |Based on a saved location by the user, the app notifies them of their pending tasks for the day| Context-Aware Functionality | Person | Shaiel |
-|Prediction of risk in task completition based on pace|Project detail|Based on the pace the group has had in completing tasks, the app estimates if the current rate is not enough to mark all tasks as completed taking into account the deadline.| Smart Feature | Person | Manuela |
+|Prediction of risk in task completition based on pace|Project detail|Based on the pace the group has had in completing tasks, the app estimates if the current rate is not enough to mark all tasks as completed taking into account the deadline.| Smart Feature | Victoria | Manuela |
 | User Authentication | Signup and Signin | Allows the user to register and login using Firebase email/password authentication and the OAuth2 Google provider. | User Authentication | Valeria | Diego |
 |Connection to Map API|Preferred Location selection|Allows the user to search for and select a preferred location using a map API, which can then be used to provide location based task notifications. | External Services | Person | Shaiel |
 ---
