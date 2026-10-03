@@ -15,6 +15,7 @@
 - [Implemented Views](#implemented-views)
 - [Implemented Features](#implemented-features)
 - [Ethics Video](#ethics-video)
+- [App Demonstration](#demos)
 
 ---
 
@@ -340,3 +341,6 @@ https://youtu.be/eDBalcmK3J0
 ## Demos
 ### Kotlin
 https://www.youtube.com/watch?v=LFA7VD-WpQc
+
+### Flutter
+https://youtu.be/Wb9te7efo-U
