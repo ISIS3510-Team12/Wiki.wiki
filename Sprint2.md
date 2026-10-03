@@ -86,14 +86,14 @@ The processed results are exported as **CSV data** and displayed in a dashboard 
   - **Question:** What is the average screen-load time for each major screen?
   - **Chart:** Bar graph
   ---
-  <img width="384" height="214" alt="image" src="https://github.com/user-attachments/assets/afab9a7e-73fd-473e-b9df-940f974accc7" />
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/afab9a7e-73fd-473e-b9df-940f974accc7" />
 
 - **BQ4**
   - **Type:** 2
   - **Question:** How many times per week does a user open a task detail and closes it without updating its progress?
   - **Chart:** Bar Chart / Distribution
-
-<img width="70%" alt="BQ4" src="https://github.com/user-attachments/assets/b4a5ed24-8727-4b01-82e2-88db1e2ed02d" />
+   ---
+   <img width="800" alt="BQ4" src="https://github.com/user-attachments/assets/b4a5ed24-8727-4b01-82e2-88db1e2ed02d" />
 
 
 - **BQ5**
