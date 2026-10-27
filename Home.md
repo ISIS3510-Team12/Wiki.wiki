@@ -12,7 +12,7 @@
 | [MS2](MS2) | Design Thinking Process Practice | August 15th, 2026 — 5:00 AM |
 | [MS3](MS3) |  Defining a solution: problem, solution, empathy maps, and persona | August 22th, 2026 — 5:00 AM |
 | [MS4](MS4) | Integrating Analytics | August 29th, 2026 — 5:00 AM |
-| [Sprint 3](Sprint1) | Solution context and design | September 5th, 2026 — 5:00 AM |
+| [Sprint 1](Sprint1) | Solution context and design | September 5th, 2026 — 5:00 AM |
 ---
 
 ### Sprint 2
@@ -21,7 +21,7 @@
 | -------- | ----------- | -------- |
 | [MS6](MS6) | Value Proposition and UI/UX Design | September 12th, 2026 — 5:00 AM |
 | [MS7](MS7) | Extended Value Proposition and UI/UX Prototype |September 19th, 2026 — 5:00 AM |
-| [Sprint 3](Sprint2) | App Implementation | October 3rd, 2026 - 5:00 AM |
+| [Sprint 2](Sprint2) | App Implementation | October 3rd, 2026 - 5:00 AM |
 
 ### Sprint 3
 | Activity | Description | Due Date |
