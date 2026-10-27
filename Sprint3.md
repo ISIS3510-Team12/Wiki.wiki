@@ -80,9 +80,223 @@
 
 ## Eventual Connectivity
 
-### Scenarios
+### Authentication
 
-### Strategy and Justification
+#### Email and password sign-in while offline
+
+- Eventual connectivity scenario: The user submits the sign-in form with no connection and the request cannot reach Firebase.
+- Anti-patterns avoided: Blocked Application (partially blocked), Stuck Progress Notification, Non-informative Message (message with exception trace).
+- How the system responds: It checks connectivity first, blocks the submit button and asks the user to reconnect before trying again.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Google sign-in while offline or hanging
+
+- Eventual connectivity scenario: The user taps Google sign-in without a connection or the external flow never returns.
+- Anti-patterns avoided: Redirection without Connectivity Check, Stuck Progress Notification.
+- How the system responds: It checks connectivity before opening the Google UI and applies a timeout that closes the modal.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+### Reading screens
+
+#### Cold start offline without cached data
+
+- Eventual connectivity scenario: The app opens with no connection and no locally stored data to fall back on.
+- Anti-patterns avoided: Lost Content (lost text), Non-informative Message (message with exception trace), Blocked Application.
+- How the system responds: Home shows an explicit offline state with a retry action instead of an empty screen or raw error.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Home offline with cached data
+
+- Eventual connectivity scenario: The user opens Home with no connection after having loaded it before.
+- Anti-patterns avoided: Lost Content (lost text, blank image), Blocked Application.
+- How the system responds: It shows the last known user, tasks, notifications and groups from cache, labelled stale, and refreshes on reconnect.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Tasks screen offline
+
+- Eventual connectivity scenario: The user opens Tasks or switches groups with no connection.
+- Anti-patterns avoided: Lost Content (lost text), Non-informative Message (inconsistent message).
+- How the system responds: It keeps the lists already loaded for the current group and names the groups that were never loaded.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Task detail offline
+
+- Eventual connectivity scenario: The user opens a task detail with no connection.
+- Anti-patterns avoided: Lost Content (lost text, blank image), Lost Functionality, Stuck Progress Notification.
+- How the system responds: It shows the cached task and a photo placeholder, and disables network actions with an explanation.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Calendar offline
+
+- Eventual connectivity scenario: The user opens the calendar or moves to another date with no connection.
+- Anti-patterns avoided: Lost Content (lost text), Non-informative Message (inconsistent message).
+- How the system responds: It serves the cached range and shows a message for dates that were never loaded.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Project detail offline
+
+- Eventual connectivity scenario: The user opens a project detail with no connection.
+- Anti-patterns avoided: Lost Content (lost text), Non-informative Message (inconsistent message).
+- How the system responds: It shows the cached project and tasks and marks the pace prediction as unavailable offline.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Groups and group detail offline
+
+- Eventual connectivity scenario: The user opens the groups list or a group detail with no connection.
+- Anti-patterns avoided: Lost Content (lost text), Lost Functionality.
+- How the system responds: It shows the cached groups, members and projects, and disables the edit actions.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Notifications feed offline
+
+- Eventual connectivity scenario: The user opens the notifications feed with no connection.
+- Anti-patterns avoided: Lost Content (lost text), Blocked Application.
+- How the system responds: It shows the last known notifications with an offline indicator and refreshes on reconnect.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Profile information offline
+
+- Eventual connectivity scenario: The user opens profile information with no connection.
+- Anti-patterns avoided: Lost Content (lost text).
+- How the system responds: It shows the cached profile or a clear message when nothing was stored.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Location reminders offline
+
+- Eventual connectivity scenario: The user opens location reminders with no connection.
+- Anti-patterns avoided: Lost Content (blank map, blurred map), Lost Functionality.
+- How the system responds: It shows the saved location from cache, overlays a map message, and still allows saving the place.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+### Writes and user content (connection handling only)
+
+#### Creating a task offline
+
+- Eventual connectivity scenario: The user tries to save a new task with no connection.
+- Anti-patterns avoided: Lost Content (user content), Non-existent Result Notification (no notification of the problem when performing an action), Stuck Progress Notification.
+- How the system responds: It checks connectivity, cancels the submission, keeps the form open and asks the user to retry when online.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Editing a task, its status or a reminder offline
+
+- Eventual connectivity scenario: The user changes a task, its status or a reminder with no connection.
+- Anti-patterns avoided: Non-existent Result Notification (no notification of the problem when performing an action), Stuck Progress Notification.
+- How the system responds: It blocks the change, keeps the previous state and asks the user to reconnect before retrying.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Deleting a task offline
+
+- Eventual connectivity scenario: The user tries to delete a task with no connection.
+- Anti-patterns avoided: Non-existent Result Notification (no notification of the problem when performing an action), Unclear Behavior (random actions).
+- How the system responds: It cancels the deletion, keeps the task visible and asks the user to retry once connected.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Creating or editing a group offline
+
+- Eventual connectivity scenario: The user tries to save a group or change its members with no connection.
+- Anti-patterns avoided: Lost Content (user content), Non-informative Message (generic message), Non-existent Result Notification (no notification of the problem when performing an action).
+- How the system responds: It blocks the submission, keeps the form and member selection intact, and asks the user to reconnect.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+### Connection handling
+
+#### Connection lost while a request is in flight
+
+- Eventual connectivity scenario: The connection drops while a request is running on any screen.
+- Anti-patterns avoided: Stuck Progress Notification, Non-informative Message (message with exception trace), Blocked Application.
+- How the system responds: It maps the failure to a human message, clears the loading state and offers a retry.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Connection recovered
+
+- Eventual connectivity scenario: The connection returns after an offline period or a failed action.
+- Anti-patterns avoided: Unavailable Functionality after Connection Recovery, Unexpected Result from Background Process.
+- How the system responds: It dismisses the offline indicator and refreshes the visible screen once, without duplicating actions.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Signing out while offline
+
+- Eventual connectivity scenario: The user signs out without a connection.
+- Anti-patterns avoided: None of the listed anti-patterns applies directly; this is a privacy requirement.
+- How the system responds: It clears cached data, local drafts and the registered geofence so the next user starts clean.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Repeated actions while offline
+
+- Eventual connectivity scenario: The user taps a blocked action several times because nothing seems to happen.
+- Anti-patterns avoided: Unexpected Result from Background Process, Unclear Behavior (unclear events sequence).
+- How the system responds: It disables the action while offline and shows the same message instead of stacking requests.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
+
+#### Backend unavailable versus device offline
+
+- Eventual connectivity scenario: The device is connected but the backend does not answer or returns a server error.
+- Anti-patterns avoided: Non-informative Message (generic message).
+- How the system responds: It reports the service as unavailable and retries with backoff instead of blaming the connection.
+- Strategies used:
+  - Flutter:
+  - Kotlin:
+- Evidence screenshots:
 
 ---
 
