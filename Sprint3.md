@@ -330,6 +330,7 @@ When a screen needs several independent resources, the ViewModel starts them tog
 #### Strategy 3: Use of a worker thread for image decoding
 
 <img width="766" height="281" alt="image" src="https://github.com/user-attachments/assets/3178b33d-6960-4d25-974d-e6fcf62ad3a5" />
+
 Evidence photos come from the camera at full resolution, so decoding one on the main thread would take too long and make the UI unresposive. Both previews (EvidencesField and EvidenceView) use produceState<ImageBitmap> and call decodeEvidencePreview, which decodes inside withContext(Dispatchers.Default), the CPU-bound pool, keeping the UI responsive. ImageDecoder also applies the EXIF orientation, and setTargetSampleSize(previewSampleSize(...)) caps the longest side at 1080 px, so it decodes a compressed preview instead of the whole size image, saving time and memory.
 
 ### Flutter
