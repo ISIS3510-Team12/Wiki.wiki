@@ -327,9 +327,13 @@ TelemetryReporter owns a CoroutineScope(SupervisorJob() + Dispatchers.IO) and la
 
 When a screen needs several independent resources, the ViewModel starts them together inside viewModelScope.launch and combines the results with await(). Home loads the current user, the upcoming tasks, the notifications and the groups concurrently. For example, the project detail loads the project, its tasks and the pace prediction, edit task loads the groups, projects, related tasks and evidence after the task itself. That way, the screen only waits for the slowest response instead of the sum.
 
+#### Strategy 3: Use of a worker thread for image decoding
+
+<img width="766" height="281" alt="image" src="https://github.com/user-attachments/assets/3178b33d-6960-4d25-974d-e6fcf62ad3a5" />
+Evidence photos come from the camera at full resolution, so decoding one on the main thread would take too long and make the UI unresposive. Both previews (EvidencesField and EvidenceView) use produceState<ImageBitmap> and call decodeEvidencePreview, which decodes inside withContext(Dispatchers.Default), the CPU-bound pool, keeping the UI responsive. ImageDecoder also applies the EXIF orientation, and setTargetSampleSize(previewSampleSize(...)) caps the longest side at 1080 px, so it decodes a compressed preview instead of the whole size image, saving time and memory.
+
 ### Flutter
 
-### Where it made sense and why
 
 ---
 
