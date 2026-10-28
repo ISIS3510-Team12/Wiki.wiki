@@ -210,7 +210,7 @@
 
 - Eventual connectivity scenario: The user tries to save a new task with no connection.
 - Anti-patterns avoided: Lost Content (user content), Non-existent Result Notification (no notification of the problem when performing an action), Stuck Progress Notification.
-- How the system responds: It checks connectivity, cancels the submission, keeps the form open and asks the user to retry when online.
+- How the system responds: The system queues up the task to upload it to the backend when a connection is re-established.
 - Strategies used:
   - Flutter:
   - Kotlin:
