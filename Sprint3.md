@@ -319,6 +319,10 @@ TelemetryReporter owns a CoroutineScope(SupervisorJob() + Dispatchers.IO) and la
 
 
 #### Strategy 2: Parallel loading of independent API calls
+##### Before:
+<img width="758" height="196" alt="image" src="https://github.com/user-attachments/assets/a22ef93c-20ce-4b22-b962-acdfc1a079d0" />
+
+##### After:
 <img width="697" height="140" alt="image" src="https://github.com/user-attachments/assets/556fb064-eb60-40b1-873b-3242e0542130" />
 
 When a screen needs several independent resources, the ViewModel starts them together inside viewModelScope.launch and combines the results with await(). Home loads the current user, the upcoming tasks, the notifications and the groups concurrently. For example, the project detail loads the project, its tasks and the pace prediction, edit task loads the groups, projects, related tasks and evidence after the task itself. That way, the screen only waits for the slowest response instead of the sum.
