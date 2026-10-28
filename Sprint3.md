@@ -75,7 +75,7 @@
 | Prediction of risk in task completition based on pace | Project detail | Based on the pace the group has had in completing tasks, the app estimates if the current rate is not enough to mark all tasks as completed taking into account the deadline. | Smart Feature | Victoria | Manuela |
 | User Authentication | Signup and Signin | Allows the user to register and login using Firebase email/password authentication and the OAuth2 Google provider. | User Authentication | Valeria | Diego |
 | Connection to Map API | Preferred Location selection | Allows the user to search for and select a preferred location using a map API, which can then be used to provide location based task notifications. | External Services | Valeria | Shaiel |
-| Next task recommendation | Home | Recommends the one pending task the user should work on next, prioritising overdue, due today, due tomorrow, priority and needs-help tasks within a 14-day horizon, and explains the reason. | Smart Feature |  | Diego & Shaiel |
+| **Next task recommendation** | Home | Recommends the one pending task the user should work on next, prioritising overdue, due today, due tomorrow, priority and needs-help tasks within a 14-day horizon, and explains the reason. | Smart Feature |  | Diego & Shaiel |
 ---
 
 ## Eventual Connectivity
