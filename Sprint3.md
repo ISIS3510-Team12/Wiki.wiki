@@ -311,6 +311,17 @@
 ## Multi-threading and Concurrency
 
 ### Kotlin
+#### Strategy 1: The use of a worker thread to send a telemetry request
+<img width="852" height="414" alt="image" src="https://github.com/user-attachments/assets/41c1f01c-8d51-456b-9f24-3575c95375f9" />
+<img width="574" height="183" alt="image" src="https://github.com/user-attachments/assets/cf61b9c1-04b0-4106-acae-08eb98316448" />
+
+TelemetryReporter owns a CoroutineScope(SupervisorJob() + Dispatchers.IO) and launches every telemetry request there. reportScreenLoad and reportTaskDetailSession return immediately after starting the request, so the coroutine that loads a screen never waits for analytics and the main thread only paints the UI. The SupervisorJob keeps one failed report from cancelling the others, and runCatching prevents a telemetry exception from reaching the screen. Because the work is fire and forget, losing a report when the process dies is acceptable, because the app's functionality does not depend on telemetry.
+
+
+#### Strategy 2: Parallel loading of independent API calls
+<img width="697" height="140" alt="image" src="https://github.com/user-attachments/assets/556fb064-eb60-40b1-873b-3242e0542130" />
+
+When a screen needs several independent resources, the ViewModel starts them together inside viewModelScope.launch and combines the results with await(). Home loads the current user, the upcoming tasks, the notifications and the groups concurrently. For example, the project detail loads the project, its tasks and the pace prediction, edit task loads the groups, projects, related tasks and evidence after the task itself. That way, the screen only waits for the slowest response instead of the sum.
 
 ### Flutter
 
