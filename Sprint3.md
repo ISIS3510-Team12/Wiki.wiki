@@ -89,8 +89,11 @@
 - How the system responds: It checks connectivity first, blocks the submit button and asks the user to reconnect before trying again.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The screen checks for a validated connection before enabling sign-in. If it's offline, it shows a short inline message and disables both sign-in buttons while leaving the form and back navigation usable. If connectivity drops during the request, the user sees a friendly network message instead of a raw error. The spinner is cleared on success or failure, and the buttons re-enable automatically when the connection returns.
 - Evidence screenshots:
+  - Kotlin: 
+<img width="30%" alt="signin-email-password-offline" src="https://github.com/user-attachments/assets/fe0b2e49-fec2-4a5c-aae4-1fdc021e30dc" />
+
 
 #### Google sign-in while offline or hanging
 
