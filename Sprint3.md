@@ -338,14 +338,32 @@ Evidence photos come from the camera at full resolution, so decoding one on the 
 
 ### Flutter
 
+#### Strategy 1: Background processing of task photos using an isolate
+
+When users upload task photos, the original images may be large and expensive to decode, resize, and encode. Performing this CPU-intensive work on the main isolate could delay UI rendering and make the application feel unresponsive. The TaskRepository uses Flutter's compute() function to execute _processTaskPhoto in a separate isolate. The function decodes the image, resizes it when necessary to limit its longest side to 1600 pixels, and encodes it in a supported format before the upload. This reduces the amount of image data that needs to be transferred to the backend and helps keep the interface responsive while the image is being processed.
+
+The processing function runs independently of the main isolate, allowing the application to continue handling UI interactions while the image transformation takes place. Once processing finishes, the resulting file is uploaded to the backend using Dio. The temporary processing files are cleaned up afterward. This strategy is particularly useful when users select high-resolution camera photos, because image decoding and resizing can consume significant CPU time and memory. By moving this work to a separate isolate, Juggle reduces the risk of UI jank and improves the responsiveness of the photo-upload workflow.
 
 ---
 
 ## Caching
 
+### Kotlin
+
 ### Strategy
 
 ### Justification
+
+### Flutter
+
+#### Strategy 1: Persistent local caching of task photos
+
+#### Justification: 
+Juggle implements a local disk cache for task photos to avoid downloading the same image from the backend every time it is requested. The cache uses the application's persistent support directory, accessed through path_provider, and stores each photo in a file associated with its task ID.
+
+When getTaskPhoto() is called, the repository first checks whether a cached file exists. If the photo is available locally and can be read, its bytes are returned immediately without making a network request. If the photo is not cached, the repository downloads it from the backend and attempts to save the downloaded bytes for subsequent requests. The cache is also invalidated when a task photo is successfully uploaded or when its task is deleted. This prevents an outdated cached image from being displayed after the underlying task photo changes. If local caching fails, the repository can still return a successfully downloaded image, so a storage problem does not prevent the photo from being displayed.
+
+This strategy reduces repeated network requests, can shorten image-loading times, and decreases network usage. It also allows previously cached task photos to be displayed when the device temporarily loses connectivity, provided the corresponding image is already stored locally.
 
 ---
 
