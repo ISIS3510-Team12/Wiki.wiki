@@ -311,9 +311,12 @@
 
 #### Strategy 1: Online first + Network falling back to cache
 
+#### Strategy 2: Temporary local file storage for task photo processing
 
+Juggle uses local temporary file storage to handle processed task photos before uploading them to the backend. Instead of keeping the entire image-processing workflow in memory, the application uses Dart's Directory.systemTemp to create temporary files. The image-processing function generates the compressed photo and stores it in a temporary directory. The repository then uses the generated file to perform the upload through Dio's multipart request functionality.
 
-### Justification
+Temporary files are managed through a try/finally structure. The application deletes the temporary directory in the finally block, ensuring that intermediate files are removed even if the upload fails or an exception occurs. This strategy avoids accumulating unnecessary files on the device and reduces the need to keep large image data structures in memory throughout the upload process. Since the files are temporary, they are not intended to provide persistent offline access to task photos.
+
 
 ---
 
@@ -346,9 +349,9 @@ Evidence photos come from the camera at full resolution, so decoding one on the 
 
 #### Strategy 1: Background processing of task photos using an isolate
 
-When users upload task photos, the original images may be large and expensive to decode, resize, and encode. Performing this CPU-intensive work on the main isolate could delay UI rendering and make the application feel unresponsive. The TaskRepository uses Flutter's compute() function to execute _processTaskPhoto in a separate isolate. The function decodes the image, resizes it when necessary to limit its longest side to 1600 pixels, and encodes it in a supported format before the upload. This reduces the amount of image data that needs to be transferred to the backend and helps keep the interface responsive while the image is being processed.
+Juggle uses Flutter's compute() function to process task photos in a separate isolate before uploading them to the backend. Image processing operations, such as resizing and compression, can be computationally expensive and may affect the responsiveness of the user interface if executed on the main isolate. When uploadTaskPhoto() is called, the application uses compute(_processTaskPhoto, ...) to execute the image-processing function independently of the main isolate. The function resizes the image while preserving its aspect ratio, limits its longest dimension to 1600 pixels, and compresses it into JPEG format. Once processing is complete, the resulting file is uploaded through the task repository using Dio. 
 
-The processing function runs independently of the main isolate, allowing the application to continue handling UI interactions while the image transformation takes place. Once processing finishes, the resulting file is uploaded to the backend using Dio. The temporary processing files are cleaned up afterward. This strategy is particularly useful when users select high-resolution camera photos, because image decoding and resizing can consume significant CPU time and memory. By moving this work to a separate isolate, Juggle reduces the risk of UI jank and improves the responsiveness of the photo-upload workflow.
+This approach keeps CPU-intensive image processing away from the main UI isolate, reducing the risk of frame drops and maintaining a responsive interface while photos are prepared for upload. This strategy improves the user experience by separating computationally intensive work from UI operations without requiring the application to manage isolates manually.
 
 ---
 
@@ -362,14 +365,13 @@ The processing function runs independently of the main isolate, allowing the app
 
 ### Flutter
 
-#### Strategy 1: Persistent local caching of task photos
+#### Strategy 1: Persistent LRU (Least Recently Used) caching for task photos
 
-#### Justification: 
-Juggle implements a local disk cache for task photos to avoid downloading the same image from the backend every time it is requested. The cache uses the application's persistent support directory, accessed through path_provider, and stores each photo in a file associated with its task ID.
+Juggle implements a persistent disk cache for task photos using path_provider. Each cached image is stored as a separate file associated with its task ID. The cache has a maximum capacity of 50 images and follows the Least Recently Used (LRU) eviction policy. The implementation uses each file's last-modified timestamp to track its access order. When getTaskPhoto() is called, the repository first checks whether the image exists in the local cache. If it does, the image bytes are returned and its timestamp is updated to the current time, marking it as the most recently used item. Otherwise, the image is downloaded from the backend and stored locally.
 
-When getTaskPhoto() is called, the repository first checks whether a cached file exists. If the photo is available locally and can be read, its bytes are returned immediately without making a network request. If the photo is not cached, the repository downloads it from the backend and attempts to save the downloaded bytes for subsequent requests. The cache is also invalidated when a task photo is successfully uploaded or when its task is deleted. This prevents an outdated cached image from being displayed after the underlying task photo changes. If local caching fails, the repository can still return a successfully downloaded image, so a storage problem does not prevent the photo from being displayed.
+When the cache exceeds its capacity, the repository retrieves the cached files, sorts them by their last-modified timestamps in ascending order, and deletes the oldest ones first. This ensures that the least recently accessed images are evicted while frequently used images remain available. The task ID is used to identify each cached image, and the image is invalidated when a new photo is successfully uploaded or its task is deleted.
 
-This strategy reduces repeated network requests, can shorten image-loading times, and decreases network usage. It also allows previously cached task photos to be displayed when the device temporarily loses connectivity, provided the corresponding image is already stored locally.
+A disk-based implementation was chosen instead of an in-memory cache because task photos should remain available across app restarts. The limit of 50 images also helps control local storage usage, while the timestamp-based approach provides a simple way to implement LRU eviction without requiring an additional data structure or dependency. This strategy reduces repeated network requests, improves image-loading times, and allows previously downloaded photos to remain accessible when the device temporarily loses connectivity.
 
 ---
 
