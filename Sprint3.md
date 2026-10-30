@@ -92,11 +92,10 @@
 - How the system responds: It checks connectivity first, blocks the submit button and asks the user to reconnect before trying again.
 - Strategies used:
   - Flutter:
-  - Kotlin: The screen checks for a validated connection before enabling sign-in. If it's offline, it shows a short inline message and disables both sign-in buttons while leaving the form and back navigation usable. If connectivity drops during the request, the user sees a friendly network message instead of a raw error. The spinner is cleared on success or failure, and the buttons re-enable automatically when the connection returns.
+  - Kotlin: The screen disables the email and Google buttons while the banner reports no connection, keeps the form and back navigation usable and clears the spinner when the request fails, showing a short message instead of the raw exception.
 - Evidence screenshots:
-  - Kotlin: 
-<img width="30%" alt="signin-email-password-offline" src="https://github.com/user-attachments/assets/fe0b2e49-fec2-4a5c-aae4-1fdc021e30dc" />
-
+  - Kotlin:
+<img width="30%" alt="auth-signin-offline" src="images/sprint3/ec/auth-signin-offline.png" />
 
 #### Google sign-in while offline or hanging
 
@@ -105,10 +104,10 @@
 - How the system responds: It checks connectivity before opening the Google UI and applies a timeout that closes the modal.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: Google sign-in is disabled offline, and the credential flow runs with a 20 second timeout so the modal closes with a message instead of hanging.
 - Evidence screenshots:
-
-### Reading screens
+  - Kotlin:
+<img width="30%" alt="auth-google-timeout" src="images/sprint3/ec/auth-google-timeout.png" />
 
 #### Cold start offline without cached data
 
@@ -117,8 +116,10 @@
 - How the system responds: Home shows an explicit offline state with a retry action instead of an empty screen or raw error.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The app opens on the last account after a restart, shows the banner with the last sync time and a dash for the counters it could not load, so nothing claims there are zero tasks.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="cold-start-home-offline" src="images/sprint3/ec/cold-start-home-offline.png" />
 
 #### Home offline with cached data
 
@@ -127,8 +128,10 @@
 - How the system responds: It shows the last known user, tasks, notifications and groups from cache, labelled stale, and refreshes on reconnect.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: Home does not cache the user, tasks or notifications yet. Offline it shows the last known greeting, a dash in place of the counters and the banner, and it reloads once when the connection returns.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="home-offline" src="images/sprint3/ec/home-offline.png" />
 
 #### Tasks screen offline
 
@@ -137,8 +140,10 @@
 - How the system responds: It keeps the lists already loaded for the current group and names the groups that were never loaded.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: Groups and tasks come from Room, with the group name restored and cached tasks listed; the create, edit and delete actions are disabled and the error card only appears when nothing was ever stored for that group.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="tasks-offline" src="images/sprint3/ec/tasks-offline.png" />
 
 #### Task detail offline
 
@@ -147,8 +152,10 @@
 - How the system responds: It shows the cached task and a photo placeholder, and disables network actions with an explanation.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The cached task is shown with a placeholder where the photo would be, the deadline and member edits, the reminder switch and the actions menu are disabled, and a notice explains that the connection is needed.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="task-detail-offline" src="images/sprint3/ec/task-detail-offline.png" />
 
 #### Calendar offline
 
@@ -157,8 +164,9 @@
 - How the system responds: It serves the cached range and shows a message for dates that were never loaded.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The calendar has no cache yet. Offline the banner explains the state and the screen reloads on reconnect.
 - Evidence screenshots:
+  - Kotlin:
 
 #### Project detail offline
 
@@ -167,8 +175,10 @@
 - How the system responds: It shows the cached project and tasks and marks the pace prediction as unavailable offline.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The project and its tasks are served from the cache, the pace prediction is skipped while offline and the banner explains the state.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="project-offline" src="images/sprint3/ec/project-offline.png" />
 
 #### Groups and group detail offline
 
@@ -177,8 +187,11 @@
 - How the system responds: It shows the cached groups, members and projects, and disables the edit actions.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: Groups, members and related projects are served from Room, creating and editing a group is blocked offline and the leave group action is disabled.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="groups-offline" src="images/sprint3/ec/groups-offline.png" />
+<img width="30%" alt="group-detail-offline" src="images/sprint3/ec/group-detail-offline.png" />
 
 #### Notifications feed offline
 
@@ -187,8 +200,9 @@
 - How the system responds: It shows the last known notifications with an offline indicator and refreshes on reconnect.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The feed has no cache yet. Offline the banner explains the state and the list reloads when the connection returns.
 - Evidence screenshots:
+  - Kotlin:
 
 #### Profile information offline
 
@@ -197,8 +211,11 @@
 - How the system responds: It shows the cached profile or a clear message when nothing was stored.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The screen falls back to the name and email Firebase keeps on the device, so the fields stay filled without a connection, and the profile menu remains usable.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="profile-info-offline" src="images/sprint3/ec/profile-info-offline.png" />
+<img width="30%" alt="profile-offline" src="images/sprint3/ec/profile-offline.png" />
 
 #### Location reminders offline
 
@@ -207,10 +224,10 @@
 - How the system responds: It shows the saved location from cache, overlays a map message, and still allows saving the place.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The map is replaced by a message that the place needs a connection, the saved radius stays visible and saving is disabled until the connection returns.
 - Evidence screenshots:
-
-### Writes and user content (connection handling only)
+  - Kotlin:
+<img width="30%" alt="location-offline" src="images/sprint3/ec/location-offline.png" />
 
 #### Creating a task offline
 
@@ -219,8 +236,10 @@
 - How the system responds: The system queues up the task to upload it to the backend when a connection is re-established.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The form stays filled while offline, the save button is disabled and a notice explains that the connection is required, so nothing the user typed is lost or sent twice.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="create-task-offline" src="images/sprint3/ec/create-task-offline.png" />
 
 #### Editing a task, its status or a reminder offline
 
@@ -229,8 +248,10 @@
 - How the system responds: It blocks the change, keeps the previous state and asks the user to reconnect before retrying.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The save button, the actions menu and the reminder switch are disabled, the fields keep their previous values and a notice explains that the connection is required.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="edit-task-offline" src="images/sprint3/ec/edit-task-offline.png" />
 
 #### Deleting a task offline
 
@@ -239,8 +260,10 @@
 - How the system responds: It cancels the deletion, keeps the task visible and asks the user to retry once connected.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The actions menu is hidden while offline, so a delete cannot be triggered and the task stays visible.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="task-detail-offline" src="images/sprint3/ec/task-detail-offline.png" />
 
 #### Creating or editing a group offline
 
@@ -249,10 +272,10 @@
 - How the system responds: It blocks the submission, keeps the form and member selection intact, and asks the user to reconnect.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: Saving a group is blocked while offline, the member selection is kept, the edit entry point is disabled and a notice explains why.
 - Evidence screenshots:
-
-### Connection handling
+  - Kotlin:
+<img width="30%" alt="create-group-offline" src="images/sprint3/ec/create-group-offline.png" />
 
 #### Connection lost while a request is in flight
 
@@ -261,8 +284,10 @@
 - How the system responds: It maps the failure to a human message, clears the loading state and offers a retry.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The failure is mapped to the banner state, the spinner is cleared and the list keeps whatever was already cached, without an exception trace.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="inflight-lost" src="images/sprint3/ec/inflight-lost.png" />
 
 #### Connection recovered
 
@@ -271,8 +296,11 @@
 - How the system responds: It dismisses the offline indicator and refreshes the visible screen once, without duplicating actions.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: The visible screen refreshes once when the connection returns, the banner disappears, the avatar refreshes with it and no duplicate loads are triggered.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="recovered-before" src="images/sprint3/ec/recovered-before.png" />
+<img width="30%" alt="recovered-after" src="images/sprint3/ec/recovered-after.png" />
 
 #### Signing out while offline
 
@@ -281,8 +309,11 @@
 - How the system responds: It clears cached data, local drafts and the registered geofence so the next user starts clean.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: Signing out cancels the scheduled reminder worker, clears the stored reminder preferences, the geofence and the last sync time before the session ends.
 - Evidence screenshots:
+  - Kotlin:
+<img width="30%" alt="signout-offline" src="images/sprint3/ec/signout-offline.png" />
+<img width="30%" alt="signed-out" src="images/sprint3/ec/signed-out.png" />
 
 #### Repeated actions while offline
 
@@ -291,8 +322,9 @@
 - How the system responds: It disables the action while offline and shows the same message instead of stacking requests.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: Offline actions stay disabled, so taps do nothing and no request is queued or stacked.
 - Evidence screenshots:
+  - Kotlin:
 
 #### Backend unavailable versus device offline
 
@@ -301,14 +333,34 @@
 - How the system responds: It reports the service as unavailable and retries with backoff instead of blaming the connection.
 - Strategies used:
   - Flutter:
-  - Kotlin:
+  - Kotlin: A server error shows its own message and no offline banner, so the user does not blame the connection, while connectivity failures are reported by the banner alone.
 - Evidence screenshots:
-
----
-
+  - Kotlin:
+<img width="30%" alt="backend-500-home" src="images/sprint3/ec/backend-500-home.png" />
+<img width="30%" alt="backend-500-tasks" src="images/sprint3/ec/backend-500-tasks.png" />
 ## Local Storage
 
 ### Strategy
+
+### Kotlin
+
+Juggle stores three kinds of data on the device. Room keeps a copy of the groups, projects and tasks that were loaded, with a `cache_metadata` table that records the owner, the resource, the scope (the group or the user) and the time of the last successful sync. SharedPreferences keep the daily reminder settings and the last sync time shown in the banner. Task photos taken as evidence are written to a temporary file under `filesDir/evidences` only while they are prepared for upload, and the folder is cleaned afterwards.
+
+```
+sqlite> select 'cached_tasks', count(*) from cached_tasks
+   ...> union all select 'cached_groups', count(*) from cached_groups
+   ...> union all select 'cached_projects', count(*) from cached_projects;
+cached_tasks|6
+cached_groups|7
+cached_projects|2
+
+sqlite> select cachedResource, scopeId, datetime(cachedAt/1000,'unixepoch','localtime')
+   ...> from cache_metadata order by cachedAt desc limit 4;
+tasks|fWcKdVlCODYPwDT674mhPPwOEkj2|2026-10-30 14:21:12
+groups|fWcKdVlCODYPwDT674mhPPwOEkj2|2026-10-30 14:21:12
+projects|12|2026-10-30 14:21:11
+ownTasks|7|2026-10-30 14:19:02
+```
 
 ### Flutter
 
@@ -320,18 +372,17 @@ Juggle uses local temporary file storage to handle processed task photos before 
 
 Temporary files are managed through a try/finally structure. The application deletes the temporary directory in the finally block, ensuring that intermediate files are removed even if the upload fails or an exception occurs. This strategy avoids accumulating unnecessary files on the device and reduces the need to keep large image data structures in memory throughout the upload process. Since the files are temporary, they are not intended to provide persistent offline access to task photos.
 
-
 ---
 
 ## Multi-threading and Concurrency
 
 ### Kotlin
+
 #### Strategy 1: The use of a worker thread to send a telemetry request
 <img width="852" height="414" alt="image" src="https://github.com/user-attachments/assets/41c1f01c-8d51-456b-9f24-3575c95375f9" />
 <img width="574" height="183" alt="image" src="https://github.com/user-attachments/assets/cf61b9c1-04b0-4106-acae-08eb98316448" />
 
 TelemetryReporter owns a CoroutineScope(SupervisorJob() + Dispatchers.IO) and launches every telemetry request there. reportScreenLoad and reportTaskDetailSession return immediately after starting the request, so the coroutine that loads a screen never waits for analytics and the main thread only paints the UI. The SupervisorJob keeps one failed report from cancelling the others, and runCatching prevents a telemetry exception from reaching the screen. Because the work is fire and forget, losing a report when the process dies is acceptable, because the app's functionality does not depend on telemetry.
-
 
 #### Strategy 2: Parallel loading of independent API calls
 ##### Before:
@@ -362,9 +413,9 @@ This approach keeps CPU-intensive image processing away from the main UI isolate
 
 ### Kotlin
 
-### Strategy
+#### Strategy 1: Online first with a Room fallback
 
-### Justification
+Repositories ask the network first and write the response to Room inside the same transaction that stamps `cache_metadata`. When the request fails with an `IOException`, `NetworkFirstCache` reads the same scope back from Room and returns it as a `Stale` result with the time of the last sync, so the screen keeps its content instead of showing an error. A `Stale` result with no metadata at all is treated as a cache miss, which is the only case where the error card appears. Signing out clears the tables and the metadata so the next account starts clean.
 
 ### Flutter
 
