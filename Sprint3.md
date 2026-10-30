@@ -30,7 +30,7 @@
 | 4 | How many times per week does a user open a task detail and closes it without updating its progress? | 2 | A high rate indicates that the progress update flow is ineffective, which suggests it should be simplified so that the group obtains a clearer view of the work completed. | Visualization only | Shaiel |
 | 5 | How long it takes for users to complete a task after first opening? | 3 | Indicates whether the reminders are as effective as expected, or whether their wording and timing require adjustment to encourage users to finish sooner. | Visualization only | Diego |
 | 6 | Which upcoming tasks does the user have due in the next week? | 2 | Enables the application to remind users before they fall behind, so that they meet their deadlines and complete their work as planned. | Implemented in view "All tasks" | Cristian |
-| 7 | How many days have passed since the user recorded their progress on their tasks on the app? | 2 | Shows how often users record the progress of their tasks, and whether a reminder is needed to encourage them to keep tracking it. | Implemented in view "Task detail" | Manuela |
+| 7 | How many days have passed since the user recorded their progress on their tasks on the app? | 2 | Shows how often users record the progress of their tasks, and whether a reminder is needed to encourage them to keep tracking it. | - | Manuela |
 
 ---
 
