@@ -307,6 +307,12 @@
 
 ### Strategy
 
+### Flutter
+
+#### Strategy 1: Online first + Network falling back to cache
+
+
+
 ### Justification
 
 ---
