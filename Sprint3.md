@@ -152,7 +152,7 @@
 - How the system responds: It shows the cached task and a photo placeholder, and disables network actions with an explanation.
 - Strategies used:
   - Flutter:
-  - Kotlin: The cached task is shown with a placeholder where the photo would be, the deadline and member edits, the reminder switch and the actions menu are disabled, and a notice explains that the connection is needed.
+  - Kotlin: The cached task is shown with its saved photo, the deadline and member edits, the reminder switch and the actions menu are disabled, and a notice explains that the connection is needed. A task whose photo was never opened shows the placeholder instead.
 - Evidence screenshots:
   - Kotlin:
 <img width="30%" alt="task-detail-offline" src="images/sprint3/ec/task-detail-offline.png" />
@@ -344,7 +344,7 @@
 
 ### Kotlin
 
-Juggle stores three kinds of data on the device. Room keeps a copy of the groups, projects and tasks that were loaded, with a `cache_metadata` table that records the owner, the resource, the scope (the group or the user) and the time of the last successful sync. SharedPreferences keep the daily reminder settings and the last sync time shown in the banner. Task photos taken as evidence are written to a temporary file under `filesDir/evidences` only while they are prepared for upload, and the folder is cleaned afterwards.
+Juggle stores three kinds of data on the device. Room keeps a copy of the groups, projects and tasks that were loaded, with a `cache_metadata` table that records the owner, the resource, the scope (the group or the user) and the time of the last successful sync. SharedPreferences keep the daily reminder settings and the last sync time shown in the banner. Task photos taken as evidence are kept in a small cache under `filesDir/evidence`, capped at 50 files with the oldest removed first and cleared on sign out, so a photo is available offline after it has been opened once.
 
 ```
 sqlite> select 'cached_tasks', count(*) from cached_tasks
@@ -416,6 +416,12 @@ This approach keeps CPU-intensive image processing away from the main UI isolate
 #### Strategy 1: Online first with a Room fallback
 
 Repositories ask the network first and write the response to Room inside the same transaction that stamps `cache_metadata`. When the request fails with an `IOException`, `NetworkFirstCache` reads the same scope back from Room and returns it as a `Stale` result with the time of the last sync, so the screen keeps its content instead of showing an error. A `Stale` result with no metadata at all is treated as a cache miss, which is the only case where the error card appears. Signing out clears the tables and the metadata so the next account starts clean.
+
+#### Strategy 2: Evidence photo cache
+
+Task photos come from an authenticated endpoint that returns bytes, not a public URL, so the cache is a small file store under `filesDir/evidence` keyed by task id. The repository asks the network first and only reads the file when the request fails, which means a photo replaced by another member appears the next time the task is opened online, while an offline open still shows the saved copy. The folder holds at most 50 photos, evicting the least recently used by modification time, and it is cleared on sign out, mirroring the LRU cache Flutter keeps for the same images.
+
+<img width="30%" alt="evidence-cached" src="images/sprint3/ec/evidence-cached.png" />
 
 ### Flutter
 
