@@ -338,9 +338,10 @@
   - Kotlin:
 <img width="30%" alt="backend-500-home" src="images/sprint3/ec/backend-500-home.png" />
 <img width="30%" alt="backend-500-tasks" src="images/sprint3/ec/backend-500-tasks.png" />
-## Local Storage
 
-### Strategy
+## Local Storage 
+
+###Strategy
 
 ### Kotlin
 
