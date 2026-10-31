@@ -32,6 +32,12 @@
 | 6 | Which upcoming tasks does the user have due in the next week? | 2 | Enables the application to remind users before they fall behind, so that they meet their deadlines and complete their work as planned. | Implemented in view "All tasks" | Cristian |
 | 7 | How many days have passed since the user recorded their progress on their tasks on the app? | 2 | Shows how often users record the progress of their tasks, and whether a reminder is needed to encourage them to keep tracking it. | Visualization only | Shaiel |
 | 8 |  Which task-management features are most frequently used in projects with a high number of completed tasks? | * | Helps identify which tools best support task management and collaboration in the most active projects. Aggregated insights can also help universities and edtech companies understand which digital tools are associated with more active project management. | Visualization only | Cristian |
+| 9 | How many loads take longer than three seconds per screen? | 1 | Complements the average screen-load question by counting the slow loads that exceed the three second threshold, which shows how often users actually wait instead of how long a screen takes on average. | Visualization only | Cristian |
+| 10 | How often does a user reopen the same task 3 or more times in a day without completing it? | 2 | A high rate shows that the task detail is not giving the user what they need to make progress, so the flow should be reviewed to help them close the task instead of returning to it. | Visualization only | Diego |
+| 11 | How long do users spend in a specific feature before abandoning it? | 3 | Shows where users lose interest or get stuck, so the features with the shortest sessions can be reviewed and improved to keep users engaged. | Visualization only | Valeria |
+| 12 | Which features are opened frequently but rarely used afterward? | 3 | Identifies the features that attract attention but do not deliver value, which helps decide where to simplify the flow or remove it. | Visualization only | Valeria |
+| 13 | Which features have an average session time under 5 seconds? | 3 | Points to the features that users leave almost immediately, which suggests that their entry point or purpose is not clear enough. | Visualization only | Victoria |
+| 14 | What are the time periods with the highest concentration of task updates on the platform? | * | Reveals when users are most active, which helps schedule notifications, reminders and maintenance outside the hours with the highest load. | Visualization only | Manuela |
 
 ---
 
