@@ -459,24 +459,6 @@
     </p>
 
 
-
-#### Repeated actions while offline
-
-- **Eventual connectivity scenario:** The user taps a blocked action several times because nothing seems to happen.
-- **Anti-patterns avoided:** Unexpected Result from Background Process, Unclear Behavior (unclear events sequence).
-- **How the system responds:** It disables the action while offline and shows the same message instead of stacking requests.
-- **Strategies used:**
-  - Flutter: The actions that need the Backend are disabled while the device is offline, in the task, group and project screens, and tapping them only shows the same message or does nothing, so no request is sent or queued twice.
-  - Kotlin: Every write entry point is driven by rememberIsOnline, so the buttons are not clickable and no request or queue entry is created.
-- **Evidence screenshots:**
-  - Kotlin:
-
-
-  - Flutter:
-
-    <img width="30%" alt="task-actions-offline-flutter" src="https://github.com/user-attachments/assets/c9836212-0551-4a33-93c9-d51c4475a13d" />
-
-
 #### Backend unavailable versus device offline
 
 - **Eventual connectivity scenario:** The device is connected but the backend does not answer or returns a server error.
