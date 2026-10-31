@@ -437,8 +437,7 @@ The values that are small, read on every start and never shared between accounts
 
 #### Strategy 3: Files for photos and queued work
 
-<img width="90%" alt="image" src="https://github.com/user-attachments/assets/bb065576-0ab5-4e34-9e10-2b19226c5524" />
-
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/bb065576-0ab5-4e34-9e10-2b19226c5524" />
 
 Two things do not fit a table, image bytes and a request that has not reached the server yet. Evidence photos are stored as one file per task under filesDir/evidence, and operations created offline are kept as a small JSON list in filesDir/pending_tasks.json, with their photos in a folder next to it. The JSON is written with kotlinx.serialization, which the project already uses, so there is no new format to maintain. Files are removed when the work completes or the task is deleted, and the whole set is deleted on sign out, so the next account starts clean.
 
