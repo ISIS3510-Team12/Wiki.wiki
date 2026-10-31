@@ -140,7 +140,7 @@
 - **Anti-patterns avoided:** Lost Content (lost text), Non-informative Message (inconsistent message).
 - **How the system responds:** It keeps the lists already loaded for the current group and names the groups that were never loaded.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: Tasks reads the network first and saves the answer in Drift. When the request fails or there is no connection, it reads the saved groups and tasks and shows the same "No internet connection" banner used in the other views. The groups are kept in the order of the backend, and a table remembers which groups were loaded, so the drawer marks the ones never loaded as "Not available offline" and does not let the user open them. Switching to one of them keeps the list on screen.
   - Kotlin: Groups and tasks come from Room, with the group name restored and cached tasks listed; tasks that were created offline carry a waiting to upload label, the create, edit and delete actions are disabled and the error card only appears when nothing was ever stored for that group.
 - **Evidence screenshots:**
   - Kotlin:
@@ -153,7 +153,7 @@
 - **Anti-patterns avoided:** Lost Content (lost text, blank image), Lost Functionality, Stuck Progress Notification.
 - **How the system responds:** It shows the cached task and a photo placeholder, and disables network actions with an explanation.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The task is rebuilt from the Drift row, which now stores the owner, assignees, project, related tasks and the photo flag. The photo is replaced by a placeholder that says it is not available offline, and the edit buttons, the reminder switch and the actions menu are disabled. Tapping an action shows the same message, "No connection. Reconnect to ...".
   - Kotlin: The cached task is shown with its saved photo, the deadline and member edits, the reminder switch and the actions menu are disabled, and a notice explains that the connection is needed. A task whose photo was never opened shows the placeholder instead, and a task still waiting to upload opens read only.
 - **Evidence screenshots:**
   - Kotlin:
@@ -214,7 +214,7 @@
 - **Anti-patterns avoided:** Lost Content (lost text).
 - **How the system responds:** It shows the cached profile or a clear message when nothing was stored.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The profile comes from the user that Firebase Auth keeps on the device, so the name, last name and email are filled without a request. The screen shows the global banner and, when there is nothing stored, a message saying the profile is not available offline yet instead of empty fields.
   - Kotlin: The profile is stored on the device, so the name, last name and email stay filled offline. When nothing was saved, the screen says so instead of showing empty fields.
 - **Evidence screenshots:**
   - Kotlin:
@@ -227,7 +227,7 @@
 - **Anti-patterns avoided:** Lost Content (blank map, blurred map), Lost Functionality.
 - **How the system responds:** It shows the saved location from cache, overlays a map message, and still allows saving the place.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The saved place is cached in Drift when it is loaded, and read from there when there is no connection. A message over the map says it is unavailable offline and shows the coordinates, but the map can still be used. Saving is allowed: the place is stored on the device, queued in Hive, and shown as "Waiting to sync" until the connection returns. The local arrival reminder is enabled at once, since it does not need the network.
   - Kotlin: The map is replaced by a message that the place needs a connection, the saved radius stays visible and saving is disabled until the connection returns.
 - **Evidence screenshots:**
   - Kotlin:
@@ -239,7 +239,7 @@
 - **Anti-patterns avoided:** Lost Content (user content), Non-existent Result Notification (no notification of the problem when performing an action), Stuck Progress Notification.
 - **How the system responds:** The system queues up the task to upload it to the backend when a connection is re-established.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The form opens offline with the groups, projects and tasks saved in Drift. When the task is saved without connection it goes to a queue in Hive, the photo is copied to the app folder, and a notice says it was saved on this device. The task appears inside its group list as "Waiting to upload", with a button to discard it. It is sent oldest first when the connection returns, with a waiting time that grows after each failure. The task is created first and its photo after, so a failed photo never creates the task twice, and after an unclear failure the app checks if the task already exists before trying again.
   - Kotlin: The form stays filled while offline, the save button is disabled and a notice explains that the connection is required, so nothing the user typed is lost or sent twice.
 - **Evidence screenshots:**
   - Kotlin:
@@ -251,7 +251,7 @@
 - **Anti-patterns avoided:** Non-existent Result Notification (no notification of the problem when performing an action), Stuck Progress Notification.
 - **How the system responds:** It blocks the change, keeps the previous state and asks the user to reconnect before retrying.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: These changes are not queued, because they depend on the current state of the server and could overwrite what another member changed. The actions are disabled, the task keeps its previous values and a message asks the user to reconnect. Opening the edit form offline shows the same message.
   - Kotlin: The save button, the actions menu and the reminder switch are disabled, the fields keep their previous values and a notice explains that the connection is required.
 - **Evidence screenshots:**
   - Kotlin:
@@ -263,7 +263,7 @@
 - **Anti-patterns avoided:** Non-existent Result Notification (no notification of the problem when performing an action), Unclear Behavior (random actions).
 - **How the system responds:** It cancels the deletion, keeps the task visible and asks the user to retry once connected.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The delete is cancelled before any request is sent. The task stays visible and the message "No connection. Reconnect to delete this task." is shown.
   - Kotlin: The actions menu is hidden while offline, so a delete cannot be triggered and the task stays visible.
 - **Evidence screenshots:**
   - Kotlin:
@@ -369,6 +369,10 @@ Juggle uses local temporary file storage to handle processed task photos before 
 
 Temporary files are managed through a try/finally structure. The application deletes the temporary directory in the finally block, ensuring that intermediate files are removed even if the upload fails or an exception occurs. This strategy avoids accumulating unnecessary files on the device and reduces the need to keep large image data structures in memory throughout the upload process. Since the files are temporary, they are not intended to provide persistent offline access to task photos.
 
+#### Strategy 3: Hive for the queue of pending work
+
+Juggle uses Hive, a key-value store, to keep the work the user did without connection until it can be sent. Each pending item, a task or a saved place, is stored as JSON under its own id, with the number of attempts, the time of the next attempt and its state. This is all the queue needs, so no schema or generated adapter is required. Hive was chosen over the Drift database because the Drift cache is deleted when the schema changes and when the user signs out, while a pending item is content that does not exist on the server yet. Items are removed as soon as they are uploaded, and signing out asks for confirmation if something is still waiting.
+
 ---
 
 ## Multi-threading and Concurrency
@@ -404,6 +408,14 @@ Juggle uses Flutter's compute() function to process task photos in a separate is
 
 This approach keeps CPU-intensive image processing away from the main UI isolate, reducing the risk of frame drops and maintaining a responsive interface while photos are prepared for upload. This strategy improves the user experience by separating computationally intensive work from UI operations without requiring the application to manage isolates manually.
 
+#### Strategy 2: Parallel loading of independent requests
+
+Dart runs the code of an isolate on one thread, so this strategy is asynchronous work on the event loop. Several screens waited for requests that do not depend on each other. The repository now starts the own and group tasks together, and the task or task list together with the group names. Edit task loads the task and the groups first, and then the photo and the projects, and create task loads the projects and the candidate tasks together. The screen waits only for the slowest request instead of the sum. A small helper, waitBoth, wraps the combined wait of Dart 3 and rethrows the original error, because the combined wait hides it in another type and the app needs the original one to tell that the connection was lost.
+
+The photo is loaded with a handler, catchError, so a failed photo returns an empty result and the task still opens. In the task detail the handler is used inside an async function with await, while the task is also saved in the cache.
+
+Furthermore, the store of the queue emits its list every time the Hive box changes, and the sync service publishes its status through a broadcast stream. The screens listen to both with Riverpod providers, so the "Waiting to upload" and "Waiting to sync" labels, the retry button and the confirmation when signing out update by themselves, without polling.
+
 ---
 
 ## Caching
@@ -433,6 +445,10 @@ Juggle implements a persistent disk cache for task photos using path_provider. E
 When the cache exceeds its capacity, the repository retrieves the cached files, sorts them by their last-modified timestamps in ascending order, and deletes the oldest ones first. This ensures that the least recently accessed images are evicted while frequently used images remain available. The task ID is used to identify each cached image, and the image is invalidated when a new photo is successfully uploaded or its task is deleted.
 
 A disk-based implementation was chosen instead of an in-memory cache because task photos should remain available across app restarts. The limit of 50 images also helps control local storage usage, while the timestamp-based approach provides a simple way to implement LRU eviction without requiring an additional data structure or dependency. This strategy reduces repeated network requests, improves image-loading times, and allows previously downloaded photos to remain accessible when the device temporarily loses connectivity.
+
+#### Strategy 2: In-memory LRU cache for place names
+
+In the location picker, finding the name of a point needs the network and was repeated every time the pin moved or the picker was reopened. Juggle keeps the names in an LRU cache built on a LinkedHashMap. When an entry is used it moves to the end, and when the cache is full the first entry, the least recently used, is removed. The cache holds 64 entries, enough for the places a user compares in a session. Each entry lives for 7 days. The key is the coordinates rounded to 4 decimals, about 11 meters, so pins that are close share the same name. Empty or failed lookups are not saved, because a failure would stay as the answer, and two requests for the same place at the same time share one lookup. It is in memory and not on disk because a name is cheap to find again, so it is lost when the app restarts.
 
 ---
 
