@@ -436,13 +436,17 @@ Two things do not fit a table, image bytes and a request that has not reached th
 
 ### Flutter
 
-#### Strategy 1: Drift database for the cached entities
+#### Strategy 1: Drift as a relational database for cached application data
 
-#### Strategy 2: Temporary local file storage for task photo processing
+Juggle uses Drift, a SQL-based local database, to store structured application data retrieved from the backend, including groups, projects and tasks. These entities are stored locally in relational tables, allowing the application to retrieve previously loaded information without having to request it from the server every time. This is particularly useful when displaying group and project information, as well as task lists associated with them.
 
-Juggle uses local temporary file storage to handle processed task photos before uploading them to the backend. Instead of keeping the entire image-processing workflow in memory, the application uses Dart's Directory.systemTemp to create temporary files. The image-processing function generates the compressed photo and stores it in a temporary directory. The repository then uses the generated file to perform the upload through Dio's multipart request functionality.
+Drift was chosen because these resources have relationships and need to be retrieved according to different criteria. Unlike a simple key-value store, a relational database supports structured queries and makes it easier to work with related entities. Its generated database code also provides type-safe access to stored data, reducing errors when reading and updating records. This approach provides a persistent local data layer that supports access to previously retrieved information when the device temporarily loses connectivity.
 
-Temporary files are managed through a try/finally structure. The application deletes the temporary directory in the finally block, ensuring that intermediate files are removed even if the upload fails or an exception occurs. This strategy avoids accumulating unnecessary files on the device and reduces the need to keep large image data structures in memory throughout the upload process. Since the files are temporary, they are not intended to provide persistent offline access to task photos.
+#### Strategy 2: SharedPreferences for user settings and lightweight application state
+
+Juggle uses SharedPreferences to persist small user preferences that do not require a relational database. Specifically, it stores the daily reminder configuration through two key-value pairs: daily_reminders_enabled, which indicates whether daily reminders are enabled, and daily_reminder_time, which stores the selected reminder time. When the user disables daily reminders, the application updates the corresponding boolean preference and removes the stored reminder time, since it is no longer needed. These values remain available across application restarts, allowing Juggle to restore the user's reminder configuration without requiring them to set it up again.
+
+SharedPreferences was chosen because these settings are small, independent values that do not require relationships or complex queries. A lightweight key-value store is sufficient for retrieving and updating them, avoiding unnecessary database tables and keeping frequently accessed preferences separate from the application's structured data.
 
 #### Strategy 3: Hive for the queue of pending work
 
@@ -490,6 +494,14 @@ Dart runs the code of an isolate on one thread, so this strategy is asynchronous
 The photo is loaded with a handler, catchError, so a failed photo returns an empty result and the task still opens. In the task detail the handler is used inside an async function with await, while the task is also saved in the cache.
 
 Furthermore, the store of the queue emits its list every time the Hive box changes, and the sync service publishes its status through a broadcast stream. The screens listen to both with Riverpod providers, so the "Waiting to upload" and "Waiting to sync" labels, the retry button and the confirmation when signing out update by themselves, without polling.
+
+#### Strategy 3: Reactive synchronization updates using Streams
+
+Juggle uses Dart Streams, specifically regular and broadcast streams, to communicate changes in the offline operation queue and synchronization process to the user interface. The Hive queue exposes a stream that emits an updated list whenever the contents of its box change, while the synchronization service uses a broadcast stream to publish its current synchronization status. These streams are consumed through Riverpod providers, allowing screens to listen for updates and react whenever new information is emitted.
+
+This mechanism is used to keep the interface synchronized with pending offline operations. For example, the "Waiting to upload" and "Waiting to sync" labels update when operations are added, removed or synchronized. The retry button and the confirmation displayed when a user attempts to sign out while operations are still pending also respond to changes in the underlying state. 
+
+Using Streams provides an event-driven approach in which the interface receives updates automatically instead of repeatedly checking the queue or synchronization status through polling. This keeps the user informed about background synchronization activity and ensures that the displayed state reflects the current status of pending operations.
 
 ---
 
