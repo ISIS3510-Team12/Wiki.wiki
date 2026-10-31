@@ -2,7 +2,7 @@
 
 ## Useful Links
 
-- Power BI Dashboard:
+- Data Studio Dashboard: https://datastudio.google.com/reporting/7e033688-f737-4798-a6f4-c6a687a7eb3b/page/ZSUCG
 - Figma Prototype:
 
 ## Table of Contents
