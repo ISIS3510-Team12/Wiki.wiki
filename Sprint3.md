@@ -140,7 +140,7 @@
 - **How the system responds:** It shows the last known user, tasks and notifications, and the banner keeps the time of the last successful sync.
 - **Strategies used:**
   - Flutter: Home asks the network for the user's tasks and notifications with a 10 second limit and saves them in Drift. When the request fails or there is no connection, it reads the saved copy, so the counters, the upcoming tasks and the recent activity are still shown. The greeting uses the user that Firebase keeps on the device. The global banner shows the time of the last connection ("Last synced at 00:11"), and Home refreshes by itself when the connection returns.
-  - Kotlin: Home does not cache the user, tasks or notifications yet. Offline it shows the last known greeting, a dash in place of the counters and the banner, and it reloads once when the connection returns.
+  - Kotlin: The user, the tasks and the notifications are stored on the device, so offline Home keeps the greeting, the counters and the list it had, with the banner showing the time of the last successful sync. It reloads once when the connection returns.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -269,10 +269,10 @@
 
 - **Eventual connectivity scenario:** The user opens location reminders with no connection.
 - **Anti-patterns avoided:** Lost Content (blank map, blurred map), Lost Functionality.
-- **How the system responds:** It shows the saved location from cache, overlays a map message, and still allows saving the place.
+- **How the system responds:** It replaces the map with a short message and disables saving until the connection returns.
 - **Strategies used:**
   - Flutter: The saved place is cached in Drift when it is loaded, and read from there when there is no connection. A message over the map says it is unavailable offline and shows the coordinates, but the map can still be used. Saving is allowed: the place is stored on the device, queued in Hive, and shown as "Waiting to sync" until the connection returns. The local arrival reminder is enabled at once, since it does not need the network.
-  - Kotlin: The map is replaced by a message that the place needs a connection, the saved radius stays visible and saving is disabled until the connection returns.
+  - Kotlin: The map is replaced by a message that the place needs a connection, the radius field stays usable and saving is disabled until the connection returns.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -293,11 +293,11 @@
 - **How the system responds:** The system queues up the task to upload it to the backend when a connection is re-established.
 - **Strategies used:**
   - Flutter: The form opens offline with the groups, projects and tasks saved in Drift. When the task is saved without connection it goes to a queue in Hive, the photo is copied to the app folder, and a notice says it was saved on this device. The task appears inside its group list as "Waiting to upload", with a button to discard it. It is sent oldest first when the connection returns, with a waiting time that grows after each failure. The task is created first and its photo after, so a failed photo never creates the task twice, and after an unclear failure the app checks if the task already exists before trying again.
-  - Kotlin: The form stays filled while offline, the save button is disabled and a notice explains that the connection is required, so nothing the user typed is lost or sent twice.
+  - Kotlin: The form saves without a connection. The request is written to a local queue and the task appears in the list with a waiting to upload label, and a WorkManager job sends it to the backend once the connection returns, uploading any attached photo after the task is created.
 - **Evidence screenshots:**
   - Kotlin:
 
-    <img width="30%" alt="create-task-offline" src="images/sprint3/ec/create-task-offline.png" />
+    <img width="30%" alt="tasks-offline" src="images/sprint3/ec/tasks-offline.png" />
 
   - Flutter:
 
@@ -329,7 +329,7 @@
 
 - **Eventual connectivity scenario:** The user tries to delete a task with no connection.
 - **Anti-patterns avoided:** Non-existent Result Notification (no notification of the problem when performing an action), Unclear Behavior (random actions).
-- **How the system responds:** It cancels the deletion, keeps the task visible and asks the user to retry once connected.
+- **How the system responds:** It hides the actions menu while offline, so a delete cannot be triggered and the task stays visible.
 - **Strategies used:**
   - Flutter: The delete is cancelled before any request is sent. The task stays visible and the message "No connection. Reconnect to delete this task." is shown.
   - Kotlin: The actions menu is hidden while offline, so a delete cannot be triggered and the task stays visible.
@@ -388,7 +388,7 @@
 - **How the system responds:** It clears cached data, local drafts and the registered geofence so the next user starts clean.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: Signing out cancels the scheduled reminder worker, clears the stored reminder preferences, the geofence and the last sync time before the session ends.
+  - Kotlin: Signing out cancels the scheduled reminder worker and clears the stored reminder preferences, the geofence, the cached rows for the user, the cached photos and the waiting uploads, so the next account starts clean.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="signout-offline" src="images/sprint3/ec/signout-offline.png" />
