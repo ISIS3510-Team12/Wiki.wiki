@@ -431,7 +431,7 @@ Juggle keeps a local copy of every group, project and task that has been loaded 
 
 #### Strategy 2: SharedPreferences for the small user state
 
-<img width="1128" height="552" alt="image" src="https://github.com/user-attachments/assets/1c4130d4-0cff-43d9-9aac-54c6c74e4c15" />
+<img width="90%" alt="image" src="https://github.com/user-attachments/assets/1c4130d4-0cff-43d9-9aac-54c6c74e4c15" />
 
 
 The values that are small, read on every start and never shared between accounts live in SharedPreferences. That covers the daily reminder settings, the timestamp the banner shows as the last sync, the calendar window that was already loaded and the cached first name used by the greeting and the avatar. They are plain key-value pairs, so reading them costs nothing at startup, and they survive the process being killed, which is exactly what a cold start offline needs. Keeping them out of Room avoids a table and a migration for a handful of values that never grow.
