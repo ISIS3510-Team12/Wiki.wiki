@@ -15,7 +15,6 @@
 - [Multi-threading and Concurrency](#multi-threading-and-concurrency)
 - [Caching](#caching)
 - [Ethics Video](#ethics-video)
-- [Demos](#demos)
 - [Releases](#releases)
 
 ---
