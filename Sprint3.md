@@ -520,6 +520,10 @@ Using Streams provides an event-driven approach in which the interface receives 
 
 NetworkFirstCache wraps every read of a cached resource. It calls the API first, writes the response to Room inside a transaction that also stamps cache_metadata, and returns the fresh data to the screen. If the call fails with an IOException, it reads the same scope from Room and returns it as stale together with the time of the last sync, so the list keeps its content instead of showing an error. HTTP errors are not swallowed, because a 500 or a 401 is a real answer from the server and the user should see it. Keeping the decision in one class means every resource follows the same order and no screen has to know about caching.
 
+<img width="90%" alt="image" src="https://github.com/user-attachments/assets/ae4befc8-286b-4ecf-8266-57657d413788" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/20631617-2d13-4129-becf-49b604858770" />
+
+
 #### Strategy 2: Per user and per scope keys with sync timestamps
 
 Every cache entry is identified by three values, the user, the resource and the scope, so the same task list for two groups lives in different rows and a new account never sees the previous one. cache_metadata stores that key with the time of the last successful write, which is what the banner shows as the last sync. The same time tells a stale read apart from a miss, since a stale result with no metadata at all means nothing was ever stored for that scope. That is the only case where a screen shows the error card, and it is also what keeps an empty cached list from being reported as an error.
