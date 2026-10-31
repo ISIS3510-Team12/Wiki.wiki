@@ -504,6 +504,7 @@ Drift was chosen because these resources have relationships and need to be retri
 
 #### Strategy 2: SharedPreferences for user settings and lightweight application state
 
+<img width="700" alt="WhatsApp Image 2026-10-31 at 2 37 27 AM" src="https://github.com/user-attachments/assets/16634718-6a8e-4842-b479-9871b6c3c9a5" />
 <img width="361" height="178" alt="image" src="https://github.com/user-attachments/assets/d1321a66-249f-46c8-81f4-280ff51149d6" />
 
 Juggle uses SharedPreferences to persist small user preferences that do not require a relational database. Specifically, it stores the daily reminder configuration through two key-value pairs: daily_reminders_enabled, which indicates whether daily reminders are enabled, and daily_reminder_time, which stores the selected reminder time. When the user disables daily reminders, the application updates the corresponding boolean preference and removes the stored reminder time, since it is no longer needed. These values remain available across application restarts, allowing Juggle to restore the user's reminder configuration without requiring them to set it up again.
@@ -609,6 +610,9 @@ Task photos come from an authenticated endpoint that returns bytes, not a public
 ### Flutter
 
 #### Strategy 1: Persistent LRU (Least Recently Used) caching for task photos
+
+<img width="274" height="260" alt="image" src="https://github.com/user-attachments/assets/397315f2-9376-4f9f-b4ce-4ed049a56f32" />
+<img width="468" height="410" alt="image" src="https://github.com/user-attachments/assets/7dcd1df6-cac0-40af-91cc-744b5c3cf883" />
 
 Juggle implements a persistent disk cache for task photos using path_provider. Each cached image is stored as a separate file associated with its task ID. The cache has a maximum capacity of 50 images and follows the Least Recently Used (LRU) eviction policy. The implementation uses each file's last-modified timestamp to track its access order. When getTaskPhoto() is called, the repository first checks whether the image exists in the local cache. If it does, the image bytes are returned and its timestamp is updated to the current time, marking it as the most recently used item. Otherwise, the image is downloaded from the backend and stored locally.
 
