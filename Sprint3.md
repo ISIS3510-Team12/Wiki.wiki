@@ -214,7 +214,7 @@
 - **Anti-patterns avoided:** Lost Content (lost text), Non-informative Message (inconsistent message).
 - **How the system responds:** It shows the cached project and tasks and marks the pace prediction as unavailable offline.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: Project information and its associated tasks are stored locally in Drift after they have been loaded from the backend. When the user opens a project without an internet connection, the application can retrieve the cached project and task information instead of relying exclusively on a network request. If the project has not been cached previously, its information cannot be retrieved offline. The pace prediction is not available without a successful backend response, so the screen must indicate that it cannot be displayed while offline.
   - Kotlin: ProjectDetailViewModel reads the project from Room and the tasks from the cache, while the deadline prediction request is skipped when it fails. The screen renders a caption when the prediction is null and the device is offline.
 - **Evidence screenshots:**
   - Kotlin:
@@ -226,7 +226,7 @@
 - **Anti-patterns avoided:** Lost Content (lost text), Lost Functionality.
 - **How the system responds:** It shows the cached groups, members and projects, and disables the edit actions.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The Groups and Group Detail screens use Drift to retrieve previously loaded group information. The local cache includes the group list, the groups that have been loaded, and the associated project information. This allows users to access previously retrieved groups and their details while offline. Actions that require communication with the backend, such as creating, editing or leaving a group, are blocked while there is no connection. If a group has not been loaded previously, it cannot be opened from the offline list.
   - Kotlin: GroupRepository reads groups, members and related projects through NetworkFirstCache, and the group screens derive enabled from rememberIsOnline, so create, edit and leave cannot reach the API while offline.
 - **Evidence screenshots:**
   - Kotlin:
@@ -350,7 +350,7 @@
 - **Anti-patterns avoided:** Lost Content (user content), Non-informative Message (generic message), Non-existent Result Notification (no notification of the problem when performing an action).
 - **How the system responds:** It blocks the submission, keeps the form and member selection intact, and asks the user to reconnect.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The application checks the connectivity state before submitting group creation or editing requests. When the device is offline, the operation is blocked instead of being sent to the backend. The form and the selected members remain in the screen, allowing the user to preserve their input and retry after reconnecting. The application displays a message explaining that an internet connection is required to complete the operation.
   - Kotlin: CreateGroup and EditGroup derive enabled from rememberIsOnline. The edit entry in Tasks and the leave action in group detail are disabled, while the member selection stays in the ViewModel state.
 - **Evidence screenshots:**
   - Kotlin:
@@ -362,7 +362,7 @@
 - **Anti-patterns avoided:** Stuck Progress Notification, Non-informative Message (message with exception trace), Blocked Application.
 - **How the system responds:** It clears the loading state and lets the banner report the lost connection, so no spinner or exception trace is left behind.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: 
   - Kotlin: NetworkFirstCache catches IOException and returns the cached scope, the failure branch clears isLoading, and toUserMessage returns null for connectivity errors, so only the banner reports the lost connection.
 - **Evidence screenshots:**
   - Kotlin:
