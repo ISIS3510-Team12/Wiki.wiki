@@ -125,7 +125,7 @@
 
 - **Eventual connectivity scenario:** The app opens with no connection and no locally stored data to fall back on.
 - **Anti-patterns avoided:** Lost Content (lost text), Non-informative Message (message with exception trace), Blocked Application.
-- **How the system responds:** Home shows an explicit offline state with a retry action instead of an empty screen or raw error.
+- **How the system responds:** Home shows an explicit offline state with the last known greeting and a dash in place of the counters, instead of an empty screen or a raw error.
 - **Strategies used:**
   - Flutter:
   - Kotlin: The app opens on the last account after a restart, shows the banner with the last sync time and a dash for the counters it could not load, so nothing claims there are zero tasks.
@@ -156,7 +156,7 @@
 
 - **Eventual connectivity scenario:** The user opens Tasks or switches groups with no connection.
 - **Anti-patterns avoided:** Lost Content (lost text), Non-informative Message (inconsistent message).
-- **How the system responds:** It keeps the lists already loaded for the current group and names the groups that were never loaded.
+- **How the system responds:** It keeps the lists already loaded for the current group and hides the actions that need the network.
 - **Strategies used:**
   - Flutter: Tasks reads the network first and saves the answer in Drift. When the request fails or there is no connection, it reads the saved groups and tasks and shows the same "No internet connection" banner used in the other views. The groups are kept in the order of the backend, and a table remembers which groups were loaded, so the drawer marks the ones never loaded as "Not available offline" and does not let the user open them. Switching to one of them keeps the list on screen.
   - Kotlin: Groups and tasks come from Room, with the group name restored and cached tasks listed; tasks that were created offline carry a waiting to upload label, the create, edit and delete actions are disabled and the error card only appears when nothing was ever stored for that group.
