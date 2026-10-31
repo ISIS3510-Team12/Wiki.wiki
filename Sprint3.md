@@ -145,11 +145,14 @@
   - Kotlin: Groups and tasks come from Room, with the group name restored and cached tasks listed; tasks that were created offline carry a waiting to upload label, the create, edit and delete actions are disabled and the error card only appears when nothing was ever stored for that group.
 - **Evidence screenshots:**
   - Kotlin:
+
    <p>
    <img width="30%" alt="tasks-offline" src="images/sprint3/ec/tasks-offline.png" />
    <img width="30%" alt="pending-task-detail" src="images/sprint3/ec/pending-task-detail.png" />
    </p>
+
   - Flutter:
+
    <p>
    <img width="30%" alt="tasks-offline-flutter" src="https://github.com/user-attachments/assets/b9a5dcf9-4e7a-4576-be16-7b621ff8c96a" />
    <img width="30%" alt="tasks-offline-groups-flutter" src="https://github.com/user-attachments/assets/737cf70d-b418-4ae5-9ad5-2a48d3eb8332" />
