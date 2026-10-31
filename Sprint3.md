@@ -436,7 +436,7 @@ Two things do not fit a table, image bytes and a request that has not reached th
 
 ### Flutter
 
-#### Strategy 1: Online first + Network falling back to cache
+#### Strategy 1: Drift database for the cached entities
 
 #### Strategy 2: Temporary local file storage for task photo processing
 
@@ -511,6 +511,8 @@ Task photos come from an authenticated endpoint that returns bytes, not a public
 
 <img width="30%" alt="evidence-cached" src="images/sprint3/ec/evidence-cached.png" />
 
+
+
 ### Flutter
 
 #### Strategy 1: Persistent LRU (Least Recently Used) caching for task photos
@@ -525,6 +527,7 @@ A disk-based implementation was chosen instead of an in-memory cache because tas
 
 In the location picker, finding the name of a point needs the network and was repeated every time the pin moved or the picker was reopened. Juggle keeps the names in an LRU cache built on a LinkedHashMap. When an entry is used it moves to the end, and when the cache is full the first entry, the least recently used, is removed. The cache holds 64 entries, enough for the places a user compares in a session. Each entry lives for 7 days. The key is the coordinates rounded to 4 decimals, about 11 meters, so pins that are close share the same name. Empty or failed lookups are not saved, because a failure would stay as the answer, and two requests for the same place at the same time share one lookup. It is in memory and not on disk because a name is cheap to find again, so it is lost when the app restarts.
 
+#### Strategy 3: Online first + Network falling back to cache
 ---
 
 ## Ethics Video
