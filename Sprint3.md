@@ -170,9 +170,12 @@
   - Kotlin: The cached task is shown with its saved photo, the deadline and member edits, the reminder switch and the actions menu are disabled, and a notice explains that the connection is needed. A task whose photo was never opened shows the placeholder instead, and a task still waiting to upload opens read only.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="task-detail-offline" src="images/sprint3/ec/task-detail-offline.png" />
+
+    <img width="30%" alt="task-detail-offline" src="images/sprint3/ec/task-detail-offline.png" />
+
   - Flutter:
-<img width="30%" alt="task-detail-offline-flutter" src="https://github.com/user-attachments/assets/ef31ac67-789e-4463-a7fa-b583e716538b" />
+
+    <img width="30%" alt="task-detail-offline-flutter" src="https://github.com/user-attachments/assets/ef31ac67-789e-4463-a7fa-b583e716538b" />
 
 
 
@@ -235,10 +238,15 @@
   - Kotlin: The profile is stored on the device, so the name, last name and email stay filled offline. When nothing was saved, the screen says so instead of showing empty fields.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="profile-info-offline" src="images/sprint3/ec/profile-info-offline.png" />
-<img width="30%" alt="profile-offline" src="images/sprint3/ec/profile-offline.png" />
+
+    <p>
+    <img width="30%" alt="profile-info-offline" src="images/sprint3/ec/profile-info-offline.png" />
+    <img width="30%" alt="profile-offline" src="images/sprint3/ec/profile-offline.png" />
+    </p>
+
   - Flutter:
-<img width="30%" alt="profile-info-offline-flutter" src="https://github.com/user-attachments/assets/2ba777e0-b69b-4cf5-b6da-432840eb3a48" />
+
+    <img width="30%" alt="profile-info-offline-flutter" src="https://github.com/user-attachments/assets/2ba777e0-b69b-4cf5-b6da-432840eb3a48" />
 
 #### Location reminders offline
 
@@ -250,10 +258,14 @@
   - Kotlin: The map is replaced by a message that the place needs a connection, the saved radius stays visible and saving is disabled until the connection returns.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="location-offline" src="images/sprint3/ec/location-offline.png" />
+
+    <img width="30%" alt="location-offline" src="images/sprint3/ec/location-offline.png" />
+
   - Flutter:
-<img width="30%" alt="location-offline-flutter" src="https://github.com/user-attachments/assets/7ce3a22e-8708-468d-8b30-1d4c5bd2309d" />
-<img width="30%" alt="location-save-offline-flutter" src="https://github.com/user-attachments/assets/15972766-ad80-4108-a71d-bd386ac1a7b5" />
+    <p>
+    <img width="30%" alt="location-offline-flutter" src="https://github.com/user-attachments/assets/7ce3a22e-8708-468d-8b30-1d4c5bd2309d" />
+    <img width="30%" alt="location-save-offline-flutter" src="https://github.com/user-attachments/assets/15972766-ad80-4108-a71d-bd386ac1a7b5" />
+    </p>
 
 
 #### Creating a task offline
