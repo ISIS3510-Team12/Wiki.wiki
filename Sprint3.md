@@ -126,7 +126,7 @@
 
 - **Eventual connectivity scenario:** The user opens Home with no connection after having loaded it before.
 - **Anti-patterns avoided:** Lost Content (lost text, blank image), Blocked Application.
-- **How the system responds:** It shows the last known user, tasks, notifications and groups from cache, labelled stale, and refreshes on reconnect.
+- **How the system responds:** It shows the last known user, tasks and notifications, and the banner keeps the time of the last successful sync.
 - **Strategies used:**
   - Flutter:
   - Kotlin: Home does not cache the user, tasks or notifications yet. Offline it shows the last known greeting, a dash in place of the counters and the banner, and it reloads once when the connection returns.
@@ -282,7 +282,7 @@
 
 - **Eventual connectivity scenario:** The connection drops while a request is running on any screen.
 - **Anti-patterns avoided:** Stuck Progress Notification, Non-informative Message (message with exception trace), Blocked Application.
-- **How the system responds:** It maps the failure to a human message, clears the loading state and offers a retry.
+- **How the system responds:** It clears the loading state and lets the banner report the lost connection, so no spinner or exception trace is left behind.
 - **Strategies used:**
   - Flutter:
   - Kotlin: The failure is mapped to the banner state, the spinner is cleared and the list keeps whatever was already cached, without an exception trace.
@@ -331,7 +331,7 @@
 
 - **Eventual connectivity scenario:** The device is connected but the backend does not answer or returns a server error.
 - **Anti-patterns avoided:** Non-informative Message (generic message).
-- **How the system responds:** It reports the service as unavailable and retries with backoff instead of blaming the connection.
+- **How the system responds:** It reports the service as unavailable instead of blaming the connection.
 - **Strategies used:**
   - Flutter:
   - Kotlin: A server error shows its own message and no offline banner, so the user does not blame the connection, while connectivity failures are reported by the banner alone.
