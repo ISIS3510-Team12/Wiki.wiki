@@ -86,7 +86,6 @@
 | **Next task recommendation** | Home | Recommends the one pending task the user should work on next, prioritising overdue, due today, due tomorrow, priority and needs-help tasks within a 14-day horizon, and explains the reason. | Smart Feature | Valeria & Cristian | Diego & Shaiel |
 | **Shake to reset forms** | Sign in, sign up, create group, edit group, create project, create task, edit task| Allows the user to shake the device to trigger a confirmation dialog before clearing all form fields. If confirmed, the form is reset; otherwise, the entered information is preserved. | Sensor-Based Functionality | Valeria & Victoria | Shaiel & Manuela |
 | **Notification of pending tasks based on saved hour preference** | Notifications drawer| Based on a saved hour preference by the user, the app notifies them of their pending tasks for the day. | Context-Aware Functionality | Valeria & Victoria | Diego & Manuela |
-| **Last progress update on tasks** | Task detail and Tasks | Allows the user to see, on each task, how many days have passed since its progress was last recorded (for example "Progress updated 3 days ago"), or that no progress has been recorded yet, so tasks that were left untracked stand out. | Type 2 Business Question Functionality | Valeria & Victoria | Shaiel & Manuela |
 ---
 
 ## Eventual Connectivity
