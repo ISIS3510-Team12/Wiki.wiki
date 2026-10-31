@@ -433,10 +433,12 @@ Juggle keeps a local copy of every group, project and task that has been loaded 
 
 <img width="90%" alt="image" src="https://github.com/user-attachments/assets/1c4130d4-0cff-43d9-9aac-54c6c74e4c15" />
 
-
 The values that are small, read on every start and never shared between accounts live in SharedPreferences. That covers the daily reminder settings, the timestamp the banner shows as the last sync, the calendar window that was already loaded and the cached first name used by the greeting and the avatar. They are plain key-value pairs, so reading them costs nothing at startup, and they survive the process being killed, which is exactly what a cold start offline needs. Keeping them out of Room avoids a table and a migration for a handful of values that never grow.
 
 #### Strategy 3: Files for photos and queued work
+
+<img width="90%" alt="image" src="https://github.com/user-attachments/assets/bb065576-0ab5-4e34-9e10-2b19226c5524" />
+
 
 Two things do not fit a table, image bytes and a request that has not reached the server yet. Evidence photos are stored as one file per task under filesDir/evidence, and operations created offline are kept as a small JSON list in filesDir/pending_tasks.json, with their photos in a folder next to it. The JSON is written with kotlinx.serialization, which the project already uses, so there is no new format to maintain. Files are removed when the work completes or the task is deleted, and the whole set is deleted on sign out, so the next account starts clean.
 
