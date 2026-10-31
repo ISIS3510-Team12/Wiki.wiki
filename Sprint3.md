@@ -108,6 +108,8 @@
 
   - Flutter:
 
+    <img width="30%" alt="auth-signin-offline-flutter" src="https://github.com/user-attachments/assets/35dc38a8-18a0-49c9-8d1a-01532c29e7c3" />
+
 
 #### Google sign-in while offline or hanging
 
@@ -115,11 +117,17 @@
 - **Anti-patterns avoided:** Redirection without Connectivity Check, Stuck Progress Notification.
 - **How the system responds:** It checks connectivity before opening the Google UI and applies a timeout that closes the modal.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The Google button is disabled while there is no connection, and the global banner explains why, so the Google window is never opened offline. Once online, asking Google for the account waits up to 60 seconds, because the user needs time to choose the account, and the call to Firebase with that credential waits up to 20 seconds. If a limit is reached, the loading state is cleared and a short message under the form says that sign in took too long, instead of leaving the spinner or showing an exception.
   - Kotlin: requestGoogleIdToken wraps the CredentialManager flow in withTimeout, so a flow that never returns is cancelled and surfaced as a timeout message instead of leaving the loading state on screen.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="auth-google-timeout" src="images/sprint3/ec/auth-google-timeout.png" />
+
+    <img width="30%" alt="auth-google-timeout" src="images/sprint3/ec/auth-google-timeout.png" />
+
+  - Flutter:
+
+    <img width="30%" alt="auth-google-offline-flutter" src="https://github.com/user-attachments/assets/72656059-fa46-46ab-b394-c67b2e4ac07d" />
+
 
 #### Cold start offline without cached data
 
@@ -218,7 +226,12 @@
   - Kotlin: ProjectDetailViewModel reads the project from Room and the tasks from the cache, while the deadline prediction request is skipped when it fails. The screen renders a caption when the prediction is null and the device is offline.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="project-offline" src="images/sprint3/ec/project-offline.png" />
+
+    <img width="30%" alt="project-offline" src="images/sprint3/ec/project-offline.png" />
+
+  - Flutter:
+
+    <img width="30%" alt="project-offline-flutter" src="https://github.com/user-attachments/assets/ae7cd9da-6919-4f99-ba7d-afb9481a0daa" />
 
 #### Groups and group detail offline
 
@@ -230,8 +243,20 @@
   - Kotlin: GroupRepository reads groups, members and related projects through NetworkFirstCache, and the group screens derive enabled from rememberIsOnline, so create, edit and leave cannot reach the API while offline.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="groups-offline" src="images/sprint3/ec/groups-offline.png" />
-<img width="30%" alt="group-detail-offline" src="images/sprint3/ec/group-detail-offline.png" />
+
+    <p>
+    <img width="30%" alt="groups-offline" src="images/sprint3/ec/groups-offline.png" />
+    <img width="30%" alt="group-detail-offline" src="images/sprint3/ec/group-detail-offline.png" />
+    </p>
+
+  - Flutter:
+    
+    <p>
+    <img width="30%" alt="groups-offline-flutter" src="https://github.com/user-attachments/assets/533e5117-48f7-48df-9b3f-ec2a22e60fc3" />
+    <img width="30%" alt="group-detail-offline-flutter" src="https://github.com/user-attachments/assets/c9ed7e60-03ee-40cf-b44d-7874e315b04e" />
+    </p>
+
+
 
 #### Notifications feed offline
 
@@ -239,11 +264,19 @@
 - **Anti-patterns avoided:** Lost Content (lost text), Blocked Application.
 - **How the system responds:** It shows the last known notifications with an offline indicator and refreshes on reconnect.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: Notifications are read from the network first and saved in Drift. Offline, the screen shows the saved list with the global banner, and the delete buttons are disabled because deleting needs the Backend. Deleting a notification online also removes it from the saved copy, so it does not come back offline. When nothing was saved, the screen says "You're offline. Reconnect to load your notifications." with a retry button, instead of an exception.
   - Kotlin: NotificationRepository is network-first with a NotificationsCache JSON file. When the request fails it returns the stored list, and an empty file is treated as a miss so the screen never fabricates an empty feed.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="notifications-offline" src="images/sprint3/ec/notifications-offline.png" />
+
+    <img width="30%" alt="notifications-offline" src="images/sprint3/ec/notifications-offline.png" />
+
+  - Flutter:
+
+    <img width="30%" alt="notifications-offline-flutter" src="https://github.com/user-attachments/assets/7065fef1-c8ae-4cc3-b8ce-aaffaaedf6fa" />
+
+
+
 
 #### Profile information offline
 
@@ -354,7 +387,17 @@
   - Kotlin: CreateGroup and EditGroup derive enabled from rememberIsOnline. The edit entry in Tasks and the leave action in group detail are disabled, while the member selection stays in the ViewModel state.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="create-group-offline" src="images/sprint3/ec/create-group-offline.png" />
+    
+    <img width="30%" alt="create-group-offline" src="images/sprint3/ec/create-group-offline.png" />
+
+  - Flutter:
+
+    <p>
+    <img width="30%" alt="create-group-offline-flutter" src="https://github.com/user-attachments/assets/f39bb6b6-26ad-499f-8ab6-65b09379c54c" />
+    <img width="30%" alt="create-group-offline-button-flutter" src="https://github.com/user-attachments/assets/16fa177c-be7f-4da2-8b5f-03d0dac9d831" />
+    </p>
+
+
 
 #### Connection lost while a request is in flight
 
@@ -362,11 +405,12 @@
 - **Anti-patterns avoided:** Stuck Progress Notification, Non-informative Message (message with exception trace), Blocked Application.
 - **How the system responds:** It clears the loading state and lets the banner report the lost connection, so no spinner or exception trace is left behind.
 - **Strategies used:**
-  - Flutter: 
+  - Flutter: Every read goes through a network first helper. If the connection drops while the request runs, the helper catches the failure, falls back to the saved copy and clears the loading state, so no spinner or exception stays on screen and the global banner is the only notice. If nothing was saved, the screen shows a short offline message with a retry button.
   - Kotlin: NetworkFirstCache catches IOException and returns the cached scope, the failure branch clears isLoading, and toUserMessage returns null for connectivity errors, so only the banner reports the lost connection.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="inflight-lost" src="images/sprint3/ec/inflight-lost.png" />
+
+    <img width="30%" alt="inflight-lost" src="images/sprint3/ec/inflight-lost.png" />
 
 #### Connection recovered
 
@@ -374,12 +418,23 @@
 - **Anti-patterns avoided:** Unavailable Functionality after Connection Recovery, Unexpected Result from Background Process.
 - **How the system responds:** It dismisses the offline indicator and refreshes the visible screen once, without duplicating actions.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: When the connection returns, the app sends the queue of pending work once, oldest first, and then refreshes the screens that show tasks and the saved place. Home also refreshes by itself, and the banner and the "Waiting to sync" label disappear. The "Up next" card is refreshed too.
   - Kotlin: RefreshOnReconnect watches the shared ConnectivityObserver and calls the loader only on the false to true transition, so the screen refreshes once. AppTopBar recomputes the avatar initial from UserCache in the same pass.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="recovered-before" src="images/sprint3/ec/recovered-before.png" />
-<img width="30%" alt="recovered-after" src="images/sprint3/ec/recovered-after.png" />
+
+    <p>
+    <img width="30%" alt="recovered-before" src="images/sprint3/ec/recovered-before.png" />
+    <img width="30%" alt="recovered-after" src="images/sprint3/ec/recovered-after.png" />
+    </p>
+
+  - Flutter:
+
+    <p>
+    <img width="30%" alt="recovered-before-flutter" src="https://github.com/user-attachments/assets/3072caf0-6376-41d4-9384-c1846554db49" />
+    <img width="30%" alt="recovered-after-flutter" src="https://github.com/user-attachments/assets/983fbf2b-de27-415c-99e1-54b53a757e6b" />
+    </p>
+
 
 #### Signing out while offline
 
@@ -387,12 +442,24 @@
 - **Anti-patterns avoided:** None of the listed anti-patterns applies directly; this is a privacy requirement.
 - **How the system responds:** It clears cached data, local drafts and the registered geofence so the next user starts clean.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: Signing out empties every Drift table, the queue of pending work and the photos copied for it, so the next user starts clean. If something is still waiting to upload, the app asks for confirmation and says how many changes would be discarded.
   - Kotlin: onSignOut cancels the reminder worker and clears ScheduledReminderStore, GeofenceManager, LastSync, UserCache, EvidenceCache and PendingTaskStore, then clearCachedData deletes the Room rows and the cache metadata for the current uid.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="signout-offline" src="images/sprint3/ec/signout-offline.png" />
-<img width="30%" alt="signed-out" src="images/sprint3/ec/signed-out.png" />
+
+    <p>
+    <img width="30%" alt="signout-offline" src="images/sprint3/ec/signout-offline.png" />
+    <img width="30%" alt="signed-out" src="images/sprint3/ec/signed-out.png" />
+    </p>
+
+  - Flutter:
+
+    <p>
+    <img width="30%" alt="signout-offline-flutter" src="https://github.com/user-attachments/assets/2d38d50d-6983-4d70-a2a7-e2e18f4ad2ca" />
+    <img width="30%" alt="signed-out-flutter" src="https://github.com/user-attachments/assets/4f5ed54a-3613-4e3f-9507-d877c762b21b" />
+    </p>
+
+
 
 #### Repeated actions while offline
 
@@ -400,10 +467,16 @@
 - **Anti-patterns avoided:** Unexpected Result from Background Process, Unclear Behavior (unclear events sequence).
 - **How the system responds:** It disables the action while offline and shows the same message instead of stacking requests.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The actions that need the Backend are disabled while the device is offline, in the task, group and project screens, and tapping them only shows the same message or does nothing, so no request is sent or queued twice.
   - Kotlin: Every write entry point is driven by rememberIsOnline, so the buttons are not clickable and no request or queue entry is created.
 - **Evidence screenshots:**
   - Kotlin:
+
+
+  - Flutter:
+
+    <img width="30%" alt="task-actions-offline-flutter" src="https://github.com/user-attachments/assets/c9836212-0551-4a33-93c9-d51c4475a13d" />
+
 
 #### Backend unavailable versus device offline
 
@@ -411,12 +484,24 @@
 - **Anti-patterns avoided:** Non-informative Message (generic message).
 - **How the system responds:** It reports the service as unavailable instead of blaming the connection.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The repositories report two different errors, no connection and service not responding. When the device is online but the Backend fails or does not answer, the offline banner stays hidden. Home keeps the saved information and shows "The service is unavailable right now. Try again later." with a Retry button, and Tasks keeps the saved list. A rejection of the Backend (4xx) is not retried: the queued item is marked as failed and the user can retry or discard it.
   - Kotlin: toUserMessage maps HttpException to its own copy, and NetworkFirstCache only falls back to Room on IOException, so a 500 reaches the screen as an error while the offline banner stays hidden.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="backend-500-home" src="images/sprint3/ec/backend-500-home.png" />
-<img width="30%" alt="backend-500-tasks" src="images/sprint3/ec/backend-500-tasks.png" />
+
+    <p>
+    <img width="30%" alt="backend-500-home" src="images/sprint3/ec/backend-500-home.png" />
+    <img width="30%" alt="backend-500-tasks" src="images/sprint3/ec/backend-500-tasks.png" />
+    </p>
+
+  - Flutter:
+
+    <p>
+    <img width="30%" alt="backend-500-home-flutter" src="https://github.com/user-attachments/assets/936571d3-14aa-4e51-be4e-1e641ce0b14b" />
+    <img width="30%" alt="backend-500-tasks-flutter" src="https://github.com/user-attachments/assets/a12f70dc-dbd3-470d-bfe5-67f397fe2a2a" />
+    </p>
+
+
 
 ## Local Storage
 
@@ -564,6 +649,8 @@ An online-first approach was chosen to prioritize up-to-date information while s
 ---
 
 ## Ethics Video
+
+https://youtu.be/6Cntf7Ippfg
 
 ---
 
