@@ -31,6 +31,7 @@
 | 5 | How long it takes for users to complete a task after first opening? | 3 | Indicates whether the reminders are as effective as expected, or whether their wording and timing require adjustment to encourage users to finish sooner. | Visualization only | Diego |
 | 6 | Which upcoming tasks does the user have due in the next week? | 2 | Enables the application to remind users before they fall behind, so that they meet their deadlines and complete their work as planned. | Implemented in view "All tasks" | Cristian |
 | 7 | How many days have passed since the user recorded their progress on their tasks on the app? | 2 | Shows how often users record the progress of their tasks, and whether a reminder is needed to encourage them to keep tracking it. | - | Manuela |
+| 8 |  Which task-management features are most frequently used in projects with a high number of completed tasks? | * | Helps identify which tools best support task management and collaboration in the most active projects. Aggregated insights can also help universities and edtech companies understand which digital tools are associated with more active project management. | Visualization only | Cristian |
 
 ---
 
@@ -144,11 +145,11 @@
   - Kotlin: Groups and tasks come from Room, with the group name restored and cached tasks listed; tasks that were created offline carry a waiting to upload label, the create, edit and delete actions are disabled and the error card only appears when nothing was ever stored for that group.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="tasks-offline" src="images/sprint3/ec/tasks-offline.png" />
-<img width="30%" alt="pending-task-detail" src="images/sprint3/ec/pending-task-detail.png" />
+    <img width="30%" alt="tasks-offline" src="images/sprint3/ec/tasks-offline.png" />
+    <img width="30%" alt="pending-task-detail" src="images/sprint3/ec/pending-task-detail.png" />
   - Flutter:
-<img width="30%" alt="tasks-offline-flutter" src="https://github.com/user-attachments/assets/b9a5dcf9-4e7a-4576-be16-7b621ff8c96a" />
-<img width="30%" alt="tasks-offline-groups-flutter" src="https://github.com/user-attachments/assets/737cf70d-b418-4ae5-9ad5-2a48d3eb8332" />
+    <img width="30%" alt="tasks-offline-flutter" src="https://github.com/user-attachments/assets/b9a5dcf9-4e7a-4576-be16-7b621ff8c96a" />
+    <img width="30%" alt="tasks-offline-groups-flutter" src="https://github.com/user-attachments/assets/737cf70d-b418-4ae5-9ad5-2a48d3eb8332" />
 
 
 
