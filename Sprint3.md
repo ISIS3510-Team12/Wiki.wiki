@@ -293,7 +293,7 @@
 - **How the system responds:** The system queues up the task to upload it to the backend when a connection is re-established.
 - **Strategies used:**
   - Flutter: The form opens offline with the groups, projects and tasks saved in Drift. When the task is saved without connection it goes to a queue in Hive, the photo is copied to the app folder, and a notice says it was saved on this device. The task appears inside its group list as "Waiting to upload", with a button to discard it. It is sent oldest first when the connection returns, with a waiting time that grows after each failure. The task is created first and its photo after, so a failed photo never creates the task twice, and after an unclear failure the app checks if the task already exists before trying again.
-  - Kotlin: The form saves without a connection. The request is written to a local queue and the task appears in the list with a waiting to upload label, and a WorkManager job sends it to the backend once the connection returns, uploading any attached photo after the task is created.
+  - Kotlin: The form saves without a connection. The request is written to a local queue, a short message confirms that the task will upload when the connection returns, and the task appears in the list with a waiting to upload label. A WorkManager job sends it to the backend once the connection returns, uploading any attached photo after the task is created.
 - **Evidence screenshots:**
   - Kotlin:
 
