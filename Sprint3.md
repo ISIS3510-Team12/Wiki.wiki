@@ -543,6 +543,13 @@ A disk-based implementation was chosen instead of an in-memory cache because tas
 In the location picker, finding the name of a point needs the network and was repeated every time the pin moved or the picker was reopened. Juggle keeps the names in an LRU cache built on a LinkedHashMap. When an entry is used it moves to the end, and when the cache is full the first entry, the least recently used, is removed. The cache holds 64 entries, enough for the places a user compares in a session. Each entry lives for 7 days. The key is the coordinates rounded to 4 decimals, about 11 meters, so pins that are close share the same name. Empty or failed lookups are not saved, because a failure would stay as the answer, and two requests for the same place at the same time share one lookup. It is in memory and not on disk because a name is cheap to find again, so it is lost when the app restarts.
 
 #### Strategy 3: Online first + Network falling back to cache
+
+Juggle follows an online-first approach when loading groups, projects, and tasks. The application first attempts to retrieve the latest data from the backend. When the network request fails, it falls back to the data previously stored locally in the Drift database. This allows users to access information they have already loaded, even when the device is temporarily offline.
+
+This strategy is used across the Groups screen, Group Detail screen, and Project Detail screen. For example, previously loaded groups and their associated projects, as well as project tasks, remain available when the application cannot reach the backend. When connectivity is restored, the application requests the data from the backend again, allowing the screens to retrieve updated information.
+
+An online-first approach was chosen to prioritize up-to-date information while still providing access to previously retrieved data during network failures. Unlike the LRU caches used for task photos and place names, Drift stores structured application data that can be queried locally. This improves the application's resilience to connectivity issues without requiring users to reload all their data manually.
+
 ---
 
 ## Ethics Video
