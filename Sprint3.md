@@ -93,11 +93,15 @@
 - **Anti-patterns avoided:** Blocked Application (partially blocked), Stuck Progress Notification, Non-informative Message (message with exception trace).
 - **How the system responds:** It checks connectivity first, blocks the submit button and asks the user to reconnect before trying again.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The sign-in screen watches the connectivity provider and shows the global banner. While there is no connection the Sign In button is disabled, so no request is sent to Firebase. If a request still fails because the connection is lost, the app turns the error into a short message asking the user to check the connection, instead of the raw exception, and the loading indicator is cleared so the form stays usable.
   - Kotlin: The screen disables the email and Google buttons while the banner reports no connection, keeps the form and back navigation usable and clears the spinner when the request fails, showing a short message instead of the raw exception.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="auth-signin-offline" src="images/sprint3/ec/auth-signin-offline.png" />
+
+    <img width="30%" alt="auth-signin-offline" src="images/sprint3/ec/auth-signin-offline.png" />
+
+  - Flutter:
+
 
 #### Google sign-in while offline or hanging
 
@@ -129,11 +133,18 @@
 - **Anti-patterns avoided:** Lost Content (lost text, blank image), Blocked Application.
 - **How the system responds:** It shows the last known user, tasks and notifications, and the banner keeps the time of the last successful sync.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: Home asks the network for the user's tasks and notifications with a 10 second limit and saves them in Drift. When the request fails or there is no connection, it reads the saved copy, so the counters, the upcoming tasks and the recent activity are still shown. The greeting uses the user that Firebase keeps on the device. The global banner shows the time of the last connection ("Last synced at 00:11"), and Home refreshes by itself when the connection returns.
   - Kotlin: Home does not cache the user, tasks or notifications yet. Offline it shows the last known greeting, a dash in place of the counters and the banner, and it reloads once when the connection returns.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="home-offline" src="images/sprint3/ec/home-offline.png" />
+
+    <img width="30%" alt="home-offline" src="images/sprint3/ec/home-offline.png" />
+
+  - Flutter:
+
+    <img width="30%" alt="home-offline-flutter" src="https://github.com/user-attachments/assets/83ce2cad-d293-4a02-a1e2-2233a5cdd4fc" />
+
+
 
 #### Tasks screen offline
 
@@ -262,6 +273,7 @@
     <img width="30%" alt="location-offline" src="images/sprint3/ec/location-offline.png" />
 
   - Flutter:
+
     <p>
     <img width="30%" alt="location-offline-flutter" src="https://github.com/user-attachments/assets/7ce3a22e-8708-468d-8b30-1d4c5bd2309d" />
     <img width="30%" alt="location-save-offline-flutter" src="https://github.com/user-attachments/assets/15972766-ad80-4108-a71d-bd386ac1a7b5" />
