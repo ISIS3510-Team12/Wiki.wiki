@@ -141,10 +141,11 @@
 - **How the system responds:** It keeps the lists already loaded for the current group and names the groups that were never loaded.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: Groups and tasks come from Room, with the group name restored and cached tasks listed; the create, edit and delete actions are disabled and the error card only appears when nothing was ever stored for that group.
+  - Kotlin: Groups and tasks come from Room, with the group name restored and cached tasks listed; tasks that were created offline carry a waiting to upload label, the create, edit and delete actions are disabled and the error card only appears when nothing was ever stored for that group.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="tasks-offline" src="images/sprint3/ec/tasks-offline.png" />
+<img width="30%" alt="pending-task-detail" src="images/sprint3/ec/pending-task-detail.png" />
 
 #### Task detail offline
 
@@ -153,7 +154,7 @@
 - **How the system responds:** It shows the cached task and a photo placeholder, and disables network actions with an explanation.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The cached task is shown with its saved photo, the deadline and member edits, the reminder switch and the actions menu are disabled, and a notice explains that the connection is needed. A task whose photo was never opened shows the placeholder instead.
+  - Kotlin: The cached task is shown with its saved photo, the deadline and member edits, the reminder switch and the actions menu are disabled, and a notice explains that the connection is needed. A task whose photo was never opened shows the placeholder instead, and a task still waiting to upload opens read only.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="task-detail-offline" src="images/sprint3/ec/task-detail-offline.png" />
@@ -165,9 +166,10 @@
 - **How the system responds:** It serves the cached range and shows a message for dates that were never loaded.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The calendar has no cache yet. Offline the banner explains the state and the screen reloads on reconnect.
+  - Kotlin: The weeks that were loaded are kept on the device, so a known day still shows its tasks offline. A day outside that range shows a short message asking to reconnect instead of an empty list.
 - **Evidence screenshots:**
   - Kotlin:
+<img width="30%" alt="calendar-not-loaded" src="images/sprint3/ec/calendar-not-loaded.png" />
 
 #### Project detail offline
 
@@ -176,7 +178,7 @@
 - **How the system responds:** It shows the cached project and tasks and marks the pace prediction as unavailable offline.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The project and its tasks are served from the cache, the pace prediction is skipped while offline and the banner explains the state.
+  - Kotlin: The project and its tasks are served from the cache, and the pace area says that the prediction needs a connection instead of disappearing.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="project-offline" src="images/sprint3/ec/project-offline.png" />
@@ -201,9 +203,10 @@
 - **How the system responds:** It shows the last known notifications with an offline indicator and refreshes on reconnect.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The feed has no cache yet. Offline the banner explains the state and the list reloads when the connection returns.
+  - Kotlin: The last loaded notifications are kept on the device and shown offline, while the banner reports the connection state.
 - **Evidence screenshots:**
   - Kotlin:
+<img width="30%" alt="notifications-offline" src="images/sprint3/ec/notifications-offline.png" />
 
 #### Profile information offline
 
@@ -212,7 +215,7 @@
 - **How the system responds:** It shows the cached profile or a clear message when nothing was stored.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The screen falls back to the name and email Firebase keeps on the device, so the fields stay filled without a connection, and the profile menu remains usable.
+  - Kotlin: The profile is stored on the device, so the name, last name and email stay filled offline. When nothing was saved, the screen says so instead of showing empty fields.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="profile-info-offline" src="images/sprint3/ec/profile-info-offline.png" />
