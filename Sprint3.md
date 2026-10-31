@@ -359,22 +359,6 @@ The values that are small, read on every start and never shared between accounts
 
 Two things do not fit a table, image bytes and a request that has not reached the server yet. Evidence photos are stored as one file per task under filesDir/evidence, and operations created offline are kept as a small JSON list in filesDir/pending_tasks.json, with their photos in a folder next to it. The JSON is written with kotlinx.serialization, which the project already uses, so there is no new format to maintain. Files are removed when the work completes or the task is deleted, and the whole set is deleted on sign out, so the next account starts clean.
 
-```
-sqlite> select 'cached_tasks', count(*) from cached_tasks
-   ...> union all select 'cached_groups', count(*) from cached_groups
-   ...> union all select 'cached_projects', count(*) from cached_projects;
-cached_tasks|6
-cached_groups|7
-cached_projects|2
-
-sqlite> select cachedResource, scopeId, datetime(cachedAt/1000,'unixepoch','localtime')
-   ...> from cache_metadata order by cachedAt desc limit 4;
-tasks|fWcKdVlCODYPwDT674mhPPwOEkj2|2026-10-30 14:21:12
-groups|fWcKdVlCODYPwDT674mhPPwOEkj2|2026-10-30 14:21:12
-projects|12|2026-10-30 14:21:11
-ownTasks|7|2026-10-30 14:19:02
-```
-
 ### Flutter
 
 #### Strategy 1: Online first + Network falling back to cache
