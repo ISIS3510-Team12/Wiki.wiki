@@ -524,6 +524,9 @@ Every cache entry is identified by three values, the user, the resource and the 
 
 Task photos come from an authenticated endpoint that returns bytes, not a public URL, so they are cached as one file per task id under filesDir/evidence instead of using an image loading library. The cache holds at most fifty photos and evicts them in least recently used order, using each file's last modification time as the access marker and deleting the oldest file whenever a new one pushes the folder past the limit, the same policy the Flutter app applies to the same images. The repository asks the network first and only reads the file when the request fails, so a photo replaced by another member appears the next time the task is opened online while an offline open still shows the saved copy. Uploads and deletes keep the entry in sync, and signing out empties the folder.
 
+<img width="753" height="179" alt="image" src="https://github.com/user-attachments/assets/c06eefc5-0716-42e3-9dc5-bdc57ee83337" />
+
+
 <img width="30%" alt="evidence-cached" src="images/sprint3/ec/evidence-cached.png" />
 
 
