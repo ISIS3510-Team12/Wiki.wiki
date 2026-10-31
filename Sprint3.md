@@ -621,6 +621,11 @@ A disk-based implementation was chosen instead of an in-memory cache because tas
 
 In the location picker, finding the name of a point needs the network and was repeated every time the pin moved or the picker was reopened. Juggle keeps the names in an LRU cache built on a LinkedHashMap. When an entry is used it moves to the end, and when the cache is full the first entry, the least recently used, is removed. The cache holds 64 entries, enough for the places a user compares in a session. Each entry lives for 7 days. The key is the coordinates rounded to 4 decimals, about 11 meters, so pins that are close share the same name. Empty or failed lookups are not saved, because a failure would stay as the answer, and two requests for the same place at the same time share one lookup. It is in memory and not on disk because a name is cheap to find again, so it is lost when the app restarts.
 
+
+<img width="30%" alt="place-name-picker-flutter" src="https://github.com/user-attachments/assets/fdb8afd5-686d-4e99-955b-85329aa948ac" />
+
+<img width="1083" height="111" alt="Captura de pantalla 2026-10-31 a la(s) 2 59 14 a m" src="https://github.com/user-attachments/assets/78739f2f-ffce-417b-840c-aace2b4bce9f" />
+
 #### Strategy 3: Online first + Network falling back to cache
 
 Juggle follows an online-first approach when loading groups, projects, and tasks. The application first attempts to retrieve the latest data from the backend. When the network request fails, it falls back to the data previously stored locally in the Drift database. This allows users to access information they have already loaded, even when the device is temporarily offline.
@@ -629,7 +634,18 @@ This strategy is used across the Groups screen, Group Detail screen, and Project
 
 An online-first approach was chosen to prioritize up-to-date information while still providing access to previously retrieved data during network failures. Unlike the LRU caches used for task photos and place names, Drift stores structured application data that can be queried locally. This improves the application's resilience to connectivity issues without requiring users to reload all their data manually.
 
+<p>
+<img width="30%" alt="groups-offline-flutter" src="https://github.com/user-attachments/assets/63bbcbe5-a4f7-45ad-b203-933b30667255" />
+<img width="30%" alt="project-offline-flutter" src="https://github.com/user-attachments/assets/c2c208c7-cb92-41ce-b272-2f017d1711fe" />
+<img width="30%" alt="tasks-offline-flutter" src="https://github.com/user-attachments/assets/eab43de6-4210-4d9e-95c2-3dd602a5e07d" />
+</p>
+
+<img width="534" height="244" alt="Captura de pantalla 2026-10-31 a la(s) 3 04 02 a m" src="https://github.com/user-attachments/assets/bdd16669-c764-436c-b909-ab63a7673641" />
+
+
 ---
+
+
 
 ## Ethics Video
 
