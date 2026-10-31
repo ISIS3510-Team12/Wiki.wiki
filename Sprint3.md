@@ -131,11 +131,20 @@
 - **Anti-patterns avoided:** Lost Content (lost text), Non-informative Message (message with exception trace), Blocked Application.
 - **How the system responds:** Home shows an explicit offline state with the last known greeting and a dash in place of the counters, instead of an empty screen or a raw error.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: 
   - Kotlin: FirebaseAuth restores the persisted account at launch, so the app opens on Home. Until the first request succeeds the counters have no data and render a dash, and NetworkFirstCache has no metadata yet, so the banner shows no sync time.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="cold-start-home-offline" src="images/sprint3/ec/cold-start-home-offline.png" />
+    
+    <img width="30%" alt="cold-start-home-offline" src="images/sprint3/ec/cold-start-home-offline.png" />
+
+  - Flutter:
+
+    <p>
+    <img width="30%" alt="cold-start-home-flutter" src="https://github.com/user-attachments/assets/8e94abe5-da0e-4dd4-a853-ed81226d2399" />
+    <img width="30%" alt="cold-start-calendar-flutter" src="https://github.com/user-attachments/assets/b670ac1b-70e8-4be0-8f1d-e7ea3d931873" />
+    </p>
+
 
 #### Home offline with cached data
 
@@ -174,10 +183,10 @@
 
   - Flutter:
 
-   <p>
-   <img width="30%" alt="tasks-offline-flutter" src="https://github.com/user-attachments/assets/b9a5dcf9-4e7a-4576-be16-7b621ff8c96a" />
-   <img width="30%" alt="tasks-offline-groups-flutter" src="https://github.com/user-attachments/assets/737cf70d-b418-4ae5-9ad5-2a48d3eb8332" />
-   </p>
+    <p>
+    <img width="30%" alt="edit-group-disabled-flutter" src="https://github.com/user-attachments/assets/a8ce9750-58c7-480a-8434-fc36fec89744" />
+    <img width="30%" alt="drawer-new-group-offline-flutter" src="https://github.com/user-attachments/assets/8fc841dc-18b4-4a2a-a0b8-51513904ec6f" />
+    </p>
 
 
 
@@ -210,7 +219,13 @@
   - Kotlin: fetchTasksAround calls getAllTasksCached for the visible window and only expands the persisted calendar_window when the result is Fresh. A Stale result leaves the range untouched and sets dayNotLoaded for any date outside it.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="calendar-not-loaded" src="images/sprint3/ec/calendar-not-loaded.png" />
+
+    <img width="30%" alt="calendar-not-loaded" src="images/sprint3/ec/calendar-not-loaded.png" />
+
+  - Flutter:
+    
+    <img width="30%" alt="calendar-offline-flutter" src="https://github.com/user-attachments/assets/5dca10f0-f6ee-43ab-87ce-8276035aec60" />
+
 
 #### Project detail offline
 
