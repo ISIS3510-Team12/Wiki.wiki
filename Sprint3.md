@@ -396,21 +396,6 @@
     <img width="30%" alt="create-group-offline-button-flutter" src="https://github.com/user-attachments/assets/16fa177c-be7f-4da2-8b5f-03d0dac9d831" />
     </p>
 
-
-
-#### Connection lost while a request is in flight
-
-- **Eventual connectivity scenario:** The connection drops while a request is running on any screen.
-- **Anti-patterns avoided:** Stuck Progress Notification, Non-informative Message (message with exception trace), Blocked Application.
-- **How the system responds:** It clears the loading state and lets the banner report the lost connection, so no spinner or exception trace is left behind.
-- **Strategies used:**
-  - Flutter: Every read goes through a network first helper. If the connection drops while the request runs, the helper catches the failure, falls back to the saved copy and clears the loading state, so no spinner or exception stays on screen and the global banner is the only notice. If nothing was saved, the screen shows a short offline message with a retry button.
-  - Kotlin: NetworkFirstCache catches IOException and returns the cached scope, the failure branch clears isLoading, and toUserMessage returns null for connectivity errors, so only the banner reports the lost connection.
-- **Evidence screenshots:**
-  - Kotlin:
-
-    <img width="30%" alt="inflight-lost" src="images/sprint3/ec/inflight-lost.png" />
-
 #### Connection recovered
 
 - **Eventual connectivity scenario:** The connection returns after an offline period or a failed action.
