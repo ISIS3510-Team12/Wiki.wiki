@@ -525,14 +525,6 @@ In the location picker, finding the name of a point needs the network and was re
 
 ---
 
-## Demos
-
-### Kotlin
-
-### Flutter
-
----
-
 ## Releases
 
 ### Kotlin
