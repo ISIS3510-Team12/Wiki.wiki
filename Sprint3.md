@@ -146,6 +146,11 @@
   - Kotlin:
 <img width="30%" alt="tasks-offline" src="images/sprint3/ec/tasks-offline.png" />
 <img width="30%" alt="pending-task-detail" src="images/sprint3/ec/pending-task-detail.png" />
+  - Flutter:
+<img width="30%" alt="tasks-offline-flutter" src="https://github.com/user-attachments/assets/b9a5dcf9-4e7a-4576-be16-7b621ff8c96a" />
+<img width="30%" alt="tasks-offline-groups-flutter" src="https://github.com/user-attachments/assets/737cf70d-b418-4ae5-9ad5-2a48d3eb8332" />
+
+
 
 #### Task detail offline
 
@@ -158,6 +163,10 @@
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="task-detail-offline" src="images/sprint3/ec/task-detail-offline.png" />
+  - Flutter:
+<img width="30%" alt="task-detail-offline-flutter" src="https://github.com/user-attachments/assets/ef31ac67-789e-4463-a7fa-b583e716538b" />
+
+
 
 #### Calendar offline
 
@@ -220,6 +229,8 @@
   - Kotlin:
 <img width="30%" alt="profile-info-offline" src="images/sprint3/ec/profile-info-offline.png" />
 <img width="30%" alt="profile-offline" src="images/sprint3/ec/profile-offline.png" />
+  - Flutter:
+<img width="30%" alt="profile-info-offline-flutter" src="https://github.com/user-attachments/assets/2ba777e0-b69b-4cf5-b6da-432840eb3a48" />
 
 #### Location reminders offline
 
@@ -232,6 +243,10 @@
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="location-offline" src="images/sprint3/ec/location-offline.png" />
+  - Flutter:
+<img width="30%" alt="location-offline-flutter" src="https://github.com/user-attachments/assets/7ce3a22e-8708-468d-8b30-1d4c5bd2309d" />
+<img width="30%" alt="location-save-offline-flutter" src="https://github.com/user-attachments/assets/15972766-ad80-4108-a71d-bd386ac1a7b5" />
+
 
 #### Creating a task offline
 
