@@ -278,7 +278,16 @@
   - Kotlin: The form stays filled while offline, the save button is disabled and a notice explains that the connection is required, so nothing the user typed is lost or sent twice.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="create-task-offline" src="images/sprint3/ec/create-task-offline.png" />
+
+    <img width="30%" alt="create-task-offline" src="images/sprint3/ec/create-task-offline.png" />
+
+  - Flutter:
+
+    <p>
+    <img width="30%" alt="create-task-form-offline-flutter" src="https://github.com/user-attachments/assets/e03a372d-a02a-4fe0-90ef-2efced6cc2ff" />
+    <img width="30%" alt="create-task-offline-flutter" src="https://github.com/user-attachments/assets/2b610691-5dda-4e87-9819-804693895c7b" />
+    </p>
+    
 
 #### Editing a task, its status or a reminder offline
 
@@ -290,7 +299,13 @@
   - Kotlin: The save button, the actions menu and the reminder switch are disabled, the fields keep their previous values and a notice explains that the connection is required.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="edit-task-offline" src="images/sprint3/ec/edit-task-offline.png" />
+
+    <img width="30%" alt="edit-task-offline" src="images/sprint3/ec/edit-task-offline.png" />
+
+  - Flutter:
+
+    <img width="30%" alt="edit-task-offline-flutter" src="https://github.com/user-attachments/assets/ba066768-57b9-4dd6-be51-096138ef948d" />
+
 
 #### Deleting a task offline
 
@@ -302,7 +317,14 @@
   - Kotlin: The actions menu is hidden while offline, so a delete cannot be triggered and the task stays visible.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="30%" alt="task-detail-offline" src="images/sprint3/ec/task-detail-offline.png" />
+
+    <img width="30%" alt="task-detail-offline" src="images/sprint3/ec/task-detail-offline.png" />
+
+  - Flutter:
+
+    <img width="30%" alt="delete-task-offline-flutter" src="https://github.com/user-attachments/assets/4e6d6182-b7a7-4d79-b7d1-226f67a9224b" />
+
+   
 
 #### Creating or editing a group offline
 
