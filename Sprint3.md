@@ -424,6 +424,9 @@
 
 #### Strategy 1: Room database for the cached entities
 
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/0ed82719-1474-4183-a6a2-614dba2126c8" />
+
+
 Juggle keeps a local copy of every group, project and task that has been loaded in a Room database. Each resource has its own entity, DAO and mapper, and every row is keyed by the user id plus the resource id, so two accounts on the same device never read each other's data. Writes happen inside the same transaction that records the sync time, and the DAOs replace data per scope, so refreshing one group does not touch the rest of the cache. Room was chosen over plain files because the lists are queried by user, group, project and date, and doing that against a table is simpler and faster than filtering a file in memory. Signing out deletes the user's rows.
 
 #### Strategy 2: SharedPreferences for the small user state
