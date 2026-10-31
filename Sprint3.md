@@ -345,11 +345,19 @@
 
 ## Local Storage
 
-### Strategy
-
 ### Kotlin
 
-Juggle stores three kinds of data on the device. Room keeps a copy of the groups, projects and tasks that were loaded, with a `cache_metadata` table that records the owner, the resource, the scope (the group or the user) and the time of the last successful sync. SharedPreferences keep the daily reminder settings and the last sync time shown in the banner. Task photos taken as evidence are kept in a small cache under `filesDir/evidence`, capped at 50 files with the oldest removed first and cleared on sign out, so a photo is available offline after it has been opened once.
+#### Strategy 1: Room database for the cached entities
+
+Juggle keeps a local copy of every group, project and task that has been loaded in a Room database. Each resource has its own entity, DAO and mapper, and every row is keyed by the user id plus the resource id, so two accounts on the same device never read each other's data. Writes happen inside the same transaction that records the sync time, and the DAOs replace data per scope, so refreshing one group does not touch the rest of the cache. Room was chosen over plain files because the lists are queried by user, group, project and date, and doing that against a table is simpler and faster than filtering a file in memory. Signing out deletes the user's rows.
+
+#### Strategy 2: SharedPreferences for the small user state
+
+The values that are small, read on every start and never shared between accounts live in SharedPreferences. That covers the daily reminder settings, the timestamp the banner shows as the last sync, the calendar window that was already loaded and the cached first name used by the greeting and the avatar. They are plain key-value pairs, so reading them costs nothing at startup, and they survive the process being killed, which is exactly what a cold start offline needs. Keeping them out of Room avoids a table and a migration for a handful of values that never grow.
+
+#### Strategy 3: Files for photos and queued work
+
+Two things do not fit a table, image bytes and a request that has not reached the server yet. Evidence photos are stored as one file per task under filesDir/evidence, and operations created offline are kept as a small JSON list in filesDir/pending_tasks.json, with their photos in a folder next to it. The JSON is written with kotlinx.serialization, which the project already uses, so there is no new format to maintain. Files are removed when the work completes or the task is deleted, and the whole set is deleted on sign out, so the next account starts clean.
 
 ```
 sqlite> select 'cached_tasks', count(*) from cached_tasks
@@ -420,11 +428,15 @@ This approach keeps CPU-intensive image processing away from the main UI isolate
 
 #### Strategy 1: Online first with a Room fallback
 
-Repositories ask the network first and write the response to Room inside the same transaction that stamps `cache_metadata`. When the request fails with an `IOException`, `NetworkFirstCache` reads the same scope back from Room and returns it as a `Stale` result with the time of the last sync, so the screen keeps its content instead of showing an error. A `Stale` result with no metadata at all is treated as a cache miss, which is the only case where the error card appears. Signing out clears the tables and the metadata so the next account starts clean.
+NetworkFirstCache wraps every read of a cached resource. It calls the API first, writes the response to Room inside a transaction that also stamps cache_metadata, and returns the fresh data to the screen. If the call fails with an IOException, it reads the same scope from Room and returns it as stale together with the time of the last sync, so the list keeps its content instead of showing an error. HTTP errors are not swallowed, because a 500 or a 401 is a real answer from the server and the user should see it. Keeping the decision in one class means every resource follows the same order and no screen has to know about caching.
 
-#### Strategy 2: Evidence photo cache
+#### Strategy 2: Per user and per scope keys with sync timestamps
 
-Task photos come from an authenticated endpoint that returns bytes, not a public URL, so the cache is a small file store under `filesDir/evidence` keyed by task id. The repository asks the network first and only reads the file when the request fails, which means a photo replaced by another member appears the next time the task is opened online, while an offline open still shows the saved copy. The folder holds at most 50 photos, evicting the least recently used by modification time, and it is cleared on sign out, mirroring the LRU cache Flutter keeps for the same images.
+Every cache entry is identified by three values, the user, the resource and the scope, so the same task list for two groups lives in different rows and a new account never sees the previous one. cache_metadata stores that key with the time of the last successful write, which is what the banner shows as the last sync. The same time tells a stale read apart from a miss, since a stale result with no metadata at all means nothing was ever stored for that scope. That is the only case where a screen shows the error card, and it is also what keeps an empty cached list from being reported as an error.
+
+#### Strategy 3: Evidence photo cache with an LRU limit of 50 files
+
+Task photos come from an authenticated endpoint that returns bytes, not a public URL, so they are cached as one file per task id under filesDir/evidence instead of using an image loading library. The cache holds at most fifty photos and evicts them in least recently used order, using each file's last modification time as the access marker and deleting the oldest file whenever a new one pushes the folder past the limit, the same policy the Flutter app applies to the same images. The repository asks the network first and only reads the file when the request fails, so a photo replaced by another member appears the next time the task is opened online while an offline open still shows the saved copy. Uploads and deletes keep the entry in sync, and signing out empties the folder.
 
 <img width="30%" alt="evidence-cached" src="images/sprint3/ec/evidence-cached.png" />
 
