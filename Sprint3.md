@@ -496,17 +496,24 @@ Two things do not fit a table, image bytes and a request that has not reached th
 
 #### Strategy 1: Drift as a relational database for cached application data
 
+<img width="700" alt="WhatsApp Image 2026-10-31 at 2 28 48 AM" src="https://github.com/user-attachments/assets/3e3bd080-215c-47da-a76c-1f4e2b76f7ae" />
+<img width="361" alt="image" src="https://github.com/user-attachments/assets/a729d630-aaaa-45c2-8381-2f709f3f57bc" />
+
 Juggle uses Drift, a SQL-based local database, to store structured application data retrieved from the backend, including groups, projects and tasks. These entities are stored locally in relational tables, allowing the application to retrieve previously loaded information without having to request it from the server every time. This is particularly useful when displaying group and project information, as well as task lists associated with them.
 
 Drift was chosen because these resources have relationships and need to be retrieved according to different criteria. Unlike a simple key-value store, a relational database supports structured queries and makes it easier to work with related entities. Its generated database code also provides type-safe access to stored data, reducing errors when reading and updating records. This approach provides a persistent local data layer that supports access to previously retrieved information when the device temporarily loses connectivity.
 
 #### Strategy 2: SharedPreferences for user settings and lightweight application state
 
+<img width="361" height="178" alt="image" src="https://github.com/user-attachments/assets/d1321a66-249f-46c8-81f4-280ff51149d6" />
+
 Juggle uses SharedPreferences to persist small user preferences that do not require a relational database. Specifically, it stores the daily reminder configuration through two key-value pairs: daily_reminders_enabled, which indicates whether daily reminders are enabled, and daily_reminder_time, which stores the selected reminder time. When the user disables daily reminders, the application updates the corresponding boolean preference and removes the stored reminder time, since it is no longer needed. These values remain available across application restarts, allowing Juggle to restore the user's reminder configuration without requiring them to set it up again.
 
 SharedPreferences was chosen because these settings are small, independent values that do not require relationships or complex queries. A lightweight key-value store is sufficient for retrieving and updating them, avoiding unnecessary database tables and keeping frequently accessed preferences separate from the application's structured data.
 
 #### Strategy 3: Hive for the queue of pending work
+
+<img width="700" alt="WhatsApp Image 2026-10-31 at 2 30 58 AM" src="https://github.com/user-attachments/assets/bf055aa9-4a96-4cd7-9592-92847f96b624" />
 
 Juggle uses Hive, a key-value store, to keep the work the user did without connection until it can be sent. Each pending item, a task or a saved place, is stored as JSON under its own id, with the number of attempts, the time of the next attempt and its state. This is all the queue needs, so no schema or generated adapter is required. Hive was chosen over the Drift database because the Drift cache is deleted when the schema changes and when the user signs out, while a pending item is content that does not exist on the server yet. Items are removed as soon as they are uploaded, and signing out asks for confirmation if something is still waiting.
 
@@ -541,11 +548,17 @@ Evidence photos come from the camera at full resolution, so decoding one on the 
 
 #### Strategy 1: Background processing of task photos using an isolate
 
+<img width="431" height="274" alt="image" src="https://github.com/user-attachments/assets/e3abb78d-b68b-4cf5-90aa-33d5e41ff5dd" />
+<img width="413" height="402" alt="image" src="https://github.com/user-attachments/assets/d2e3043a-a83c-444b-9982-b399cc0c9d0e" />
+
 Juggle uses Flutter's compute() function to process task photos in a separate isolate before uploading them to the backend. Image processing operations, such as resizing and compression, can be computationally expensive and may affect the responsiveness of the user interface if executed on the main isolate. When uploadTaskPhoto() is called, the application uses compute(_processTaskPhoto, ...) to execute the image-processing function independently of the main isolate. The function resizes the image while preserving its aspect ratio, limits its longest dimension to 1600 pixels, and compresses it into JPEG format. Once processing is complete, the resulting file is uploaded through the task repository using Dio. 
 
 This approach keeps CPU-intensive image processing away from the main UI isolate, reducing the risk of frame drops and maintaining a responsive interface while photos are prepared for upload. This strategy improves the user experience by separating computationally intensive work from UI operations without requiring the application to manage isolates manually.
 
 #### Strategy 2: Parallel loading of independent requests
+
+<img width="446" height="289" alt="image" src="https://github.com/user-attachments/assets/929a812c-3638-4119-a263-e13d3def5d3d" />
+<img width="476" height="154" alt="image" src="https://github.com/user-attachments/assets/791a9905-a19e-4eb6-b66e-1171ba9bd1d7" />
 
 Dart runs the code of an isolate on one thread, so this strategy is asynchronous work on the event loop. Several screens waited for requests that do not depend on each other. The repository now starts the own and group tasks together, and the task or task list together with the group names. Edit task loads the task and the groups first, and then the photo and the projects, and create task loads the projects and the candidate tasks together. The screen waits only for the slowest request instead of the sum. A small helper, waitBoth, wraps the combined wait of Dart 3 and rethrows the original error, because the combined wait hides it in another type and the app needs the original one to tell that the connection was lost.
 
@@ -554,6 +567,10 @@ The photo is loaded with a handler, catchError, so a failed photo returns an emp
 Furthermore, the store of the queue emits its list every time the Hive box changes, and the sync service publishes its status through a broadcast stream. The screens listen to both with Riverpod providers, so the "Waiting to upload" and "Waiting to sync" labels, the retry button and the confirmation when signing out update by themselves, without polling.
 
 #### Strategy 3: Reactive synchronization updates using Streams
+
+<img width="281" height="104" alt="image" src="https://github.com/user-attachments/assets/4110080e-a1c1-455f-aa8a-d93f363cbb9d" />
+<img width="366" height="176" alt="image" src="https://github.com/user-attachments/assets/03668570-80ef-4542-aec5-81d9877e46d4" />
+<img width="386" height="370" alt="image" src="https://github.com/user-attachments/assets/533d4e8c-476c-43f6-8cd3-397cc06e452d" />
 
 Juggle uses Dart Streams, specifically regular and broadcast streams, to communicate changes in the offline operation queue and synchronization process to the user interface. The Hive queue exposes a stream that emits an updated list whenever the contents of its box change, while the synchronization service uses a broadcast stream to publish its current synchronization status. These streams are consumed through Riverpod providers, allowing screens to listen for updates and react whenever new information is emitted.
 
