@@ -100,7 +100,7 @@
 - **How the system responds:** It checks connectivity first, blocks the submit button and asks the user to reconnect before trying again.
 - **Strategies used:**
   - Flutter: The sign-in screen watches the connectivity provider and shows the global banner. While there is no connection the Sign In button is disabled, so no request is sent to Firebase. If a request still fails because the connection is lost, the app turns the error into a short message asking the user to check the connection, instead of the raw exception, and the loading indicator is cleared so the form stays usable.
-  - Kotlin: The screen disables the email and Google buttons while the banner reports no connection, keeps the form and back navigation usable and clears the spinner when the request fails, showing a short message instead of the raw exception.
+  - Kotlin: SignInScreen reads the connection from the shared ConnectivityObserver and disables both sign-in buttons while it is offline, keeping the form editable. A failed request goes through toUserMessage, which maps Firebase errors to short messages and clears the spinner in the failure branch.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -116,7 +116,7 @@
 - **How the system responds:** It checks connectivity before opening the Google UI and applies a timeout that closes the modal.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: Google sign-in is disabled offline, and the credential flow runs with a 20 second timeout so the modal closes with a message instead of hanging.
+  - Kotlin: requestGoogleIdToken wraps the CredentialManager flow in withTimeout, so a flow that never returns is cancelled and surfaced as a timeout message instead of leaving the loading state on screen.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="auth-google-timeout" src="images/sprint3/ec/auth-google-timeout.png" />
@@ -128,7 +128,7 @@
 - **How the system responds:** Home shows an explicit offline state with the last known greeting and a dash in place of the counters, instead of an empty screen or a raw error.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The app opens on the last account after a restart, shows the banner with the last sync time and a dash for the counters it could not load, so nothing claims there are zero tasks.
+  - Kotlin: FirebaseAuth restores the persisted account at launch, so the app opens on Home. Until the first request succeeds the counters have no data and render a dash, and NetworkFirstCache has no metadata yet, so the banner shows no sync time.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="cold-start-home-offline" src="images/sprint3/ec/cold-start-home-offline.png" />
@@ -140,7 +140,7 @@
 - **How the system responds:** It shows the last known user, tasks and notifications, and the banner keeps the time of the last successful sync.
 - **Strategies used:**
   - Flutter: Home asks the network for the user's tasks and notifications with a 10 second limit and saves them in Drift. When the request fails or there is no connection, it reads the saved copy, so the counters, the upcoming tasks and the recent activity are still shown. The greeting uses the user that Firebase keeps on the device. The global banner shows the time of the last connection ("Last synced at 00:11"), and Home refreshes by itself when the connection returns.
-  - Kotlin: The user, the tasks and the notifications are stored on the device, so offline Home keeps the greeting, the counters and the list it had, with the banner showing the time of the last successful sync. It reloads once when the connection returns.
+  - Kotlin: Each call in HomeViewModel resolves on its own, so one failure does not blank the others. User and notifications come from the profile and notifications JSON caches, tasks come from Room through NetworkFirstCache, the greeting falls back to UserCache, and RefreshOnReconnect reloads once.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -159,7 +159,7 @@
 - **How the system responds:** It keeps the lists already loaded for the current group and hides the actions that need the network.
 - **Strategies used:**
   - Flutter: Tasks reads the network first and saves the answer in Drift. When the request fails or there is no connection, it reads the saved groups and tasks and shows the same "No internet connection" banner used in the other views. The groups are kept in the order of the backend, and a table remembers which groups were loaded, so the drawer marks the ones never loaded as "Not available offline" and does not let the user open them. Switching to one of them keeps the list on screen.
-  - Kotlin: Groups and tasks come from Room, with the group name restored and cached tasks listed; tasks that were created offline carry a waiting to upload label, the create, edit and delete actions are disabled and the error card only appears when nothing was ever stored for that group.
+  - Kotlin: getGroupTasksCached and getOwnTasksCached read through NetworkFirstCache, which writes each response to Room and returns a Stale result on IOException. TasksViewModel also merges PendingTaskStore into the list, marks the queued rows and disables the actions that need the server.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -184,7 +184,7 @@
 - **How the system responds:** It shows the cached task and a photo placeholder, and disables network actions with an explanation.
 - **Strategies used:**
   - Flutter: The task is rebuilt from the Drift row, which now stores the owner, assignees, project, related tasks and the photo flag. The photo is replaced by a placeholder that says it is not available offline, and the edit buttons, the reminder switch and the actions menu are disabled. Tapping an action shows the same message, "No connection. Reconnect to ...".
-  - Kotlin: The cached task is shown with its saved photo, the deadline and member edits, the reminder switch and the actions menu are disabled, and a notice explains that the connection is needed. A task whose photo was never opened shows the placeholder instead, and a task still waiting to upload opens read only.
+  - Kotlin: ViewTaskViewModel reads the task through Room, which falls back to the cached row on IOException, and getTaskPhoto reads EvidenceCache when the request fails. The FAB and the edit buttons are gated by isOffline or a negative, still queued id.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -203,7 +203,7 @@
 - **How the system responds:** It serves the cached range and shows a message for dates that were never loaded.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The weeks that were loaded are kept on the device, so a known day still shows its tasks offline. A day outside that range shows a short message asking to reconnect instead of an empty list.
+  - Kotlin: fetchTasksAround calls getAllTasksCached for the visible window and only expands the persisted calendar_window when the result is Fresh. A Stale result leaves the range untouched and sets dayNotLoaded for any date outside it.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="calendar-not-loaded" src="images/sprint3/ec/calendar-not-loaded.png" />
@@ -215,7 +215,7 @@
 - **How the system responds:** It shows the cached project and tasks and marks the pace prediction as unavailable offline.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The project and its tasks are served from the cache, and the pace area says that the prediction needs a connection instead of disappearing.
+  - Kotlin: ProjectDetailViewModel reads the project from Room and the tasks from the cache, while the deadline prediction request is skipped when it fails. The screen renders a caption when the prediction is null and the device is offline.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="project-offline" src="images/sprint3/ec/project-offline.png" />
@@ -227,7 +227,7 @@
 - **How the system responds:** It shows the cached groups, members and projects, and disables the edit actions.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: Groups, members and related projects are served from Room, creating and editing a group is blocked offline and the leave group action is disabled.
+  - Kotlin: GroupRepository reads groups, members and related projects through NetworkFirstCache, and the group screens derive enabled from rememberIsOnline, so create, edit and leave cannot reach the API while offline.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="groups-offline" src="images/sprint3/ec/groups-offline.png" />
@@ -240,7 +240,7 @@
 - **How the system responds:** It shows the last known notifications with an offline indicator and refreshes on reconnect.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The last loaded notifications are kept on the device and shown offline, while the banner reports the connection state.
+  - Kotlin: NotificationRepository is network-first with a NotificationsCache JSON file. When the request fails it returns the stored list, and an empty file is treated as a miss so the screen never fabricates an empty feed.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="notifications-offline" src="images/sprint3/ec/notifications-offline.png" />
@@ -252,7 +252,7 @@
 - **How the system responds:** It shows the cached profile or a clear message when nothing was stored.
 - **Strategies used:**
   - Flutter: The profile comes from the user that Firebase Auth keeps on the device, so the name, last name and email are filled without a request. The screen shows the global banner and, when there is nothing stored, a message saying the profile is not available offline yet instead of empty fields.
-  - Kotlin: The profile is stored on the device, so the name, last name and email stay filled offline. When nothing was saved, the screen says so instead of showing empty fields.
+  - Kotlin: UserRepository stores the current user in ProfileCache and reads it back on IOException, so ProfileInformationViewModel keeps the name and email without a request. When no file exists, loaded stays false and the screen explains the profile is not available offline.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -272,7 +272,7 @@
 - **How the system responds:** It replaces the map with a short message and disables saving until the connection returns.
 - **Strategies used:**
   - Flutter: The saved place is cached in Drift when it is loaded, and read from there when there is no connection. A message over the map says it is unavailable offline and shows the coordinates, but the map can still be used. Saving is allowed: the place is stored on the device, queued in Hive, and shown as "Waiting to sync" until the connection returns. The local arrival reminder is enabled at once, since it does not need the network.
-  - Kotlin: The map is replaced by a message that the place needs a connection, the radius field stays usable and saving is disabled until the connection returns.
+  - Kotlin: LocationMap is only composed when rememberIsOnline reports true. Offline the screen renders a placeholder instead, keeps the radius field editable and disables Save location.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -293,7 +293,7 @@
 - **How the system responds:** The system queues up the task to upload it to the backend when a connection is re-established.
 - **Strategies used:**
   - Flutter: The form opens offline with the groups, projects and tasks saved in Drift. When the task is saved without connection it goes to a queue in Hive, the photo is copied to the app folder, and a notice says it was saved on this device. The task appears inside its group list as "Waiting to upload", with a button to discard it. It is sent oldest first when the connection returns, with a waiting time that grows after each failure. The task is created first and its photo after, so a failed photo never creates the task twice, and after an unclear failure the app checks if the task already exists before trying again.
-  - Kotlin: The form saves without a connection. The request is written to a local queue, a short message confirms that the task will upload when the connection returns, and the task appears in the list with a waiting to upload label. A WorkManager job sends it to the backend once the connection returns, uploading any attached photo after the task is created.
+  - Kotlin: createTask catches IOException, writes the request and the evidence bytes to PendingTaskStore (a JSON file plus photos under filesDir) and returns a task with a negative id. PendingTaskStore schedules PendingTaskWorker under a connected constraint, so the job posts the request and the photo when the network returns.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -314,7 +314,7 @@
 - **How the system responds:** It blocks the change, keeps the previous state and asks the user to reconnect before retrying.
 - **Strategies used:**
   - Flutter: These changes are not queued, because they depend on the current state of the server and could overwrite what another member changed. The actions are disabled, the task keeps its previous values and a message asks the user to reconnect. Opening the edit form offline shows the same message.
-  - Kotlin: The save button, the actions menu and the reminder switch are disabled, the fields keep their previous values and a notice explains that the connection is required.
+  - Kotlin: onEditTask derives the enabled state from rememberIsOnline and the fields keep the loaded values. For a queued task it writes the updated request to PendingTaskStore instead of calling the API.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -332,7 +332,7 @@
 - **How the system responds:** It hides the actions menu while offline, so a delete cannot be triggered and the task stays visible.
 - **Strategies used:**
   - Flutter: The delete is cancelled before any request is sent. The task stays visible and the message "No connection. Reconnect to delete this task." is shown.
-  - Kotlin: The actions menu is hidden while offline, so a delete cannot be triggered and the task stays visible.
+  - Kotlin: The actions menu is not composed while offline, so onDeleteTask is unreachable and the task remains in the list.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -351,7 +351,7 @@
 - **How the system responds:** It blocks the submission, keeps the form and member selection intact, and asks the user to reconnect.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: Saving a group is blocked while offline, the member selection is kept, the edit entry point is disabled and a notice explains why.
+  - Kotlin: CreateGroup and EditGroup derive enabled from rememberIsOnline. The edit entry in Tasks and the leave action in group detail are disabled, while the member selection stays in the ViewModel state.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="create-group-offline" src="images/sprint3/ec/create-group-offline.png" />
@@ -363,7 +363,7 @@
 - **How the system responds:** It clears the loading state and lets the banner report the lost connection, so no spinner or exception trace is left behind.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The failure is mapped to the banner state, the spinner is cleared and the list keeps whatever was already cached, without an exception trace.
+  - Kotlin: NetworkFirstCache catches IOException and returns the cached scope, the failure branch clears isLoading, and toUserMessage returns null for connectivity errors, so only the banner reports the lost connection.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="inflight-lost" src="images/sprint3/ec/inflight-lost.png" />
@@ -375,7 +375,7 @@
 - **How the system responds:** It dismisses the offline indicator and refreshes the visible screen once, without duplicating actions.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: The visible screen refreshes once when the connection returns, the banner disappears, the avatar refreshes with it and no duplicate loads are triggered.
+  - Kotlin: RefreshOnReconnect watches the shared ConnectivityObserver and calls the loader only on the false to true transition, so the screen refreshes once. AppTopBar recomputes the avatar initial from UserCache in the same pass.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="recovered-before" src="images/sprint3/ec/recovered-before.png" />
@@ -388,7 +388,7 @@
 - **How the system responds:** It clears cached data, local drafts and the registered geofence so the next user starts clean.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: Signing out cancels the scheduled reminder worker and clears the stored reminder preferences, the geofence, the cached rows for the user, the cached photos and the waiting uploads, so the next account starts clean.
+  - Kotlin: onSignOut cancels the reminder worker and clears ScheduledReminderStore, GeofenceManager, LastSync, UserCache, EvidenceCache and PendingTaskStore, then clearCachedData deletes the Room rows and the cache metadata for the current uid.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="signout-offline" src="images/sprint3/ec/signout-offline.png" />
@@ -401,7 +401,7 @@
 - **How the system responds:** It disables the action while offline and shows the same message instead of stacking requests.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: Offline actions stay disabled, so taps do nothing and no request is queued or stacked.
+  - Kotlin: Every write entry point is driven by rememberIsOnline, so the buttons are not clickable and no request or queue entry is created.
 - **Evidence screenshots:**
   - Kotlin:
 
@@ -412,7 +412,7 @@
 - **How the system responds:** It reports the service as unavailable instead of blaming the connection.
 - **Strategies used:**
   - Flutter:
-  - Kotlin: A server error shows its own message and no offline banner, so the user does not blame the connection, while connectivity failures are reported by the banner alone.
+  - Kotlin: toUserMessage maps HttpException to its own copy, and NetworkFirstCache only falls back to Room on IOException, so a 500 reaches the screen as an error while the offline banner stays hidden.
 - **Evidence screenshots:**
   - Kotlin:
 <img width="30%" alt="backend-500-home" src="images/sprint3/ec/backend-500-home.png" />
