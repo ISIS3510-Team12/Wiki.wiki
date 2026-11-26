@@ -2,8 +2,8 @@
 
 ## Useful Links
 
-- Data Studio Dashboard:
-- Figma Prototype:
+- Data Studio Dashboard: https://datastudio.google.com/reporting/7e033688-f737-4798-a6f4-c6a687a7eb3b/page/ZSUCG
+- Figma Prototype: https://www.figma.com/design/6Mcb1OWzjhx3vTDsBddTSn/Android-App?node-id=0-1&t=3GBpzQp8RaCzSe36-1
 
 ## Table of Contents
 
