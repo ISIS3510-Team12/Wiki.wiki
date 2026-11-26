@@ -53,14 +53,14 @@
 
 ## Implemented Features
 
-| Feature | View | Description | Feature Type | Responsible in Flutter | Responsible in Kotlin | Sprint |
-|---|---|---|---|---|---|---|
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
+| Feature | View | Description | Feature Type | Responsible in Flutter | Responsible in Kotlin |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
 
 ---
 
