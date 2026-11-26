@@ -28,5 +28,10 @@
 | -------- | ----------- | -------- |
 | [Sprint 3](Sprint3) | App Implementation and Definition (Improvements) | October 31st, 2026 - 5:00 AM |
 
+### Sprint 4
+| Activity | Description | Due Date |
+| -------- | ----------- | -------- |
+| [Sprint 4](Sprint4) | App Implementation and Definition | November 28th, 2026 - 5:00 AM |
+
 ## Resources
 [Resources](Resources)
