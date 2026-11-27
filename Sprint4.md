@@ -80,21 +80,21 @@ Although the final implementation is more limited than the original vision of a 
 ## Business Questions
 
 | # | Business Question | Type | Rationale | View | Done by | Image |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | On average, how much time before deadline do students complete their tasks? | 4 | Helps universities and productivity platforms identify time management patterns, so they can improve workload planning, task allocation and deadline management for collaborative teams. | Visualization only | Manuela | ![Image](https://github.com/user-attachments/assets/c65bb49d-9c9d-49ad-aaa6-5cb6e296fd96) |
 | 2 | What is the average screen-load time for each major screen? | 1 | Identifies the screens that undermine responsiveness, separating the application's own loading time from the time the backend takes to respond. | Visualization only | Victoria | ![Image](https://github.com/user-attachments/assets/d6783893-50c5-49f2-bbe3-ce70ad65fdb5) |
 | 3 | How many times per week does a user open a task detail and closes it without updating its progress? | 2 | A high rate indicates that the progress update flow is ineffective, which suggests it should be simplified so that the group obtains a clearer view of the work completed. | Visualization only | Shaiel | ![Image](https://github.com/user-attachments/assets/0e22180b-797a-4c2d-8897-0b388e253c8e) |
-| 4 | How long it takes for users to complete a task after first opening? | 3 | Indicates whether the reminders are as effective as expected, or whether their wording and timing require adjustment to encourage users to finish sooner. | Visualization only | Diego |![Image](https://github.com/user-attachments/assets/39ca25a1-0730-486f-8bed-cab175c0dce7)|
+| 4 | How long it takes for users to complete a task after first opening? | 3 | Indicates whether the reminders are as effective as expected, or whether their wording and timing require adjustment to encourage users to finish sooner. | Visualization only | Diego | ![Image](https://github.com/user-attachments/assets/39ca25a1-0730-486f-8bed-cab175c0dce7) |
 | 5 | Which upcoming tasks does the user have due in the next week? | 2 | Enables the application to remind users before they fall behind, so that they meet their deadlines and complete their work as planned. | Implemented in view "All tasks" | Cristian | ![Image](https://github.com/user-attachments/assets/5f060c35-c697-432c-8e22-bc942bb28dc5) |
 | 6 | How many days have passed since the user recorded their progress on their tasks on the app? | 2 | Shows how often users record the progress of their tasks, and whether a reminder is needed to encourage them to keep tracking it. | Visualization only | Shaiel | ![Image](https://github.com/user-attachments/assets/45722c7c-85ee-44cf-a2f2-ecda483209cc) |
 | 7 | Which task-management features are most frequently used in projects with a high number of completed tasks? | * | Helps identify which tools best support task management and collaboration in the most active projects. Aggregated insights can also help universities and edtech companies understand which digital tools are associated with more active project management. | Visualization only | Cristian | ![Image](https://github.com/user-attachments/assets/b5e97f9c-e824-4fbd-959d-492a0067795c) |
 | 8 | How many loads take longer than three seconds per screen? | 1 | Complements the average screen-load question by counting the slow loads that exceed the three second threshold, which shows how often users actually wait instead of how long a screen takes on average. | Visualization only | Diego | ![Image](https://github.com/user-attachments/assets/d1c81ca7-3a45-4d06-b5cf-8909cad1b2b5) |
-| 9 | How often does a user reopen the same task 3 or more times in a day without completing it? | 2 | A high rate shows that the task detail is not giving the user what they need to make progress, so the flow should be reviewed to help them close the task instead of returning to it. | Visualization only | Diego | ![Image](https://github.com/user-attachments/assets/35ccd718-117b-4db2-9246-f80214bc0b3f)|
-| 10 | How long do users spend in a specific feature before abandoning it? | 3 | Shows where users lose interest or get stuck, so the features with the shortest sessions can be reviewed and improved to keep users engaged. | Implemented in Create, Edit, View views | Valeria |![Image](https://github.com/user-attachments/assets/64b6fc09-f8d8-4b35-a2cc-9fa7eb6c4c1d) |
-| 11 | Which features are opened frequently but rarely used afterward? | 3 | Identifies the features that attract attention but do not deliver value, which helps decide where to simplify the flow or remove it. | Implemented in Create, Edit, View views | Valeria | ![Image](https://github.com/user-attachments/assets/93913610-c9df-47ae-a27b-013d03fc9aea)|
-| 12 | Which features have an average session time under 5 seconds? | 3 | Points to the features that users leave almost immediately, which suggests that their entry point or purpose is not clear enough. | Visualization only | Victoria | ![Image](https://github.com/user-attachments/assets/4ac2979f-ac2e-451d-b87d-27c2ed4a9f90)|
+| 9 | How often does a user reopen the same task 3 or more times in a day without completing it? | 2 | A high rate shows that the task detail is not giving the user what they need to make progress, so the flow should be reviewed to help them close the task instead of returning to it. | Visualization only | Diego | ![Image](https://github.com/user-attachments/assets/35ccd718-117b-4db2-9246-f80214bc0b3f) |
+| 10 | How long do users spend in a specific feature before abandoning it? | 3 | Shows where users lose interest or get stuck, so the features with the shortest sessions can be reviewed and improved to keep users engaged. | Implemented in Create, Edit, View views | Valeria | ![Image](https://github.com/user-attachments/assets/64b6fc09-f8d8-4b35-a2cc-9fa7eb6c4c1d) |
+| 11 | Which features are opened frequently but rarely used afterward? | 3 | Identifies the features that attract attention but do not deliver value, which helps decide where to simplify the flow or remove it. | Implemented in Create, Edit, View views | Valeria | ![Image](https://github.com/user-attachments/assets/93913610-c9df-47ae-a27b-013d03fc9aea) |
+| 12 | Which features have an average session time under 5 seconds? | 3 | Points to the features that users leave almost immediately, which suggests that their entry point or purpose is not clear enough. | Visualization only | Victoria | ![Image](https://github.com/user-attachments/assets/4ac2979f-ac2e-451d-b87d-27c2ed4a9f90) |
 | 13 | What are the time periods with the highest concentration of task updates on the platform? | * | Reveals when users are most active, which helps schedule notifications, reminders and maintenance outside the hours with the highest load. | Visualization only | Manuela | ![Image](https://github.com/user-attachments/assets/f4c64ce9-f796-4891-8f7e-bebfbeabbdd2) |
-| 14 | Which types of tasks are created most frequently by students? | 4 | Reveals the types of tasks students usually creates on the app | Visualization only | Valeria | ![Image](https://github.com/user-attachments/assets/c227c14a-a3e4-4d48-af8f-27e5e1a533d6)|
+| 14 | Which types of tasks are created most frequently by students? | 4 | Reveals the types of tasks students usually creates on the app | Visualization only | Valeria | ![Image](https://github.com/user-attachments/assets/c227c14a-a3e4-4d48-af8f-27e5e1a533d6) |
 
 ---
 
@@ -131,8 +131,8 @@ Although the final implementation is more limited than the original vision of a 
 | 27 | Project Photos | Photo gallery of a project, opened from the project detail. Photos can be added from the phone, viewed full screen, saved to the device and deleted. | Cristian | Diego | Sprint 4 |
 | 28 | Pomodoro Timer | Pomodoro timer tool for focus and task time management. | Valeria | Manuela | Sprint 4 |
 | 29 | Edit Project | Form to change a project's name, description and/or deadline. | Victoria | Manuela | Sprint 4 |
-| 30 | Decision Wheel | Interactive wheel to randomly select an option from a customizable list. | Victoria | Shaiel| Sprint 4 |
-| 31 | Kanban Board | Interactive Kanban Board view on Tasks besides list view  | Valeria | Shaiel | Sprint 4 |
+| 30 | Decision Wheel | Interactive wheel to randomly select an option from a customizable list. | Victoria | Shaiel | Sprint 4 |
+| 31 | Kanban Board | Interactive Kanban Board view on Tasks besides list view | Valeria | Shaiel | Sprint 4 |
 
 ### Kotlin
 
@@ -152,11 +152,9 @@ Although the final implementation is more limited than the original vision of a 
 <img width="30%" alt="photo-viewer" src="images/sprint4/views/photo-viewer.png" />
 </p>
 
-
 #### Edit Project
 
 <img width="392" height="708" alt="image" src="https://github.com/user-attachments/assets/59388c0d-3d1f-48d2-846d-b02c271410ae" />
-
 
 #### Pomodoro Timer
 
@@ -202,7 +200,6 @@ Although the final implementation is more limited than the original vision of a 
 <img width="30%" alt="photo-viewer-flutter" src="https://github.com/user-attachments/assets/8a36d7f6-aa99-4307-8fa0-e582cb5cbf69" />
 </p>
 
-
 #### Pomodoro Timer
 
 <p>
@@ -239,7 +236,8 @@ Although the final implementation is more limited than the original vision of a 
 | Edit Project Form | Edit Project | Lets the user change a project's name, description and/or deadline. | Victoria | Manuela |
 | Pomodoro timer tool | Pomodoro Timer | Offers the user an integrated pomodoro timer tool for focus and task time management. | Valeria | Manuela |
 | Kanban Board | Kanban Board | Interactive Kanban Board view on Tasks besides list view | Valeria | Shaiel |
-| Decision Wheel | Decision Wheel | Allows users to randomly select an option from a list of choices, helping them make decisions. | Victoria| Shaiel |
+| Decision Wheel | Decision Wheel | Allows users to randomly select an option from a list of choices, helping them make decisions. | Victoria | Shaiel |
+
 ---
 
 ## Eventual Connectivity
@@ -263,7 +261,6 @@ Although the final implementation is more limited than the original vision of a 
   - Flutter:
 
     <img width="30%" alt="calendar-month-offline-flutter" src="https://github.com/user-attachments/assets/ef5a2d63-92ef-4f17-8cc5-fa1e48eca30e" />
-
 
 ### Project photo gallery
 
@@ -330,7 +327,6 @@ Although the final implementation is more limited than the original vision of a 
 
     <img width="30%" alt="gallery-recovered-flutter" src="https://github.com/user-attachments/assets/932b13e2-57d1-4562-9f31-d163d09dc1b4" />
 
-
 #### Adding photos offline (Flutter)
 
 - **Eventual connectivity scenario:** The user takes or chooses photos for a project with no connection.
@@ -345,7 +341,6 @@ Although the final implementation is more limited than the original vision of a 
     <img width="90%" alt="ec-upload-queue-flutter" src="https://github.com/user-attachments/assets/14b1b014-03af-49eb-9b29-cc5fe60561fc" />
     <img width="30%" alt="gallery-offline-all-flutter" src="https://github.com/user-attachments/assets/f0c46cae-b9ac-4a22-9eab-2d8187e8ac8c" />
     </p>
-
 
 #### Recent places offline (Flutter)
 
@@ -363,8 +358,6 @@ Although the final implementation is more limited than the original vision of a 
     <img width="30%" alt="location-offline-flutter" src="https://github.com/user-attachments/assets/d25dc8b7-250c-4d88-bd3b-4d88773a9e43" />
     </p>
 
-
-
 #### Use the decision wheel offline
 
 - **Eventual connectivity scenario:** The user opens the Decision Wheel while there is no internet connection and wants to randomly select an option.
@@ -376,13 +369,14 @@ Although the final implementation is more limited than the original vision of a 
 - **Justification:** Random selection is a self-contained operation that does not require server data. Keeping it local allows the user to use the tool regardless of connectivity.
 - **Evidence screenshots:**
   - Kotlin:
+
 <p>
 <img width="30%" alt="wheel-list-offline" src="https://github.com/user-attachments/assets/2485b12f-eba8-4ec3-9fbf-1d0c83fd1661" />
 <img width="30%" alt="wheel-spin-offline" src="https://github.com/user-attachments/assets/3c308823-149d-4a67-a860-1fd306e1c223" />
 <img width="30%" alt="wheel-result-offline" src="https://github.com/user-attachments/assets/cc90efd3-0a41-4817-85a0-f590eb1881bb" />
 </p>
 
-  - Flutter: 
+- Flutter:
 <img width="173" alt="image" src="https://github.com/user-attachments/assets/76c73b8b-c64d-4db0-bdd0-9dcd6f239edd" />
 
 #### Move tasks on the Kanban board offline
@@ -396,13 +390,13 @@ Although the final implementation is more limited than the original vision of a 
 - **Justification:** A task's status can only change on the server, so moving a card offline would show a change that never happens. Keeping the board readable lets the user check what is pending, and the visible message explains why the move is blocked.
 - **Evidence screenshots:**
   - Kotlin:
+
 <p>
 <img width="30%" alt="kanban-offline" src="https://github.com/user-attachments/assets/594b757f-5eff-41a1-8020-e24a672fa749" />
 <img width="30%" alt="kanban-offline-message" src="https://github.com/user-attachments/assets/384a193e-5d57-4cbf-b22e-825a45773edf" />
 </p>
 
-  - Flutter:
-
+- Flutter:
 
 #### Edit project offline
 
@@ -419,7 +413,6 @@ Although the final implementation is more limited than the original vision of a 
 
   - Flutter:
 <img width="174" alt="image" src="https://github.com/user-attachments/assets/36fb9985-e127-4d00-9147-b2aa5a9f9a0f" />
-
 
 ---
 
@@ -449,6 +442,7 @@ The app lets the user personalize the duration of the focus and break stages of 
 
 - **Data stored:** the user preferred time duration for each pomodoro stage (focus and break).
 - **Evidence:**
+
 <p>
 <img width="30%" alt="pomodoro-prefs-front" src="https://github.com/user-attachments/assets/969261a4-157a-4161-8aa1-5cbac4046037" />
 <img width="50%" alt="pomodoro-prefs-file" src="https://github.com/user-attachments/assets/d39b6a39-95e9-4a1c-9337-01d066b1563f" />
@@ -471,7 +465,6 @@ Room was selected because wheels and options have a structured relationship and 
 <img width="50%" alt="wheel-tables" src="https://github.com/user-attachments/assets/810d2649-670a-4b89-bb29-092f2889ee00" />
 </p>
 
-
 ### Flutter
 
 #### Strategy 1: Drift – Relational local database for persistent storage
@@ -483,13 +476,10 @@ Juggle uses Drift as its local relational database to persist decision wheels an
 
 When options are requested, the DAO retrieves the records associated with a specific wheelId and returns them as WheelOptionRow objects. Drift was selected because decision wheels and their options have a structured relationship that fits a relational data model. Unlike the in-memory cache, the database provides persistent storage, so saved wheels and options remain available after the application is closed and reopened.
 
-
 #### Strategy 2: A second relational database with files for the saved photo album
-
 
 <img width="80%" alt="ls-gallery-tables-flutter" src="https://github.com/user-attachments/assets/f435125c-7dac-43ac-a841-1b50f6dda151" />
 <img width="80%" alt="ls-saved-photos-flutter" src="https://github.com/user-attachments/assets/e58f577e-65d1-4935-b4bf-807f49632b6d" />
-
 
 When the user taps "Save to device", Juggle copies the photo to the documents folder of the app and records it in a Drift database called juggle_gallery. It has two tables, saved projects and saved photos, joined by a foreign key, and the Saved tab reads them with a join ordered by date. If the database write fails, the copied file is deleted, so no file is left without a record. This database is separate from the one used as cache on purpose. The cache database is destroyed when its schema changes and emptied on sign out, while a saved photo is something the user decided to keep, so it survives both and is filtered by user. A relational database was chosen over a key value store because one project has many photos and they are queried by project and date.
 
@@ -512,8 +502,7 @@ The calendar remembers whether the user chose Week or Month and opens in that vi
 
 We implemented local storage using Hive CE, a lightweight NoSQL database based on the key-value storage model. Unlike Drift, which organizes information into relational tables, Hive stores data as key-value pairs. In our implementation, each user's ID (userId) is used as the key, while their Pomodoro timer state and settings are stored as a JSON string. This allows each user to have their own locally persisted Pomodoro information.
 
-The implementation uses Box<String> to store and retrieve values. The write() method serializes a PomodoroRecord into JSON using jsonEncode() and saves it with _box.put(). The read() method retrieves the value using _box.get(), deserializes it with jsonDecode(), and reconstructs the original object through PomodoroRecord.fromJson(). If no data exists or the stored JSON is invalid, the application returns a default PomodoroRecord. This approach allows the Pomodoro information to persist locally without requiring a backend connection.
-
+The implementation uses Box<String> to store and retrieve values. The write() method serializes a PomodoroRecord into JSON using jsonEncode() and saves it with _box.put(). The read() method retrieves the value using_box.get(), deserializes it with jsonDecode(), and reconstructs the original object through PomodoroRecord.fromJson(). If no data exists or the stored JSON is invalid, the application returns a default PomodoroRecord. This approach allows the Pomodoro information to persist locally without requiring a backend connection.
 
 ---
 
@@ -528,9 +517,9 @@ The implementation uses Box<String> to store and retrieve values. The write() me
 When the user selects several photos, each one is uploaded in its own coroutine inside viewModelScope, and a Semaphore of 3 permits lets at most three run at the same time. The others wait for a free slot. Uploading one after another would make the user wait for the sum of all the uploads, and launching all of them at once would decode many large bitmaps together and could run out of memory. A failure only marks its own photo with "Tap to retry". The work belongs to the screen, so leaving the gallery cancels the uploads that have not finished.
 
 #### Strategy 2: Separate coroutines to maintain the Pomodoro Timer running on background
+
 <img width="80%" alt="pomodoro-service" src="https://github.com/user-attachments/assets/f20bccd1-b411-4a01-9bb4-a2fdbf72a621" />
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/53c34363-1e4f-46d1-a340-50dd5bd59f08" />
-
 
 When the user starts running the pomodoro timer, it will keep running even if the user changes views or puts the app on background. All the countdown logic is managed on its own coroutine scope through the `PomodoroTimerManager` that runs independently of the pomodoro view so that it isn't cancelled when the screen is destroyed. The manager runs on the `Dispatchers.Default` thread pool so it doesn't compete with the UI rendering while it recomputes the remaining time. The screen receives the manager's updates through a continuos state flow as an observer so that it can update the screen and reconnect to it when the user comes back to the view. A foreground process is used to keep the process running on background alongside the timer. This service is executed on the main thread using the `Dispatchers.Main` so that it can collect the state flow of the countdown and update an ongoing notification that allows the user to see the timer progress, even if they aren't on the pomodoro screen at the time. The service only runs when the timer is active.
 
@@ -557,7 +546,6 @@ When the user spins a wheel, the winner is chosen first and the animation starts
 Juggle uses Dart's Future and async/await to retrieve decision wheel options asynchronously. In the ViewModel, getOptions(wheelId) awaits the result of watchOptions(wheelId).first, which obtains the first value emitted by the database stream. Once the result is available, the ViewModel can store it in the cache and return it to the screen.
 
 This approach prevents the application from blocking the main isolate while waiting for database operations, allowing the interface to continue responding to user interactions and rendering frames. It also makes the loading process easier to read and maintain because the ViewModel can handle the result sequentially. Combined with the in-memory cache, asynchronous retrieval keeps the interface responsive while avoiding unnecessary repeated database queries.
-
 
 #### Strategy 2: A long lived isolate that processes a batch of photos
 
@@ -652,7 +640,6 @@ The completed tasks of the Kanban board are requested from the server and saved 
 <img width="359" alt="image" src="https://github.com/user-attachments/assets/4a69349c-7f97-46aa-ab9a-561b6dfcd651" />
 <img width="472" alt="image" src="https://github.com/user-attachments/assets/a22bd3c2-f2ed-4953-b769-981c3a3f716c" />
 
-
 Juggle uses a custom SparseArray to cache the options associated with each decision wheel during the application session. It stores wheel IDs and their corresponding lists of WheelOptionRow objects in two parallel, sorted lists. Binary search allows the application to find a wheel's options in \(O(\log n)\) time, while insertions and removals take \(O(n)\) because elements may need to be shifted. In DecisionWheelViewModel, getOptions(wheelId) first checks whether the options are already cached. If they are not, it retrieves them from the database and stores them for future requests. The cache is invalidated when options change to prevent stale data. This approach improves access speed and avoids unnecessary database queries without introducing an additional dependency.
 
 #### Strategy 2: Image caching library for the project photos
@@ -666,7 +653,6 @@ The gallery uses cached_network_image with its own CacheManager, so a photo that
 - **Justification:** photos do not change after they are uploaded, so a stable key is enough. It is a cache and not storage because the app can delete it at any moment and download it again. A photo the user wants to keep goes to the saved album.
 
 <img width="30%" alt="gallery-flutter" src="https://github.com/user-attachments/assets/37d3856c-533d-4223-8de6-1473e5b5a693" />
-
 
 #### Strategy 3: In memory LRU cache of recent places
 
@@ -738,7 +724,7 @@ int decodeWidth(BuildContext context, double logicalWidth) =>
 ##### Results and Analysis
 
 | Metric | Before | After | Improvement (%) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Image cache for the preview | 48.8 MB | 3.0 MB | 94 |
 | Extra memory reported, Create Task | 60780 KB | 1151 KB | 98 |
 | Extra memory reported, View Task | 7004 KB | 879 KB | 87 |
@@ -746,7 +732,6 @@ int decodeWidth(BuildContext context, double logicalWidth) =>
 | Decode time (median) | 706 ms | 358 ms | 49 |
 
 The memory result was the same in every run. The decode time changed a lot between runs (411 to 963 ms before and 335 to 724 ms after), so that improvement is less certain than the others. The time of the slowest frame did not change in a clear way. The detector still reports a small excess because the photo is cropped to fill the box.
-
 
 #### Rebuilding only the photo that is uploading
 
@@ -813,7 +798,7 @@ The same search shows 8 events.
 ##### Results and Analysis
 
 | Metric | Before | After | Improvement (%) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | GalleryScreen builds | 11.3 | 6.7 | 41 |
 | PhotoTile builds | 188 | 101 | 46 |
 | Widget builds recorded | 13068 | 7632 | 42 |
@@ -846,7 +831,6 @@ GoogleMap(
 
 - **Profiling screenshots or logs:**
 
-
 <img width="80%" alt="meminfo-before-flutter" src="https://github.com/user-attachments/assets/0e8eb92b-d3a1-4041-9c1b-ddfa8d05190e" />
 <img width="30%" alt="map-preview-before-flutter" src="https://github.com/user-attachments/assets/f586a6da-d240-48d4-9e7d-90c0cb8bfb37" />
 
@@ -875,7 +859,7 @@ GoogleMap(
 ##### Results and Analysis
 
 | Metric | Before | After | Improvement (%) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Total memory (PSS, median) | 208.4 MB | 181.5 MB | 13 |
 | Memory added by the view (median) | 60.5 MB | 34.0 MB | 44 |
 | Java heap (median) | 25.5 MB | 14.4 MB | 44 |
@@ -947,7 +931,7 @@ New Group:
 ##### Results and Analysis
 
 | Metric | Before | After | Improvement (%) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Cards created on open | 100 | 3 | 97.0 |
 | Time to build the screen on open (average) | 49.80 ms | 19.00 ms | 61.8 |
 | Time to build the screen on open (median) | 53.99 ms | 10.74 ms | 80.1 |
@@ -1004,13 +988,12 @@ Home update times:
 ##### Results and Analysis
 
 | Metric | Before | After | Improvement (%) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Performance warnings | 22 | 0 | 100 |
 | Widgets created again on each update | 823 | 656 | 20.3 |
 | Time per update (average) | 6.17 ms | 5.67 ms | 8.0 |
 
 Flutter now creates 167 fewer widgets on each update. The time saved is small (half a millisecond) and times vary about 0.3 ms between runs, so the exact gain is not precise. Only Home was timed.
-
 
 ### Kotlin
 
@@ -1130,7 +1113,7 @@ The long pause when opening 300 notifications is much shorter. The trade-off is 
 
 #### Removing the window background
 
-- **Responsible:** Diego
+- **Responsible:** Manuela
 - **Associated feature:** Every screen
 - **Performance problem:** The window painted a background that Compose then painted over.
 - **Micro-optimization strategy:** Clear the window background after setting the content.
@@ -1181,7 +1164,7 @@ One layer less on every screen. The remaining one comes from the outer Scaffold 
 
 #### Lint fixes
 
-- **Responsible:** Diego
+- **Responsible:** Shaiel
 - **Associated feature:** Project resources
 - **Performance problem:** Lint reported twelve performance warnings, among them unused resources and obsolete version checks.
 - **Micro-optimization strategy:** Remove seven unused colours and an obsolete SDK check, and rename mipmap-anydpi-v26.
@@ -1225,12 +1208,11 @@ dynamicColor ->
 
 The three that remain are long vector paths of the logo and the launcher icon, kept so the artwork is not altered.
 
-
 ---
 
 ## Ethics Video
 
-- Video link: https://youtu.be/QJvw9AEgNo8
+- Video link: <https://youtu.be/QJvw9AEgNo8>
 
 ---
 
@@ -1238,8 +1220,8 @@ The three that remain are long vector paths of the logo and the launcher icon, k
 
 ### Flutter
 
-- GitHub Release: https://github.com/ISIS3510-Team12/Flutter/releases/tag/4
+- GitHub Release: <https://github.com/ISIS3510-Team12/Flutter/releases/tag/4>
 
 ### Kotlin
 
-- GitHub Release: https://github.com/ISIS3510-Team12/Kotlin/releases/tag/Sprint-4
+- GitHub Release: <https://github.com/ISIS3510-Team12/Kotlin/releases/tag/Sprint-4>
