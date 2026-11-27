@@ -2,8 +2,8 @@
 
 ## Useful Links
 
-- Data Studio Dashboard: https://datastudio.google.com/reporting/7e033688-f737-4798-a6f4-c6a687a7eb3b/page/ZSUCG
-- Figma Prototype: https://www.figma.com/design/6Mcb1OWzjhx3vTDsBddTSn/Android-App?node-id=0-1&t=3GBpzQp8RaCzSe36-1
+- Data Studio Dashboard: <https://datastudio.google.com/reporting/7e033688-f737-4798-a6f4-c6a687a7eb3b/page/ZSUCG>
+- Figma Prototype: <https://www.figma.com/design/6Mcb1OWzjhx3vTDsBddTSn/Android-App?node-id=0-1&t=3GBpzQp8RaCzSe36-1>
 
 ## Table of Contents
 
@@ -81,106 +81,224 @@ Although the final implementation is more limited than the original vision of a 
 
 | # | Business Question | Type | Rationale | View | Done by | Image |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
-| 4 | | | | | | |
-| 5 | | | | | | |
-| 6 | | | | | | |
+| 1 | On average, how much time before deadline do students complete their tasks? | 4 | Helps universities and productivity platforms identify time management patterns, so they can improve workload planning, task allocation and deadline management for collaborative teams. | Visualization only | Manuela | ![Image](https://github.com/user-attachments/assets/c65bb49d-9c9d-49ad-aaa6-5cb6e296fd96) |
+| 2 | What is the average screen-load time for each major screen? | 1 | Identifies the screens that undermine responsiveness, separating the application's own loading time from the time the backend takes to respond. | Visualization only | Victoria | ![Image](https://github.com/user-attachments/assets/d6783893-50c5-49f2-bbe3-ce70ad65fdb5) |
+| 3 | How many times per week does a user open a task detail and closes it without updating its progress? | 2 | A high rate indicates that the progress update flow is ineffective, which suggests it should be simplified so that the group obtains a clearer view of the work completed. | Visualization only | Shaiel | ![Image](https://github.com/user-attachments/assets/0e22180b-797a-4c2d-8897-0b388e253c8e) |
+| 4 | How long it takes for users to complete a task after first opening? | 3 | Indicates whether the reminders are as effective as expected, or whether their wording and timing require adjustment to encourage users to finish sooner. | Visualization only | Diego | ![Image](https://github.com/user-attachments/assets/fc4f7b93-2403-47e4-945c-3ad687459881) |
+| 5 | Which upcoming tasks does the user have due in the next week? | 2 | Enables the application to remind users before they fall behind, so that they meet their deadlines and complete their work as planned. | Implemented in view "All tasks" | Cristian | ![Image](https://github.com/user-attachments/assets/5f060c35-c697-432c-8e22-bc942bb28dc5) |
+| 6 | How many days have passed since the user recorded their progress on their tasks on the app? | 2 | Shows how often users record the progress of their tasks, and whether a reminder is needed to encourage them to keep tracking it. | Visualization only | Shaiel | ![Image](https://github.com/user-attachments/assets/45722c7c-85ee-44cf-a2f2-ecda483209cc) |
+| 7 | Which task-management features are most frequently used in projects with a high number of completed tasks? | * | Helps identify which tools best support task management and collaboration in the most active projects. Aggregated insights can also help universities and edtech companies understand which digital tools are associated with more active project management. | Visualization only | Cristian | ![Image](https://github.com/user-attachments/assets/c141bd78-41ae-4d4b-a43e-03c11dae88aa) |
+| 8 | How many loads take longer than three seconds per screen? | 1 | Complements the average screen-load question by counting the slow loads that exceed the three second threshold, which shows how often users actually wait instead of how long a screen takes on average. | Visualization only | Diego | ![Image](https://github.com/user-attachments/assets/d1c81ca7-3a45-4d06-b5cf-8909cad1b2b5) |
+| 9 | How often does a user reopen the same task 3 or more times in a day without completing it? | 2 | A high rate shows that the task detail is not giving the user what they need to make progress, so the flow should be reviewed to help them close the task instead of returning to it. | Visualization only | Diego | ![Image](https://github.com/user-attachments/assets/45c75b4e-e35c-4ef5-b464-eebfe807862a) |
+| 10 | How long do users spend in a specific feature before abandoning it? | 3 | Shows where users lose interest or get stuck, so the features with the shortest sessions can be reviewed and improved to keep users engaged. | Implemented in Create, Edit, View views | Valeria |![Image](https://github.com/user-attachments/assets/64b6fc09-f8d8-4b35-a2cc-9fa7eb6c4c1d) |
+| 11 | Which features are opened frequently but rarely used afterward? | 3 | Identifies the features that attract attention but do not deliver value, which helps decide where to simplify the flow or remove it. | Implemented in Create, Edit, View views | Valeria | ![Image](https://github.com/user-attachments/assets/93913610-c9df-47ae-a27b-013d03fc9aea)|
+| 12 | Which features have an average session time under 5 seconds? | 3 | Points to the features that users leave almost immediately, which suggests that their entry point or purpose is not clear enough. | Visualization only | Victoria | ![Image](https://github.com/user-attachments/assets/4ac2979f-ac2e-451d-b87d-27c2ed4a9f90)|
+| 13 | What are the time periods with the highest concentration of task updates on the platform? | * | Reveals when users are most active, which helps schedule notifications, reminders and maintenance outside the hours with the highest load. | Visualization only | Manuela | ![Image](https://github.com/user-attachments/assets/f4c64ce9-f796-4891-8f7e-bebfbeabbdd2) |
 
 ---
 
 ## Implemented Views
 
-| # | View | Description | Flutter name | Kotlin name |
-|---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
+| # | View | Description | Flutter name | Kotlin name | Implemented in |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Initial Screen | Landing screen with the Juggle logo and a "Get started" button that leads to sign up. | Valeria | Diego | Sprint 2 |
+| 2 | Sign In | Lets the user log in with email and password or with Google. | Valeria | Diego | Sprint 2 |
+| 3 | Sign Up | Lets the user create an account with email and password or with Google. | Valeria | Diego | Sprint 2 |
+| 4 | Home - Recent Activity | Home overview with today's counters and the "Recent activity" tab. | Valeria | Manuela | Sprint 2 |
+| 5 | Home - Upcoming Tasks | Home overview with today's counters and the "Upcoming tasks" tab. | Valeria | Manuela | Sprint 2 |
+| 6 | Home - Quick Actions Pop Up | Bottom sheet over Home with shortcuts to add a task or create a group. | Valeria | Manuela | Sprint 2 |
+| 7 | Profile | Shows the user's name and access to Profile Information, Notifications and Settings. | Valeria | Shaiel | Sprint 2 |
+| 8 | Profile Information | Shows the user's first name, last name and email. | Cristian | Shaiel | Sprint 2 |
+| 9 | Notifications | Lists the notifications the user has received. | Cristian | Manuela | Sprint 2 |
+| 10 | Settings | App preferences, including sound and vibration and the location reminders entry, and sign out. | Cristian | Shaiel | Sprint 2 |
+| 11 | Location reminders | Lets the user pick a place on a map and a radius to be reminded of pending tasks when nearby. | Cristian | Shaiel | Sprint 2 |
+| 12 | Tasks | Tasks of the current group: the user's pending tasks and the group's pending tasks, with search. | Cristian | Diego | Sprint 2 |
+| 13 | All tasks | Lists every task with filters such as due soon. | Cristian | Diego | Sprint 2 |
+| 14 | Group Drawer | Side drawer to switch between groups, open all tasks or create a group. | Cristian | Diego | Sprint 2 |
+| 15 | Create Task | Form to create a task: group, project, type, deadline, assignees, priority and photo. | Cristian | Diego | Sprint 2 |
+| 16 | Edit Task | Form to change the details of an existing task. | Cristian | Diego | Sprint 2 |
+| 17 | View Task | Task detail with status, deadline, reminder, assigned members, related tasks and actions. | Cristian | Diego | Sprint 2 |
+| 18 | Groups | Searchable list of the user's groups with a button to create a new one. | Victoria | Manuela | Sprint 2 |
+| 19 | Group detail | Shows a group's members and related projects, with access to edit the group and create a project. | Victoria | Shaiel | Sprint 2 |
+| 20 | New Group | Form to create a group with a name, a description and its members. | Victoria | Manuela | Sprint 2 |
+| 21 | Edit Group | Form to change a group's name, description and members. | Victoria | Shaiel | Sprint 2 |
+| 22 | Project Detail | Shows a project's progress, deadline, current pace and its tasks filtered by status. | Victoria | Manuela | Sprint 2 |
+| 23 | Project Detail - Pace Warning | Project detail with a warning when the current pace will not finish all tasks before the deadline. | Victoria | Manuela | Sprint 2 |
+| 24 | Create Project | Form to create a project with a name, a description and a deadline. | Victoria | Manuela | Sprint 2 |
+| 25 | Calendar | Weekly calendar with the user's schedule for the selected day. | Victoria | Shaiel | Sprint 2 |
+| 26 | Monthly Calendar | Month grid with the tasks of each day, arrows to change month and a "Today" button. Tapping a day opens a bottom sheet with its tasks and their due time. | Cristian | Diego | Sprint 4 |
+| 27 | Project Photos | Photo gallery of a project, opened from the project detail. Photos can be added from the phone, viewed full screen, saved to the device and deleted. | Cristian | Diego | Sprint 4 |
+
+### Kotlin
+
+#### Monthly Calendar
+
+<p>
+<img width="30%" alt="calendar-month" src="images/sprint4/views/calendar-month.png" />
+<img width="30%" alt="calendar-day-sheet" src="images/sprint4/views/calendar-day-sheet.png" />
+</p>
+
+#### Project Photos
+
+<p>
+<img width="30%" alt="project-detail-photos" src="images/sprint4/views/project-detail-photos.png" />
+<img width="30%" alt="gallery" src="images/sprint4/views/gallery.png" />
+<img width="30%" alt="add-photo" src="images/sprint4/views/add-photo.png" />
+<img width="30%" alt="photo-viewer" src="images/sprint4/views/photo-viewer.png" />
+</p>
 
 ---
 
 ## Implemented Features
 
 | Feature | View | Description | Feature Type | Responsible in Flutter | Responsible in Kotlin |
-|---|---|---|---|---|---|
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
+| --- | --- | --- | --- | --- | --- |
+| Monthly calendar | Monthly Calendar | Shows the user's tasks across a whole month and lists the tasks of the selected day. | | | Diego |
+| Project photo gallery | Project Photos | Lets the members of a group keep the photos of a project in one place, save them to their phone and delete the ones they uploaded. | | | Diego |
 
 ---
 
 ## Eventual Connectivity
 
-### [Feature name]
+### Calendar
 
-#### [Eventual connectivity scenario]
+#### Month view offline
 
-- Eventual connectivity scenario:
-- Anti-patterns avoided:
-- How the system responds:
-- Strategies used:
+- **Eventual connectivity scenario:** The user opens the month view or moves to another month with no connection.
+- **Anti-patterns avoided:** Lost Content (lost text), Non-informative Message (inconsistent message).
+- **How the system responds:** It shows the tasks that are saved on the phone and says that some may be missing, so an empty day is not read as a day without tasks.
+- **Strategies used:**
   - Flutter:
+  - Kotlin: CalendarViewModel reads through NetworkFirstCache, which returns the Room rows as a Stale result. Only Fresh results go into the month LruCache, so an incomplete month is requested again later, and RefreshOnReconnect reloads the visible month.
+- **Justification:** Room only holds the tasks that were loaded before, so the app cannot know whether a month is complete. Saying so is simpler and more honest than tracking which months were fetched.
+- **Evidence screenshots:**
   - Kotlin:
-- Justification:
-- Evidence screenshots:
+
+    <img width="30%" alt="calendar-month-offline" src="images/sprint4/ec/calendar-month-offline.png" />
+
+  - Flutter:
+
+### Project photo gallery
+
+#### Gallery offline
+
+- **Eventual connectivity scenario:** The user opens the gallery of a project with no connection.
+- **Anti-patterns avoided:** Lost Content (blank image), Non-existent Result Notification.
+- **How the system responds:** It switches to the Saved tab, explains in the All tab that only saved photos can be viewed, and disables "Add photo".
+- **Strategies used:**
+  - Flutter:
+  - Kotlin: ProjectGalleryScreen observes the shared ConnectivityObserver. The Saved tab is read from MediaStore, so it needs no network, and the add button is greyed with the OfflineActionNotice used in the rest of the app.
+- **Justification:** Photos are not kept on disk by the app, so showing the ones the user saved is the only content that is certain to be there. Nothing is queued, so no upload happens unexpectedly after reconnecting.
+- **Evidence screenshots:**
   - Kotlin:
+
+    <p>
+    <img width="30%" alt="gallery-offline-saved" src="images/sprint4/ec/gallery-offline-saved.png" />
+    <img width="30%" alt="gallery-offline-all" src="images/sprint4/ec/gallery-offline-all.png" />
+    </p>
+
+  - Flutter:
+
+#### Connection lost with a photo open
+
+- **Eventual connectivity scenario:** The connection drops while the user is looking at a photo.
+- **Anti-patterns avoided:** Non-existent Result Notification, Lost Functionality.
+- **How the system responds:** The photo stays on screen, "Save to device" and "Delete" are disabled and a message says why.
+- **Strategies used:**
+  - Flutter:
+  - Kotlin: PhotoViewer receives the connection state and disables both actions and the confirmation button of the delete dialog. A photo that was being uploaded shows "No connection" and can be retried once the phone is back online, with the same upload id so it is not stored twice.
+- **Justification:** Both actions need the server, so letting the user tap them would only end in an error.
+- **Evidence screenshots:**
+  - Kotlin:
+
+    <img width="30%" alt="viewer-offline" src="images/sprint4/ec/viewer-offline.png" />
+
+  - Flutter:
+
+#### Connection recovered
+
+- **Eventual connectivity scenario:** The phone gets the connection back while the gallery is open.
+- **Anti-patterns avoided:** Unavailable Functionality after Connection Recovery.
+- **How the system responds:** It reloads the photos and enables the actions again without the user doing anything.
+- **Strategies used:**
+  - Flutter:
+  - Kotlin: RefreshOnReconnect calls load() once when the state changes from offline to online.
+- **Justification:** The user should not have to leave the screen to get a working one.
+- **Evidence screenshots:**
+  - Kotlin:
+
+    <img width="30%" alt="gallery-recovered" src="images/sprint4/ec/gallery-recovered.png" />
+
   - Flutter:
 
 ---
 
 ## Local Storage
 
-### [Feature or strategy name]
+### Kotlin
 
-- Description:
-- Data stored:
-- Strategy used:
-  - Flutter:
-  - Kotlin:
-- Justification:
-- Evidence:
-  - Kotlin:
-  - Flutter:
+#### Strategy 1: Querying the phone's gallery with MediaStore
+
+<img width="80%" alt="ls-mediastore" src="images/sprint4/code/ls-mediastore.png" />
+
+Juggle reads and writes the phone's own gallery through MediaStore. The Add photo sheet queries the 90 newest images, and the Saved tab queries only the folder Pictures/Juggle/project-<id>, which is where "Save to device" writes. A saved photo is marked as pending until all its bytes are written and is deleted if writing fails, so the gallery never shows a half written file. MediaStore was chosen over copying the files into the app's folder because the user can see the photos in their own gallery app, they survive uninstalling Juggle, and the Saved tab works without a connection. Reading all the phone's photos asks for the photo permission, while saving and reading the app's own photos does not.
+
+- **Data stored:** the project photos the user chooses to save.
+- **Evidence:**
+
+<p>
+<img width="30%" alt="add-photo" src="images/sprint4/views/add-photo.png" />
+<img width="30%" alt="gallery-offline-saved" src="images/sprint4/ec/gallery-offline-saved.png" />
+</p>
+
+### Flutter
 
 ---
 
 ## Multi-threading and Concurrency
 
-### [Feature or strategy name]
+### Kotlin
 
-- Description:
-- Problem addressed:
-- Strategy used:
-  - Flutter:
-  - Kotlin:
-- Justification:
-- Evidence:
-  - Kotlin:
-  - Flutter:
+#### Strategy 1: Parallel photo uploads with a limit
+
+<img width="80%" alt="mt-semaphore" src="images/sprint4/code/mt-semaphore.png" />
+
+When the user selects several photos, each one is uploaded in its own coroutine inside viewModelScope, and a Semaphore of 3 permits lets at most three run at the same time. The others wait for a free slot. Uploading one after another would make the user wait for the sum of all the uploads, and launching all of them at once would decode many large bitmaps together and could run out of memory. A failure only marks its own photo with "Tap to retry". The work belongs to the screen, so leaving the gallery cancels the uploads that have not finished.
+
+### Flutter
 
 ---
 
 ## Caching
 
-### [Feature or strategy name]
+### Kotlin
 
-- Description:
-- Cached data:
-- Strategy used:
-  - Flutter:
-  - Kotlin:
-- Cache invalidation:
-- Justification:
-- Evidence:
-  - Kotlin:
-  - Flutter:
+#### Strategy 1: In memory LRU cache of the visited months
+
+<img width="80%" alt="cache-months-declaration" src="images/sprint4/code/cache-months-declaration.png" />
+<img width="80%" alt="cache-months" src="images/sprint4/code/cache-months.png" />
+
+The month view keeps the last six months visited in an LruCache, so going back and forth does not ask the server again.
+
+- **Cached data:** the tasks of a month grid, grouped by day, with the time they were fetched.
+- **Cache invalidation:** a month younger than two minutes is shown as it is. An older one is shown immediately while it is requested again in the background. Pulling down forces a reload, and only server responses are cached.
+- **Justification:** an in memory cache is enough because Room already covers the offline case. The two minute limit and the pull to refresh keep another member's changes from staying hidden.
+
+<img width="30%" alt="calendar-month" src="images/sprint4/views/calendar-month.png" />
+
+#### Strategy 2: In memory LRU cache of decoded photos
+
+<img width="80%" alt="cache-bitmaps" src="images/sprint4/code/cache-bitmaps.png" />
+
+The gallery keeps up to 40 thumbnails and 4 full size photos already decoded, so scrolling back does not download or decode them again.
+
+- **Cached data:** decoded bitmaps, with the photo id and the requested size as the key.
+- **Cache invalidation:** the least recently used one is evicted when a cache is full.
+- **Justification:** full size photos are much heavier than thumbnails, so one shared count would either be too small for the grid or use too much memory.
+
+<img width="30%" alt="gallery" src="images/sprint4/views/gallery.png" />
+
+### Flutter
 
 ---
 
@@ -217,32 +335,218 @@ Although the final implementation is more limited than the original vision of a 
 
 ### Kotlin
 
-#### [Optimization name]
+#### R8 and removal of unused icon libraries
 
-- Responsible:
-- Associated feature:
-- Performance problem:
-- Micro-optimization strategy:
-- Justification:
-- Profiling tool:
-- Testing conditions:
+- **Responsible:** Diego
+- **Associated feature:** The whole application
+- **Performance problem:** The release APK carried every class of every library, and six icon libraries were included while only three were used.
+- **Micro-optimization strategy:** Enable R8 code and resource shrinking, and remove the unused libraries.
+- **Justification:** A smaller APK is faster to download and install and takes less storage. It also covers removing unused resources.
+- **Profiling tool:** Android Studio APK Analyzer
+- **Testing conditions:** Android emulator (API 37), Android Studio 2026.2, local backend with 300 tasks and 40 photos.
 
 ##### Before Optimization
 
-- Code:
-- Profiling screenshots or logs:
-- Performance metrics:
+- **Code:**
+
+```kotlin
+optimization {
+    enable = false
+}
+```
+
+- **Profiling screenshots or logs:**
+
+<img width="90%" alt="apk-compare" src="images/sprint4/mo/apk-compare.png" />
+
+- **Performance metrics:** APK of 73.1 MB, with four DEX files adding up to 71.7 MB.
 
 ##### After Optimization
 
-- Code:
-- Profiling screenshots or logs:
-- Performance metrics:
+- **Code:**
+
+```kotlin
+optimization {
+    enable = true
+}
+// Removed: icons-material-symbols-rounded, -sharp and -sharp-filled
+```
+
+- **Profiling screenshots or logs:**
+
+The comparison above shows both APKs.
+
+- **Performance metrics:** APK of 6.1 MB, with one DEX file of 5.2 MB.
 
 ##### Results and Analysis
 
-| Metric | Before | After | Improvement (%) |
-|---|---|---|---|
+- The APK went from 73.1 MB to 6.1 MB.
+- The DEX files went from 71.7 MB to 5.2 MB.
+- resources.arsc went from 931.7 KB to 493.9 KB.
+
+Almost all the saving is code that was shipped and never run. The two changes were measured together.
+
+#### Lazy lists
+
+- **Responsible:** Diego
+- **Associated feature:** All tasks, Tasks and Notifications
+- **Performance problem:** The screens used a Column with verticalScroll, which composes every item at once, even the ones off screen.
+- **Micro-optimization strategy:** Replace it with LazyColumn, which only composes the visible items. It is the Compose version of reusing list cells.
+- **Justification:** The cost of opening the screen stops growing with the number of items.
+- **Profiling tool:** Android Studio System Trace
+- **Testing conditions:** Android emulator (API 37), Android Studio 2026.2, local backend with 300 tasks and 40 photos.
+
+##### Before Optimization
+
+- **Code:**
+
+```kotlin
+Column(Modifier.verticalScroll(rememberScrollState())) {
+    uiState.tasks.forEach { task -> TaskCard(task = task) }
+}
+```
+
+- **Profiling screenshots or logs:**
+
+Notifications:
+
+<img width="80%" alt="trace-before-notifications" src="images/sprint4/mo/trace-before-notifications.png" />
+
+Urgent Tasks:
+
+<img width="80%" alt="trace-before-urgent" src="images/sprint4/mo/trace-before-urgent.png" />
+
+- **Performance metrics:** Notifications (300 items): worst frame 122.5 ms. Urgent Tasks (150 items): worst frame 57.9 ms.
+
+##### After Optimization
+
+- **Code:**
+
+```kotlin
+LazyColumn {
+    items(uiState.tasks, key = { it.id }) { task -> TaskCard(task = task) }
+}
+```
+
+- **Profiling screenshots or logs:**
+
+Notifications:
+
+<img width="80%" alt="trace-after-notifications" src="images/sprint4/mo/trace-after-notifications.png" />
+
+Urgent Tasks:
+
+<img width="80%" alt="trace-after-urgent" src="images/sprint4/mo/trace-after-urgent.png" />
+
+- **Performance metrics:** Notifications: worst frame 46.2 ms. Urgent Tasks: worst frame 62.1 ms.
+
+##### Results and Analysis
+
+- The worst frame of Notifications went from 122.5 ms to 46.2 ms.
+- The median frame of Notifications went from 5.5 ms to 7.2 ms.
+- The worst frame of Urgent Tasks went from 57.9 ms to 62.1 ms.
+- The median frame of Urgent Tasks went from 5.1 ms to 5.3 ms.
+
+The long pause when opening 300 notifications is much shorter. The trade-off is that items are now composed while scrolling, so a typical frame takes a little longer, although it stays well under the 16 ms budget. With 150 items there was no real gain. Each case was recorded once.
+
+#### Removing the window background
+
+- **Responsible:** Diego
+- **Associated feature:** Every screen
+- **Performance problem:** The window painted a background that Compose then painted over.
+- **Micro-optimization strategy:** Clear the window background after setting the content.
+- **Justification:** Painting the same pixel several times wastes GPU work.
+- **Profiling tool:** Debug GPU overdraw (blue is 1x, green 2x, pink 3x, red 4x or more)
+- **Testing conditions:** Android emulator (API 37), Android Studio 2026.2, local backend with 300 tasks and 40 photos.
+
+##### Before Optimization
+
+- **Code:**
+
+```kotlin
+setContent { JuggleTheme { AppRoot() } }
+// The window keeps the theme background
+```
+
+- **Profiling screenshots or logs:**
+
+<p>
+<img width="30%" alt="overdraw-home-before" src="images/sprint4/mo/overdraw-home-before.png" />
+<img width="30%" alt="overdraw-tasks-before" src="images/sprint4/mo/overdraw-tasks-before.png" />
+<img width="30%" alt="overdraw-gallery-before" src="images/sprint4/mo/overdraw-gallery-before.png" />
+</p>
+
+- **Performance metrics:** Page background in green and top bar in pink.
+
+##### After Optimization
+
+- **Code:**
+
+```kotlin
+setContent { JuggleTheme { AppRoot() } }
+// After setContent, or the theme background replaces it again
+window.setBackgroundDrawable(null)
+```
+
+- **Profiling screenshots or logs:**
+
+<p>
+<img width="30%" alt="overdraw-home-after" src="images/sprint4/mo/overdraw-home-after.png" />
+<img width="30%" alt="overdraw-tasks-after" src="images/sprint4/mo/overdraw-tasks-after.png" />
+<img width="30%" alt="overdraw-gallery-after" src="images/sprint4/mo/overdraw-gallery-after.png" />
+</p>
+
+- **Performance metrics:** Page background in blue and top bar in green.
+
+One layer less on every screen. The remaining one comes from the outer Scaffold of the app and the Scaffold of each screen painting the same background.
+
+#### Lint fixes
+
+- **Responsible:** Diego
+- **Associated feature:** Project resources
+- **Performance problem:** Lint reported twelve performance warnings, among them unused resources and obsolete version checks.
+- **Micro-optimization strategy:** Remove seven unused colours and an obsolete SDK check, and rename mipmap-anydpi-v26.
+- **Justification:** The static analyzer points at waste that is hard to see by reading the code.
+- **Profiling tool:** Android Studio Inspect Code
+- **Testing conditions:** Android emulator (API 37), Android Studio 2026.2, local backend with 300 tasks and 40 photos.
+
+##### Before Optimization
+
+- **Code:**
+
+```kotlin
+<color name="purple_200">#FFBB86FC</color>  <!-- and six more, never used -->
+dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+```
+
+- **Profiling screenshots or logs:**
+
+<img width="80%" alt="lint-before" src="images/sprint4/mo/lint-before.png" />
+
+- **Performance metrics:** 12 performance warnings.
+
+##### After Optimization
+
+- **Code:**
+
+```kotlin
+// colors.xml deleted
+dynamicColor ->
+```
+
+- **Profiling screenshots or logs:**
+
+<img width="80%" alt="lint-after" src="images/sprint4/mo/lint-after.png" />
+
+- **Performance metrics:** 3 performance warnings.
+
+##### Results and Analysis
+
+- The performance warnings went from 12 to 3.
+
+The three that remain are long vector paths of the logo and the launcher icon, kept so the artwork is not altered.
+
+Practices from the list that do not apply: findViewById, view binding and nested layouts, because the app is built with Jetpack Compose and has no XML layouts.
 
 ---
 
