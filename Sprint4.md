@@ -622,7 +622,28 @@ The app saves the completed stages of a pomodoro session on an LRU structure of 
 The app saves drafts on all create forms so that the user is able to continue the creation where they left off while the app is running.
 
 - **Cached data:** Create forms for groups, projects, and tasks.
+- **Cache invalidation:** The drafts are cleared when the session changes (sign out or a different user signing in), so the next user does not find the forms that the previous one left half written.
 - **Justification:** It is inconvenient for the user to have to start all over filling out each field all over again when they change views. The best way is saving a temporal object for each form identified separetly by a unique key.
+
+#### Strategy 5: SparseArray for the options of each wheel
+
+The decision wheel keeps the options of the wheels already opened in a SparseArray, so going back to a wheel, for example after spinning it, does not query the database again.
+
+- **Cached data:** the options of each wheel, with the wheel id as the key.
+- **Cache invalidation:** the options of a wheel are removed from the cache each time one is added, edited or deleted, and when the wheel is deleted, so the next read loads them again from Room.
+- **Justification:** the keys are integer ids, and a SparseArray stores them without boxing each one, which uses less memory than a HashMap. It is the same structure used in the Flutter implementation. A SparseArray is not thread-safe, so every access is synchronized.
+
+<img width="30%" alt="wheel-result" src="https://github.com/user-attachments/assets/be23bbc3-e132-4b07-ad9f-e2fb4ae14347" />
+
+#### Strategy 6: Network first cache for the completed tasks
+
+The completed tasks of the Kanban board are requested from the server and saved in the same Room table that caches the other tasks. If the request fails, the saved ones are shown, so the Completed column is not empty without a connection.
+
+- **Cached data:** the completed tasks of a group.
+- **Cache invalidation:** the saved completed tasks are replaced by the server's list each time a request succeeds. The open and the completed tasks are replaced separately, so refreshing one does not delete the other, and signing out clears them.
+- **Justification:** the group endpoints leave out the completed tasks, and they used to be deleted every time the open tasks were refreshed. Keeping them in their own cached rows lets the board show the real state of the group offline, and asking the network first shows fresh data whenever there is a connection.
+
+<img width="30%" alt="kanban-offline" src="https://github.com/user-attachments/assets/594b757f-5eff-41a1-8020-e24a672fa749" />
 
 ### Flutter
 
