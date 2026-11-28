@@ -372,12 +372,37 @@ Although the final implementation is more limited than the original vision of a 
 - **How the system responds:** The wheel remains available and lets the user add options and spin the wheel to select one randomly, even without an internet connection.
 - **Strategies used:**
   - Flutter: The Decision Wheel performs the selection locally. It does not require a backend request or an active network connection to work.
-  - Kotlin:
+  - Kotlin: The wheels, their options and the spin history are stored in Room, so listing, creating, editing and spinning a wheel only use the device's database and never wait for a request.
 - **Justification:** Random selection is a self-contained operation that does not require server data. Keeping it local allows the user to use the tool regardless of connectivity.
 - **Evidence screenshots:**
   - Kotlin:
+<p>
+<img width="30%" alt="wheel-list-offline" src="https://github.com/user-attachments/assets/2485b12f-eba8-4ec3-9fbf-1d0c83fd1661" />
+<img width="30%" alt="wheel-spin-offline" src="https://github.com/user-attachments/assets/3c308823-149d-4a67-a860-1fd306e1c223" />
+<img width="30%" alt="wheel-result-offline" src="https://github.com/user-attachments/assets/cc90efd3-0a41-4817-85a0-f590eb1881bb" />
+</p>
+
   - Flutter: 
 <img width="173" alt="image" src="https://github.com/user-attachments/assets/76c73b8b-c64d-4db0-bdd0-9dcd6f239edd" />
+
+#### Move tasks on the Kanban board offline
+
+- **Eventual connectivity scenario:** The user opens the Kanban board, or tries to move a task to another column, while there is no internet connection.
+- **Anti-patterns avoided:** Unavailable Functionality, Non-informative Message.
+- **How the system responds:** The board still shows the tasks saved the last time the user was online, and the offline banner warns that they may be outdated. The board becomes read only: the cards show a lock instead of their menu, and trying to move one shows "No connection. Reconnect to move this task.". When the connection returns, the board loads again and can be edited.
+- **Strategies used:**
+  - Flutter:
+  - Kotlin: The open and completed tasks are read from Room through NetworkFirstCache, which returns the saved ones when the request fails. The cards are locked when rememberIsOnline reports no connection, and RefreshOnReconnect reloads the board when it comes back.
+- **Justification:** A task's status can only change on the server, so moving a card offline would show a change that never happens. Keeping the board readable lets the user check what is pending, and the visible message explains why the move is blocked.
+- **Evidence screenshots:**
+  - Kotlin:
+<p>
+<img width="30%" alt="kanban-offline" src="https://github.com/user-attachments/assets/594b757f-5eff-41a1-8020-e24a672fa749" />
+<img width="30%" alt="kanban-offline-message" src="https://github.com/user-attachments/assets/384a193e-5d57-4cbf-b22e-825a45773edf" />
+</p>
+
+  - Flutter:
+
 
 #### Edit project offline
 
