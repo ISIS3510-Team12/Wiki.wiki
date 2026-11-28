@@ -162,6 +162,28 @@ Although the final implementation is more limited than the original vision of a 
 
 <img width="348" height="697" alt="image" src="https://github.com/user-attachments/assets/100d7be2-bb0d-4370-91d3-cbb2050d8021" />
 
+#### Tools
+
+<img width="30%" alt="tools" src="https://github.com/user-attachments/assets/0ef0eea4-bd87-4579-b4c3-2f72c3611a05" />
+
+#### Kanban Board
+
+<p>
+<img width="30%" alt="kanban-board" src="https://github.com/user-attachments/assets/aa3b7864-3759-43bd-a015-fbad5f9c5552" />
+<img width="30%" alt="kanban-in-progress" src="https://github.com/user-attachments/assets/dcb5ed5b-b1b5-4756-a760-7673aa29f915" />
+<img width="30%" alt="kanban-move-to" src="https://github.com/user-attachments/assets/43ab7744-b8c4-40fb-9719-8e5514e60390" />
+<img width="30%" alt="kanban-dragging" src="https://github.com/user-attachments/assets/7dbdbcc3-1bd7-45c6-8f5a-862a27218ffb" />
+</p>
+
+#### Decision Wheel
+
+<p>
+<img width="30%" alt="wheel-list" src="https://github.com/user-attachments/assets/f97179e5-d36f-4724-a52a-22589d88967f" />
+<img width="30%" alt="wheel-new" src="https://github.com/user-attachments/assets/ca7dea14-a30d-48cc-9706-3f9959967df9" />
+<img width="30%" alt="wheel-spin" src="https://github.com/user-attachments/assets/96bbb784-98c0-4f90-8399-fa1ea3b5c244" />
+<img width="30%" alt="wheel-result" src="https://github.com/user-attachments/assets/be23bbc3-e132-4b07-ad9f-e2fb4ae14347" />
+</p>
+
 ### Flutter
 
 #### Monthly Calendar
