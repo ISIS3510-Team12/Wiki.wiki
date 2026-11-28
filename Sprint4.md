@@ -151,7 +151,13 @@ Although the final implementation is more limited than the original vision of a 
 
 #### Edit Project
 
+<img width="392" height="708" alt="image" src="https://github.com/user-attachments/assets/59388c0d-3d1f-48d2-846d-b02c271410ae" />
+
+
 #### Pomodoro Timer
+
+<img width="348" height="697" alt="image" src="https://github.com/user-attachments/assets/100d7be2-bb0d-4370-91d3-cbb2050d8021" />
+
 
 ---
 
@@ -256,6 +262,16 @@ Juggle reads and writes the phone's own gallery through MediaStore. The Add phot
 <img width="30%" alt="add-photo" src="images/sprint4/views/add-photo.png" />
 <img width="30%" alt="gallery-offline-saved" src="images/sprint4/ec/gallery-offline-saved.png" />
 </p>
+
+#### Strategy 2: Saved preferences for preferred Pomodoro Timer duration
+
+The app lets the user personalize the duration of the focus and break stages of the Pomodoro Timer tool. To save this personalization, Juggle saves using SharedPreferences so that the user doesn't has to adjust the timer from the defaults (25min focus and 5min break) each time they want to make use of the tool.
+
+- **Data stored:** the user preferred time duration for each pomodoro stage (focus and break).
+- **Evidence:**
+
+<img width="797" height="351" alt="image" src="https://github.com/user-attachments/assets/09bc0ca5-dffb-42fc-8a1e-dfe2edc69539" />
+
 
 ### Flutter
 
