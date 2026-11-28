@@ -770,33 +770,133 @@ GoogleMap(
 
 The preview looks the same and keeps the style of the app. Every run after the change used less memory and less CPU than every run before it. The map to choose a place is still interactive. The values in MB are the KB reported by the tool divided by 1000.
 
+#### Lazy lists
 
-#### [Optimization name]
-
-- Responsible:
-- Associated feature:
-- Performance problem:
-- Micro-optimization strategy:
-- Justification:
-- Profiling tool:
-- Testing conditions:
+- **Responsible:** Valeria
+- **Associated feature:** Project Detail, Tasks, All Tasks, Group Detail, New Group and Edit Group
+- **Performance problem:** The lists prepared every item at once, even the ones that were not on screen. The longer the list, the slower the screen.
+- **Micro-optimization strategy:** Use lazy lists (SliverList.builder), which only create the items that are visible or about to be visible.
+- **Justification:** The rest of the items are created while the user scrolls, so the screen does less work when it opens.
+- **Profiling tool:** Flutter frame timings (FrameTiming), the Flutter performance overlay and the process memory (RSS)
+- **Testing conditions:** Samsung SM-S901E (Android 16, 120 Hz screen, 8.3 ms per frame), Flutter 3.50.1, profile mode, sample data. The test was run only on Project Detail with 100 tasks: the screen was opened 10 times, then scrolled down and up, once for each version. Lazy lists were also added to the other screens because they improve performance in the same way, but those screens were not tested.
 
 ##### Before Optimization
 
-- Code:
-- Profiling screenshots or logs:
-- Performance metrics:
+- **Code:**
+
+Project Detail added every task card to a Column:
+
+<img width="80%" alt="flutter-detail-before" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-detail-before.png" />
+
+Tasks added every card to the list with a loop:
+
+<img width="60%" alt="flutter-tasks-before" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-tasks-before.png" />
+
+New Group added every user to a Column:
+
+<img width="50%" alt="flutter-group-before" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-group-before.png" />
+
+- **Profiling screenshots or logs:**
+
+<p>
+<img width="30%" alt="flutter-lazy-overlay-before" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-lazy-overlay-before.png" />
+<img width="30%" alt="flutter-lazy-results-before" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-lazy-results-before.png" />
+</p>
+
+- **Performance metrics:** 100 cards created on open. Opening took 49.80 ms on average. 15 of 709 scroll frames were slow.
 
 ##### After Optimization
 
-- Code:
-- Profiling screenshots or logs:
-- Performance metrics:
+- **Code:**
+
+Project Detail:
+
+<img width="80%" alt="flutter-detail-after" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-detail-after.png" />
+
+Tasks:
+
+<img width="80%" alt="flutter-tasks-after" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-tasks-after.png" />
+
+New Group:
+
+<img width="50%" alt="flutter-group-after" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-group-after.png" />
+
+- **Profiling screenshots or logs:**
+
+<p>
+<img width="30%" alt="flutter-lazy-overlay-after" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-lazy-overlay-after.png" />
+<img width="30%" alt="flutter-lazy-results-after" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-lazy-results-after.png" />
+</p>
+
+- **Performance metrics:** 3 cards created on open. Opening took 19.00 ms on average. No slow scroll frames.
 
 ##### Results and Analysis
 
 | Metric | Before | After | Improvement (%) |
 |---|---|---|---|
+| Cards created on open | 100 | 3 | 97.0 |
+| Time to build the screen on open (average) | 49.80 ms | 19.00 ms | 61.8 |
+| Time to build the screen on open (median) | 53.99 ms | 10.74 ms | 80.1 |
+| Time to build a frame while scrolling (average) | 5.18 ms | 1.27 ms | 75.5 |
+| Slow scroll frames | 15 / 709 | 0 / 719 | 100 |
+| Memory used | 259.1 MB | 240.9 MB | 7.0 |
+
+With 100 tasks the screen opens much faster and scrolls with no slow frames. One of the 10 openings after the change took 93.64 ms, which raises the average, so the median shows the usual time better. These numbers are only from Project Detail. Group Detail, New Group and Edit Group should benefit the most, because before they built and drew every item. Tasks and All Tasks should gain less, because Flutter already drew only their visible items.
+
+#### Lint rules for const widgets
+
+- **Responsible:** Valeria
+- **Associated feature:** Home, navigation bar, sign in form, text fields and app theme
+- **Performance problem:** Some widgets that never change were created again every time the screen updated.
+- **Micro-optimization strategy:** Turn on performance lint rules and fix every warning, mainly by adding const.
+- **Justification:** A const widget is created only once, so Flutter can skip it when the screen updates. The lint rules warn us if someone forgets it.
+- **Profiling tool:** Dart analyzer (flutter analyze) and Flutter frame timings (FrameTiming)
+- **Testing conditions:** Samsung SM-S901E (Android 16), Flutter 3.50.1, profile mode, sample data. Home was updated 200 times, repeated 3 times for each version.
+
+##### Before Optimization
+
+- **Code:**
+
+<img width="80%" alt="flutter-lint-code-before" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-lint-before.png" />
+
+- **Profiling screenshots or logs:**
+
+Analyzer with the new rules, before fixing the code:
+
+<img width="80%" alt="flutter-lint-analyze-before" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-lint-analyze-before.png" />
+
+Home update times:
+
+<img width="50%" alt="flutter-lint-home-before" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-lint-home-before.png" />
+
+- **Performance metrics:** 22 performance warnings. 823 widgets created again on each update. Each update took 6.17 ms on average.
+
+##### After Optimization
+
+- **Code:**
+
+<img width="80%" alt="flutter-lint-code-after" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-lint-after.png" />
+
+- **Profiling screenshots or logs:**
+
+<img width="80%" alt="flutter-lint-analyze-after" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-lint-analyze-after.png" />
+
+Home update times:
+
+<img width="50%" alt="flutter-lint-home-after" src="https://raw.githubusercontent.com/ISIS3510-Team12/Wiki/main/images/flutter-lint-home-after.png" />
+
+- **Performance metrics:** 0 performance warnings. 656 widgets created again on each update. Each update took 5.67 ms on average.
+
+##### Results and Analysis
+
+| Metric | Before | After | Improvement (%) |
+|---|---|---|---|
+| Performance warnings | 22 | 0 | 100 |
+| Widgets created again on each update | 823 | 656 | 20.3 |
+| Time per update (average) | 6.17 ms | 5.67 ms | 8.0 |
+
+Flutter now creates 167 fewer widgets on each update. The time saved is small (half a millisecond) and times vary about 0.3 ms between runs, so the exact gain is not precise. Only Home was timed.
+
 
 ### Kotlin
 
