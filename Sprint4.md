@@ -94,6 +94,7 @@ Although the final implementation is more limited than the original vision of a 
 | 11 | Which features are opened frequently but rarely used afterward? | 3 | Identifies the features that attract attention but do not deliver value, which helps decide where to simplify the flow or remove it. | Implemented in Create, Edit, View views | Valeria | ![Image](https://github.com/user-attachments/assets/93913610-c9df-47ae-a27b-013d03fc9aea)|
 | 12 | Which features have an average session time under 5 seconds? | 3 | Points to the features that users leave almost immediately, which suggests that their entry point or purpose is not clear enough. | Visualization only | Victoria | ![Image](https://github.com/user-attachments/assets/4ac2979f-ac2e-451d-b87d-27c2ed4a9f90)|
 | 13 | What are the time periods with the highest concentration of task updates on the platform? | * | Reveals when users are most active, which helps schedule notifications, reminders and maintenance outside the hours with the highest load. | Visualization only | Manuela | ![Image](https://github.com/user-attachments/assets/f4c64ce9-f796-4891-8f7e-bebfbeabbdd2) |
+| 14 | Which types of tasks are created most frequently by students? | 4 | Reveals the types of tasks students usually creates on the app | Visualization only | Valeria | ![Image](https://github.com/user-attachments/assets/c227c14a-a3e4-4d48-af8f-27e5e1a533d6)|
 
 ---
 
