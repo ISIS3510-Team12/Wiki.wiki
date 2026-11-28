@@ -396,7 +396,7 @@ When options are requested, the DAO retrieves the records associated with a spec
 
 
 <img width="80%" alt="ls-gallery-tables-flutter" src="https://github.com/user-attachments/assets/f435125c-7dac-43ac-a841-1b50f6dda151" />
-<img width="80%" height="2680" alt="ls-saved-photos-flutter" src="https://github.com/user-attachments/assets/e58f577e-65d1-4935-b4bf-807f49632b6d" />
+<img width="80%" alt="ls-saved-photos-flutter" src="https://github.com/user-attachments/assets/e58f577e-65d1-4935-b4bf-807f49632b6d" />
 
 
 When the user taps "Save to device", Juggle copies the photo to the documents folder of the app and records it in a Drift database called juggle_gallery. It has two tables, saved projects and saved photos, joined by a foreign key, and the Saved tab reads them with a join ordered by date. If the database write fails, the copied file is deleted, so no file is left without a record. This database is separate from the one used as cache on purpose. The cache database is destroyed when its schema changes and emptied on sign out, while a saved photo is something the user decided to keep, so it survives both and is filtered by user. A relational database was chosen over a key value store because one project has many photos and they are queried by project and date.
@@ -404,7 +404,7 @@ When the user taps "Save to device", Juggle copies the photo to the documents fo
 - **Data stored:** the project photos the user chooses to save, with their project, author and dates.
 - **Evidence:**
 
-<img width="30%" height="2424" alt="gallery-offline-saved-flutter" src="https://github.com/user-attachments/assets/a0feecb0-9dae-407a-a73a-976c5314a483" />
+<img width="30%" alt="gallery-offline-saved-flutter" src="https://github.com/user-attachments/assets/a0feecb0-9dae-407a-a73a-976c5314a483" />
 
 #### Strategy 3: SharedPreferences for the calendar view
 
