@@ -256,6 +256,7 @@ Juggle reads and writes the phone's own gallery through MediaStore. The Add phot
 #### Strategy 1: Drift – Relational local database for persistent storage
 
 <img width="422" alt="image" src="https://github.com/user-attachments/assets/262c36c6-9f07-440c-97fe-41ee25f8bb1c" />
+<img width="353" alt="image" src="https://github.com/user-attachments/assets/0d823e5f-39ae-41e1-ba9c-6af4dde9e17f" />
 
 Juggle uses Drift as its local relational database to persist decision wheels and their associated options. The data is organized into tables, while Data Access Objects (DAOs) encapsulate database queries and operations. This keeps persistence logic separate from the presentation layer: the DecisionWheelViewModel requests data through the DAO instead of accessing the database directly.
 
