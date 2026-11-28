@@ -201,7 +201,7 @@ Although the final implementation is more limited than the original vision of a 
 - **Anti-patterns avoided:** Lost Content (lost text), Non-informative Message (inconsistent message).
 - **How the system responds:** It shows the tasks that are saved on the phone and says that some may be missing, so an empty day is not read as a day without tasks.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: CalendarViewModel follows a cache then network strategy. It reads the saved tasks from Drift and paints the month at once, then asks the server again in the background. Without connection it keeps the saved tasks and shows "Offline. Showing your saved schedule.". If the background request fails, the month stays on screen with a "Try again" option.
   - Kotlin: CalendarViewModel reads through NetworkFirstCache, which returns the Room rows as a Stale result. Only Fresh results go into the month LruCache, so an incomplete month is requested again later, and RefreshOnReconnect reloads the visible month.
 - **Justification:** Room only holds the tasks that were loaded before, so the app cannot know whether a month is complete. Saying so is simpler and more honest than tracking which months were fetched.
 - **Evidence screenshots:**
@@ -211,6 +211,9 @@ Although the final implementation is more limited than the original vision of a 
 
   - Flutter:
 
+    <img width="30%" alt="calendar-month-offline-flutter" src="https://github.com/user-attachments/assets/ef5a2d63-92ef-4f17-8cc5-fa1e48eca30e" />
+
+
 ### Project photo gallery
 
 #### Gallery offline
@@ -219,7 +222,7 @@ Although the final implementation is more limited than the original vision of a 
 - **Anti-patterns avoided:** Lost Content (blank image), Non-existent Result Notification.
 - **How the system responds:** It switches to the Saved tab, explains in the All tab that only saved photos can be viewed, and disables "Add photo".
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The gallery stays on the All tab and reads the photo list saved in Drift with the message "Showing saved information. It may be outdated.". Thumbnails already seen come from the image cache and the others say "Not available offline". The Saved tab reads the album stored on the device, so it works completely without connection.
   - Kotlin: ProjectGalleryScreen observes the shared ConnectivityObserver. The Saved tab is read from MediaStore, so it needs no network, and the add button is greyed with the OfflineActionNotice used in the rest of the app.
 - **Justification:** Photos are not kept on disk by the app, so showing the ones the user saved is the only content that is certain to be there. Nothing is queued, so no upload happens unexpectedly after reconnecting.
 - **Evidence screenshots:**
@@ -232,13 +235,18 @@ Although the final implementation is more limited than the original vision of a 
 
   - Flutter:
 
+    <p>
+    <img width="30%" alt="gallery-offline-all-flutter" src="https://github.com/user-attachments/assets/e5464af1-7d11-431c-a005-66d74109e4f2" />
+    <img width="30%" alt="gallery-offline-saved-flutter" src="https://github.com/user-attachments/assets/aaf2ef42-7097-46e5-a723-c0af66057d8b" />
+    </p>
+
 #### Connection lost with a photo open
 
 - **Eventual connectivity scenario:** The connection drops while the user is looking at a photo.
 - **Anti-patterns avoided:** Non-existent Result Notification, Lost Functionality.
 - **How the system responds:** The photo stays on screen, "Save to device" and "Delete" are disabled and a message says why.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: The photo stays on screen. Trying to delete it shows "Reconnect to delete this photo." and nothing is sent to the server. A photo that was never downloaded in full size says "Reconnect to see this photo in full size.".
   - Kotlin: PhotoViewer receives the connection state and disables both actions and the confirmation button of the delete dialog. A photo that was being uploaded shows "No connection" and can be retried once the phone is back online, with the same upload id so it is not stored twice.
 - **Justification:** Both actions need the server, so letting the user tap them would only end in an error.
 - **Evidence screenshots:**
@@ -248,13 +256,18 @@ Although the final implementation is more limited than the original vision of a 
 
   - Flutter:
 
+    <p>
+    <img width="30%" alt="viewer-offline-flutter" src="https://github.com/user-attachments/assets/2d027a9b-afe6-41d4-a831-2de08f59a09a" />
+    <img width="30%" alt="viewer-offline-delete-flutter" src="https://github.com/user-attachments/assets/76d3d5ac-210c-4d10-ab0d-97c5a6f31122" />
+    </p>
+
 #### Connection recovered
 
 - **Eventual connectivity scenario:** The phone gets the connection back while the gallery is open.
 - **Anti-patterns avoided:** Unavailable Functionality after Connection Recovery.
 - **How the system responds:** It reloads the photos and enables the actions again without the user doing anything.
 - **Strategies used:**
-  - Flutter:
+  - Flutter: GalleryViewModel watches the connectivity provider, so it loads the list again when the connection returns. At the same time the queue uploads the pending photos without any action from the user.
   - Kotlin: RefreshOnReconnect calls load() once when the state changes from offline to online.
 - **Justification:** The user should not have to leave the screen to get a working one.
 - **Evidence screenshots:**
@@ -263,6 +276,9 @@ Although the final implementation is more limited than the original vision of a 
     <img width="30%" alt="gallery-recovered" src="images/sprint4/ec/gallery-recovered.png" />
 
   - Flutter:
+
+    <img width="30%" alt="gallery-recovered-flutter" src="https://github.com/user-attachments/assets/932b13e2-57d1-4562-9f31-d163d09dc1b4" />
+
 
 #### Use the decision wheel offline
 
