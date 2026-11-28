@@ -217,6 +217,7 @@ Although the final implementation is more limited than the original vision of a 
 | Edit Project Form | Edit Project | Lets the user change a project's name, description and/or deadline. | Victoria | Manuela |
 | Pomodoro timer tool | Pomodoro Timer | Offers the user an integrated pomodoro timer tool for focus and task time management. | Valeria | Manuela |
 | Kanban Board | Kanban Board | Interactive Kanban Board view on Tasks besides list view | Valeria | Shaiel |
+| Decision Wheel | Decision Wheel | Allows users to randomly select an option from a list of choices, helping them make decisions. | Victoria| Shaiel |
 ---
 
 ## Eventual Connectivity
@@ -442,6 +443,14 @@ The calendar remembers whether the user chose Week or Month and opens in that vi
 
 - **Data stored:** the selected calendar view of each user.
 
+### Strategy 4: Local Storage – Key-Value Database (Hive CE)
+
+<img width="514" alt="image" src="https://github.com/user-attachments/assets/de38a19e-3df3-4efa-8c61-35bf1fea8715" />
+
+We implemented local storage using Hive CE, a lightweight NoSQL database based on the key-value storage model. Unlike Drift, which organizes information into relational tables, Hive stores data as key-value pairs. In our implementation, each user's ID (userId) is used as the key, while their Pomodoro timer state and settings are stored as a JSON string. This allows each user to have their own locally persisted Pomodoro information.
+
+The implementation uses Box<String> to store and retrieve values. The write() method serializes a PomodoroRecord into JSON using jsonEncode() and saves it with _box.put(). The read() method retrieves the value using _box.get(), deserializes it with jsonDecode(), and reconstructs the original object through PomodoroRecord.fromJson(). If no data exists or the stored JSON is invalid, the application returns a default PomodoroRecord. This approach allows the Pomodoro information to persist locally without requiring a backend connection.
+
 
 ---
 
@@ -481,6 +490,14 @@ This approach prevents the application from blocking the main isolate while wait
 <img width="80%" alt="mt-isolate-entry-flutter" src="https://github.com/user-attachments/assets/6e1f3ba9-3de4-4bc8-89a1-f9cb08a9aa60" />
 
 Before a photo is uploaded, Juggle fixes its orientation, reduces it to 1600 pixels and creates a thumbnail of 320 pixels. Decoding and encoding images is heavy CPU work that would freeze the interface on the main isolate. PhotoProcessingWorker starts one isolate with Isolate.spawn and talks to it through a SendPort and a ReceivePort. Each photo is a job with its own id and Completer, so the answer reaches the caller that asked for it. Only file paths travel between the isolates, never the image bytes. A photo that cannot be decoded fails alone and the isolate keeps working, and if the isolate stops, every pending job receives an error. The isolate is closed when the batch ends. This is different from compute(), used for task photos, which creates and destroys an isolate on every call. Here the user can select many photos at once, so the cost of starting the isolate is paid once per batch.
+
+### Strategy 3: Flutter – Asynchronous Programming with Future and async/await
+
+<img width="483" alt="image" src="https://github.com/user-attachments/assets/1849d308-2686-46b5-a3bd-4a8109998577" />
+
+We implemented asynchronous programming using Dart's Future and async/await mechanisms to handle operations that may take time to complete without blocking the application's main execution flow. In the Pomodoro feature, the toggle() method in PomodoroViewModel is declared as Future<void> and uses async/await to coordinate the timer service and notification repository. This allows the application to perform asynchronous operations while keeping the user interface responsive.
+
+The implementation first awaits service.toggle() to update the timer state. It then checks whether the timer is running and requests notification permissions using await notifications.requestPermissions(). If permission is granted, it awaits notifications.show() to display the notification. Using await ensures that these operations happen in the required order, while the asynchronous execution prevents the UI thread from being blocked while waiting for them to complete.
 
 ---
 
