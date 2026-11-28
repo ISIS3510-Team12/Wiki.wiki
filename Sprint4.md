@@ -168,6 +168,8 @@ Although the final implementation is more limited than the original vision of a 
 | --- | --- | --- | --- | --- | --- |
 | Monthly calendar | Monthly Calendar | Shows the user's tasks across a whole month and lists the tasks of the selected day. | | | Diego |
 | Project photo gallery | Project Photos | Lets the members of a group keep the photos of a project in one place, save them to their phone and delete the ones they uploaded. | | | Diego |
+| Edit Project Form | Edit Project | Lets the user change a project's name, description and/or deadline. | | | Manuela |
+| Pomodoro timer tool | Pomodoro Timer | Offers the user an integrated pomodoro timer tool for focus and task time management. | | | Manuela |
 
 ---
 
@@ -270,6 +272,7 @@ Although the final implementation is more limited than the original vision of a 
 - **Evidence screenshots:**
   - Kotlin:
 <img width="50%" alt="edit-group-offline-kotlin" src="https://github.com/user-attachments/assets/b2ef09b4-f072-4010-95d4-d4c22f6be969" />
+
   - Flutter:
 <img width="174" alt="image" src="https://github.com/user-attachments/assets/36fb9985-e127-4d00-9147-b2aa5a9f9a0f" />
 
