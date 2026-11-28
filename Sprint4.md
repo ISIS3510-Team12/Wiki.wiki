@@ -253,6 +253,11 @@ Juggle reads and writes the phone's own gallery through MediaStore. The Add phot
 
 ### Flutter
 
+1. Drift – Relational local database for persistent storage
+Juggle uses Drift as its local relational database to persist decision wheels and their associated options. The data is organized into tables, while Data Access Objects (DAOs) encapsulate database queries and operations. This keeps persistence logic separate from the presentation layer: the DecisionWheelViewModel requests data through the DAO instead of accessing the database directly.
+
+When options are requested, the DAO retrieves the records associated with a specific wheelId and returns them as WheelOptionRow objects. Drift was selected because decision wheels and their options have a structured relationship that fits a relational data model. Unlike the in-memory cache, the database provides persistent storage, so saved wheels and options remain available after the application is closed and reopened.
+
 ---
 
 ## Multi-threading and Concurrency
@@ -266,6 +271,11 @@ Juggle reads and writes the phone's own gallery through MediaStore. The Add phot
 When the user selects several photos, each one is uploaded in its own coroutine inside viewModelScope, and a Semaphore of 3 permits lets at most three run at the same time. The others wait for a free slot. Uploading one after another would make the user wait for the sum of all the uploads, and launching all of them at once would decode many large bitmaps together and could run out of memory. A failure only marks its own photo with "Tap to retry". The work belongs to the screen, so leaving the gallery cancels the uploads that have not finished.
 
 ### Flutter
+
+1. Flutter Future with async/await – Asynchronous database operations
+Juggle uses Dart's Future and async/await to retrieve decision wheel options asynchronously. In the ViewModel, getOptions(wheelId) awaits the result of watchOptions(wheelId).first, which obtains the first value emitted by the database stream. Once the result is available, the ViewModel can store it in the cache and return it to the screen.
+
+This approach prevents the application from blocking the main isolate while waiting for database operations, allowing the interface to continue responding to user interactions and rendering frames. It also makes the loading process easier to read and maintain because the ViewModel can handle the result sequentially. Combined with the in-memory cache, asynchronous retrieval keeps the interface responsive while avoiding unnecessary repeated database queries.
 
 ---
 
@@ -299,6 +309,11 @@ The gallery keeps up to 40 thumbnails and 4 full size photos already decoded, so
 <img width="30%" alt="gallery" src="images/sprint4/views/gallery.png" />
 
 ### Flutter
+
+#### Strategy 1: SparseArray – In-memory caching
+
+Juggle uses a custom SparseArray to cache the options associated with each decision wheel during the application session. It stores wheel IDs and their corresponding lists of WheelOptionRow objects in two parallel, sorted lists. Binary search allows the application to find a wheel's options in \(O(\log n)\) time, while insertions and removals take \(O(n)\) because elements may need to be shifted. In DecisionWheelViewModel, getOptions(wheelId) first checks whether the options are already cached. If they are not, it retrieves them from the database and stores them for future requests. The cache is invalidated when options change to prevent stale data. This approach improves access speed and avoids unnecessary database queries without introducing an additional dependency.
+
 
 ---
 
