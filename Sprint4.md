@@ -258,7 +258,7 @@ Although the final implementation is more limited than the original vision of a 
 - **Evidence screenshots:**
   - Kotlin:
 
-    <img width="30%" alt="calendar-month-offline" src="images/sprint4/ec/calendar-month-offline.png" />
+    <img width="30%" alt="calendar-month-offline" src="https://github.com/user-attachments/assets/1300bcb6-afe5-4db3-9e11-cfba1d6a024a" />
 
   - Flutter:
 
