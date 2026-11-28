@@ -280,6 +280,40 @@ Although the final implementation is more limited than the original vision of a 
     <img width="30%" alt="gallery-recovered-flutter" src="https://github.com/user-attachments/assets/932b13e2-57d1-4562-9f31-d163d09dc1b4" />
 
 
+#### Adding photos offline (Flutter)
+
+- **Eventual connectivity scenario:** The user takes or chooses photos for a project with no connection.
+- **Anti-patterns avoided:** Lost Content, Non-existent Result Notification, Lost Functionality.
+- **How the system responds:** The photos are accepted, appear under "Uploads" with "Waiting for connection" and a message says "Saved on this device. It will upload when you're back online.". They are sent automatically when the connection returns.
+- **Strategies used:**
+  - Flutter: Each photo is stored on the device and added to the store and forward queue kept in Hive, which was already used for tasks and locations. The id of the operation is sent as client_upload_id, so a retry does not create the photo twice. A failed upload offers "Retry" and "Discard".
+- **Justification:** The photo is taken where the work happens, often without a good connection. Asking the user to come back later could lose it.
+- **Evidence screenshots:**
+  - Flutter:
+    <p>
+    <img width="90%" alt="ec-upload-queue-flutter" src="https://github.com/user-attachments/assets/14b1b014-03af-49eb-9b29-cc5fe60561fc" />
+    <img width="30%" alt="gallery-offline-all-flutter" src="https://github.com/user-attachments/assets/f0c46cae-b9ac-4a22-9eab-2d8187e8ac8c" />
+    </p>
+
+
+#### Recent places offline (Flutter)
+
+- **Eventual connectivity scenario:** The user opens the location picker or the location reminders view with no connection.
+- **Anti-patterns avoided:** Lost Content, Non-informative Message.
+- **How the system responds:** The recent places can still be selected and the places already looked up keep their name instead of showing only coordinates. A notice explains that the map is unavailable offline and that a spot can still be saved.
+- **Strategies used:**
+  - Flutter: The names and the recent places come from in memory LRU caches, so they are read without a request. A name that is not cached falls back to the coordinates.
+- **Justification:** Coordinates do not tell the user which place is selected. The cached name does.
+- **Evidence screenshots:**
+  - Flutter:
+
+    <p>
+    <img width="30%" alt="recent-places-offline-flutter" src="https://github.com/user-attachments/assets/bd8ba788-d3f0-4b02-9bb6-ac40e6cf243a" />
+    <img width="30%" alt="location-offline-flutter" src="https://github.com/user-attachments/assets/d25dc8b7-250c-4d88-bd3b-4d88773a9e43" />
+    </p>
+
+
+
 #### Use the decision wheel offline
 
 - **Eventual connectivity scenario:** The user opens the Decision Wheel while there is no internet connection and wants to randomly select an option.
