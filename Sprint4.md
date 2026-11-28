@@ -159,6 +159,24 @@ Although the final implementation is more limited than the original vision of a 
 
 <img width="348" height="697" alt="image" src="https://github.com/user-attachments/assets/100d7be2-bb0d-4370-91d3-cbb2050d8021" />
 
+### Flutter
+
+#### Monthly Calendar
+
+<p>
+<img width="30%" alt="calendar-month-flutter" src="https://github.com/user-attachments/assets/758af521-3f7b-4c71-aea3-e1f5d0f93b3e" />
+<img width="30%" alt="calendar-day-sheet-flutter" src="https://github.com/user-attachments/assets/1c07f7e3-8721-4d3f-8f8d-cbe638f35b68" />
+</p>
+
+#### Project Photos
+
+<p>
+<img width="30%" alt="project-detail-photos-flutter" src="https://github.com/user-attachments/assets/61b25e1e-5383-4018-b8e3-37f73bcef645" />
+<img width="30%" alt="gallery-flutter" src="https://github.com/user-attachments/assets/7137a4ea-9f80-4723-8b16-9d75d186fb3b" />
+<img width="30%" alt="add-photo-flutter" src="https://github.com/user-attachments/assets/befbc8cb-8a2c-49e9-8471-e3d014b9241b" />
+<img width="30%" alt="photo-viewer-flutter" src="https://github.com/user-attachments/assets/8a36d7f6-aa99-4307-8fa0-e582cb5cbf69" />
+</p>
+
 
 ---
 
@@ -166,8 +184,8 @@ Although the final implementation is more limited than the original vision of a 
 
 | Feature | View | Description | Feature Type | Responsible in Flutter | Responsible in Kotlin |
 | --- | --- | --- | --- | --- | --- |
-| Monthly calendar | Monthly Calendar | Shows the user's tasks across a whole month and lists the tasks of the selected day. | | | Diego |
-| Project photo gallery | Project Photos | Lets the members of a group keep the photos of a project in one place, save them to their phone and delete the ones they uploaded. | | | Diego |
+| Monthly calendar | Monthly Calendar | Shows the user's tasks across a whole month and lists the tasks of the selected day. | | Cristian | Diego |
+| Project photo gallery | Project Photos | Lets the members of a group keep the photos of a project in one place, save them to their phone and delete the ones they uploaded. | | Cristian | Diego |
 | Edit Project Form | Edit Project | Lets the user change a project's name, description and/or deadline. | | | Manuela |
 | Pomodoro timer tool | Pomodoro Timer | Offers the user an integrated pomodoro timer tool for focus and task time management. | | | Manuela |
 
