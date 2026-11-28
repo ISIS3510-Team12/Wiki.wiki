@@ -1023,7 +1023,7 @@ The three that remain are long vector paths of the logo and the launcher icon, k
 
 ### Flutter
 
-- GitHub Release:
+- GitHub Release: https://github.com/ISIS3510-Team12/Flutter/releases/tag/4
 
 ### Kotlin
 
