@@ -253,7 +253,7 @@ Juggle reads and writes the phone's own gallery through MediaStore. The Add phot
 
 ### Flutter
 
-1. Drift – Relational local database for persistent storage
+#### Strategy 1: Drift – Relational local database for persistent storage
 Juggle uses Drift as its local relational database to persist decision wheels and their associated options. The data is organized into tables, while Data Access Objects (DAOs) encapsulate database queries and operations. This keeps persistence logic separate from the presentation layer: the DecisionWheelViewModel requests data through the DAO instead of accessing the database directly.
 
 When options are requested, the DAO retrieves the records associated with a specific wheelId and returns them as WheelOptionRow objects. Drift was selected because decision wheels and their options have a structured relationship that fits a relational data model. Unlike the in-memory cache, the database provides persistent storage, so saved wheels and options remain available after the application is closed and reopened.
