@@ -150,6 +150,7 @@ Although the final implementation is more limited than the original vision of a 
 <img width="30%" alt="photo-viewer" src="images/sprint4/views/photo-viewer.png" />
 </p>
 
+
 #### Edit Project
 
 <img width="392" height="708" alt="image" src="https://github.com/user-attachments/assets/59388c0d-3d1f-48d2-846d-b02c271410ae" />
@@ -177,6 +178,31 @@ Although the final implementation is more limited than the original vision of a 
 <img width="30%" alt="photo-viewer-flutter" src="https://github.com/user-attachments/assets/8a36d7f6-aa99-4307-8fa0-e582cb5cbf69" />
 </p>
 
+
+#### Pomodoro Timer
+
+<p>
+<img width="30%" alt="pomodoro-focus-flutter" src="https://github.com/user-attachments/assets/ac1ec2cb-3ca7-4518-9b88-fb4fd8675c76" />
+<img width="30%" alt="pomodoro-running-flutter" src="https://github.com/user-attachments/assets/d4c1c232-92f8-44e8-bc82-0587e62af522" />
+<img width="30%" alt="pomodoro-break-flutter" src="https://github.com/user-attachments/assets/2cf0ea5b-1a24-42ff-a1a4-86646f84ec94" />
+</p>
+
+#### Kanban Board
+
+<p>
+<img width="30%" alt="kanban-board-flutter" src="https://github.com/user-attachments/assets/4c2889b7-c0d8-4d14-9979-2d57db8e78a2" />
+<img width="30%" alt="kanban-in-progress-flutter" src="https://github.com/user-attachments/assets/aacc3f3f-2bad-411b-8ce2-072d5a622a31" />
+<img width="30%" alt="kanban-move-to-flutter" src="https://github.com/user-attachments/assets/9061f907-1861-4508-821b-0d7a41d366f7" />
+</p>
+
+#### Decision Wheel
+
+<p>
+<img width="30%" alt="wheel-list-flutter" src="https://github.com/user-attachments/assets/b9cdcd22-10d4-445f-88e9-6a5c073c04af" />
+<img width="30%" alt="wheel-new-flutter" src="https://github.com/user-attachments/assets/5e18c97a-b50c-4276-bad8-e853c84c8654" />
+<img width="30%" alt="wheel-spin-flutter" src="https://github.com/user-attachments/assets/9eaba25b-8497-4178-a76b-c6703a4ac8fe" />
+<img width="30%" alt="wheel-result-flutter" src="https://github.com/user-attachments/assets/1f2bf744-78ac-4840-b7ed-68bb04d2b632" />
+</p>
 
 ---
 
