@@ -381,6 +381,16 @@ The gallery keeps up to 40 thumbnails and 4 full size photos already decoded, so
 
 <img width="30%" alt="gallery" src="images/sprint4/views/gallery.png" />
 
+#### Strategy 3: In memory LRU cache for pomodoro stages
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/1f0fdbca-9e59-4bf1-b87b-83b344f79e05" />
+
+The app saves the completed stages of a pomodoro session on an LRU structure of size 4.
+
+- **Cached data:** Number of pomodoro stages completed.
+- **Cache invalidation:** the least recently used one is evicted when a cache is full.
+- **Justification:** It is information relevant to the user while the pomodoro tool is in use. It isn't justifiable to keep it persisted long-time on the app, only when there is an active pomodoro ongoing session
+
 ### Flutter
 
 #### Strategy 1: SparseArray – In-memory caching
