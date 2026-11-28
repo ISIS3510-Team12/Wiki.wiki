@@ -269,7 +269,7 @@ Although the final implementation is more limited than the original vision of a 
 - **Justification:** Updating project information requires a connection to the server. Disabling the button prevents the user from attempting an operation that cannot be completed, while the banner clearly explains why saving is unavailable and how to restore the functionality.
 - **Evidence screenshots:**
   - Kotlin:
-<img width="716" height="1584" alt="WhatsApp Image 2026-11-27 at 9 37 40 PM" src="https://github.com/user-attachments/assets/b2ef09b4-f072-4010-95d4-d4c22f6be969" />
+<img width="50%" alt="edit-group-offline-kotlin" src="https://github.com/user-attachments/assets/b2ef09b4-f072-4010-95d4-d4c22f6be969" />
   - Flutter:
 <img width="174" alt="image" src="https://github.com/user-attachments/assets/36fb9985-e127-4d00-9147-b2aa5a9f9a0f" />
 
