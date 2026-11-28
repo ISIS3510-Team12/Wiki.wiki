@@ -132,6 +132,7 @@ Although the final implementation is more limited than the original vision of a 
 | 28 | Pomodoro Timer | Pomodoro timer tool for focus and task time management. | Valeria | Manuela | Sprint 4 |
 | 29 | Edit Project | Form to change a project's name, description and/or deadline. | Victoria | Manuela | Sprint 4 |
 | 30 | Decision Wheel | Interactive wheel to randomly select an option from a customizable list. | Victoria | Shaiel| Sprint 4 |
+| 31 | Kanban Board | Interactive Kanban Board view on Tasks besides list view  | Valeria | Shaiel | Sprint 4 |
 
 ### Kotlin
 
@@ -213,9 +214,9 @@ Although the final implementation is more limited than the original vision of a 
 | --- | --- | --- | --- | --- |
 | Monthly calendar | Monthly Calendar | Shows the user's tasks across a whole month and lists the tasks of the selected day. | Cristian | Diego |
 | Project photo gallery | Project Photos | Lets the members of a group keep the photos of a project in one place, save them to their phone and delete the ones they uploaded. | Cristian | Diego |
-| Edit Project Form | Edit Project | Lets the user change a project's name, description and/or deadline. | | Manuela |
-| Pomodoro timer tool | Pomodoro Timer | Offers the user an integrated pomodoro timer tool for focus and task time management. | | Manuela |
-
+| Edit Project Form | Edit Project | Lets the user change a project's name, description and/or deadline. | Victoria | Manuela |
+| Pomodoro timer tool | Pomodoro Timer | Offers the user an integrated pomodoro timer tool for focus and task time management. | Valeria | Manuela |
+| Kanban Board | Kanban Board | Interactive Kanban Board view on Tasks besides list view | Valeria | Shaiel |
 ---
 
 ## Eventual Connectivity
