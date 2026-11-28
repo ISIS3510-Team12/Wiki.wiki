@@ -443,7 +443,7 @@ The calendar remembers whether the user chose Week or Month and opens in that vi
 
 - **Data stored:** the selected calendar view of each user.
 
-### Strategy 4: Local Storage – Key-Value Database (Hive CE)
+#### Strategy 4: Local Storage – Key-Value Database (Hive CE)
 
 <img width="514" alt="image" src="https://github.com/user-attachments/assets/de38a19e-3df3-4efa-8c61-35bf1fea8715" />
 
@@ -491,7 +491,7 @@ This approach prevents the application from blocking the main isolate while wait
 
 Before a photo is uploaded, Juggle fixes its orientation, reduces it to 1600 pixels and creates a thumbnail of 320 pixels. Decoding and encoding images is heavy CPU work that would freeze the interface on the main isolate. PhotoProcessingWorker starts one isolate with Isolate.spawn and talks to it through a SendPort and a ReceivePort. Each photo is a job with its own id and Completer, so the answer reaches the caller that asked for it. Only file paths travel between the isolates, never the image bytes. A photo that cannot be decoded fails alone and the isolate keeps working, and if the isolate stops, every pending job receives an error. The isolate is closed when the batch ends. This is different from compute(), used for task photos, which creates and destroys an isolate on every call. Here the user can select many photos at once, so the cost of starting the isolate is paid once per batch.
 
-### Strategy 3: Flutter – Asynchronous Programming with Future and async/await
+#### Strategy 3: Flutter - Asynchronous Programming with Future and async/await
 
 <img width="483" alt="image" src="https://github.com/user-attachments/assets/1849d308-2686-46b5-a3bd-4a8109998577" />
 
