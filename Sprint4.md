@@ -395,6 +395,15 @@ The app saves the completed stages of a pomodoro session on an LRU structure of 
 - **Cache invalidation:** the least recently used one is evicted when a cache is full.
 - **Justification:** It is information relevant to the user while the pomodoro tool is in use. It isn't justifiable to keep it persisted long-time on the app, only when there is an active pomodoro ongoing session
 
+#### Strategy 4: Hash map to save draft on create forms
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/9bdaa02f-7ff7-4441-a5b3-dd1045ac7034" />
+
+The app saves drafts on all create forms so that the user is able to continue the creation where they left off while the app is running.
+
+- **Cached data:** Create forms for groups, projects, and tasks.
+- **Justification:** It is inconvenient for the user to have to start all over filling out each field all over again when they change views. The best way is saving a temporal object for each form identified separetly by a unique key.
+
 ### Flutter
 
 #### Strategy 1: SparseArray – In-memory caching
