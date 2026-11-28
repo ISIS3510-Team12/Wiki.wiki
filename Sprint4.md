@@ -208,12 +208,12 @@ Although the final implementation is more limited than the original vision of a 
 
 ## Implemented Features
 
-| Feature | View | Description | Feature Type | Responsible in Flutter | Responsible in Kotlin |
-| --- | --- | --- | --- | --- | --- |
-| Monthly calendar | Monthly Calendar | Shows the user's tasks across a whole month and lists the tasks of the selected day. | | Cristian | Diego |
-| Project photo gallery | Project Photos | Lets the members of a group keep the photos of a project in one place, save them to their phone and delete the ones they uploaded. | | Cristian | Diego |
-| Edit Project Form | Edit Project | Lets the user change a project's name, description and/or deadline. | | | Manuela |
-| Pomodoro timer tool | Pomodoro Timer | Offers the user an integrated pomodoro timer tool for focus and task time management. | | | Manuela |
+| Feature | View | Description | Responsible in Flutter | Responsible in Kotlin |
+| --- | --- | --- | --- | --- |
+| Monthly calendar | Monthly Calendar | Shows the user's tasks across a whole month and lists the tasks of the selected day. | Cristian | Diego |
+| Project photo gallery | Project Photos | Lets the members of a group keep the photos of a project in one place, save them to their phone and delete the ones they uploaded. | Cristian | Diego |
+| Edit Project Form | Edit Project | Lets the user change a project's name, description and/or deadline. | | Manuela |
+| Pomodoro timer tool | Pomodoro Timer | Offers the user an integrated pomodoro timer tool for focus and task time management. | | Manuela |
 
 ---
 
