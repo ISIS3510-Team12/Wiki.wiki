@@ -536,6 +536,18 @@ When the user starts running the pomodoro timer, it will keep running even if th
 
 <img width="352" height="292" alt="Captura de pantalla 2026-11-27 213211" src="https://github.com/user-attachments/assets/8dedbcd4-00c7-45e0-8b80-e4b29a680723" />
 
+#### Strategy 3: Loading the open and the completed tasks in separate coroutines
+
+When the Kanban board is opened, the completed tasks are requested in their own coroutine inside viewModelScope, while another coroutine loads the open tasks of the user and of the group. The backend only returns the completed tasks in the full task list, so they need a separate request, and loading them one after the other would make the board wait for the sum of both. If the completed tasks fail, only their column is marked as unavailable and the open ones are still shown. The work belongs to the screen, so leaving it cancels the loads that have not finished.
+
+#### Strategy 4: Optimistic move of a task with rollback
+
+When the user moves a card, the board changes right away and the new status is sent to the server in a coroutine, so the user does not wait for the request to see the result. The id of the task is kept in a set of tasks being moved, so the same task cannot be moved twice at the same time and two requests for it cannot arrive out of order. If the server accepts the change, the board keeps it and offers Undo. If the request fails, the card returns to its previous column and the user is told whether the cause was the connection or the server. The moves of different tasks do not wait for each other.
+
+#### Strategy 5: Saving the result of a spin while the wheel turns
+
+When the user spins a wheel, the winner is chosen first and the animation starts immediately. The result is saved to the spin history in a separate coroutine, and the write is a Room suspend query that runs outside the main thread, so the animation never waits for the database. If saving the history fails, the spin is still shown, because the history is only a record and the result does not depend on it.
+
 ### Flutter
 
 #### Strategy 1: Flutter Future with async/await – Asynchronous database operations
