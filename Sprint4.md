@@ -408,6 +408,22 @@ The app lets the user personalize the duration of the focus and break stages of 
 
 </p>
 
+#### Strategy 3: Room database for the decision wheels
+
+<img width="80%" alt="ls-room-wheels" src="https://github.com/user-attachments/assets/52c8bc6d-822b-4744-822a-de953d2a2e7d" />
+
+Juggle saves the decision wheels in Room, the same database (juggle.db, now at version 3) that already caches the tasks, groups and projects. Three tables hold the data: wheels (one row per wheel of a user), wheel_options (the options of a wheel, ordered by position) and spin_history (every result a wheel has given). Both child tables point to wheels with a foreign key that cascades on delete, so deleting a wheel also deletes its options and its history. The migration from version 2 to 3 only creates these tables and their indexes, so the data cached by earlier versions is kept. WheelDao returns the wheels as a Flow and counts their options in the same query, so the list updates by itself without an extra query per wheel, and it saves a new wheel together with its options in a single transaction, so a wheel is never left half written.
+
+Room was selected because wheels and options have a structured relationship and must survive closing the app. Unlike the cached tasks, the wheels are not copied from the server but created by the user, so clearing the cached data does not delete them, and they can be created, edited and spun without a connection.
+
+- **Data stored:** the wheels the user creates (between 2 and 12 options each) and the result of every spin.
+- **Evidence:**
+
+<p>
+<img width="30%" alt="wheel-list" src="https://github.com/user-attachments/assets/f97179e5-d36f-4724-a52a-22589d88967f" />
+<img width="50%" alt="wheel-tables" src="https://github.com/user-attachments/assets/810d2649-670a-4b89-bb29-092f2889ee00" />
+</p>
+
 
 ### Flutter
 
