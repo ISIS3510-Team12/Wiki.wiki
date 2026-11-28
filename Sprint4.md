@@ -1230,7 +1230,7 @@ The three that remain are long vector paths of the logo and the launcher icon, k
 
 ## Ethics Video
 
-- Video link:
+- Video link: https://youtu.be/QJvw9AEgNo8
 
 ---
 
