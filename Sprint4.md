@@ -545,6 +545,205 @@ The location picker shows the places the user confirmed most recently. It reuses
 
 ### Flutter
 
+#### Decoding photos at the size they are shown
+
+- **Responsible:** Cristian
+- **Associated feature:** Task evidence in Create Task, Edit Task and View Task, and the pending uploads of the project gallery
+- **Performance problem:** A photo was decoded at its original size to fill a small box. A 4032x3024 photo shown in a box of 996x525 pixels took 48.8 MB of the image cache.
+- **Micro-optimization strategy:** Pass cacheWidth with the real width of the box in physical pixels, so the image is decoded at that size.
+- **Justification:** The extra pixels cannot be seen, but they use memory and time to decode and upload to the GPU.
+- **Profiling tool:** Flutter DevTools timeline (ImageCache and image decoding events) and the Flutter oversized image detector (debugInvertOversizedImages)
+- **Testing conditions:** Android emulator (API 36), Apple M4, Flutter 3.47.2, local backend. A 4032x3024 JPEG chosen in Create Task and a 1600x1200 evidence photo in View Task. Timeline measured in profile mode, 3 runs of each version. The oversized detector only works in debug mode.
+
+##### Before Optimization
+
+- **Code:**
+
+```dart
+Image.file(File(newPhotoPath!), fit: BoxFit.cover)
+```
+
+- **Profiling screenshots or logs:**
+
+The detector paints an oversized image with inverted colors and upside down.
+
+<img width="30%" alt="oversized-before-create-flutter" src="https://github.com/user-attachments/assets/6edc0be8-a969-4338-ade6-4d8c9cbb755e" />
+
+- **Performance metrics:** Image cache of 48.8 MB. Median decode time of 706 ms and median upload to the GPU of 146 ms. The detector reports 60780 KB of unnecessary memory in Create Task and 7004 KB in View Task.
+
+##### After Optimization
+
+- **Code:**
+
+```dart
+LayoutBuilder(
+  builder: (context, constraints) => Image.file(
+    File(newPhotoPath!),
+    fit: BoxFit.cover,
+    cacheWidth: decodeWidth(context, constraints.maxWidth),
+  ),
+)
+
+int decodeWidth(BuildContext context, double logicalWidth) =>
+    (logicalWidth * MediaQuery.devicePixelRatioOf(context)).round();
+```
+
+- **Profiling screenshots or logs:**
+
+<img width="90%" alt="image-warnings-flutter" src="https://github.com/user-attachments/assets/73b317a5-a8a8-4654-8cc8-4625bcf5a027" />
+
+- **Performance metrics:** Image cache of 3.0 MB. Median decode time of 358 ms and median upload to the GPU of 14 ms. The detector reports 1151 KB in Create Task and 879 KB in View Task.
+
+##### Results and Analysis
+
+| Metric | Before | After | Improvement (%) |
+|---|---|---|---|
+| Image cache for the preview | 48.8 MB | 3.0 MB | 94 |
+| Extra memory reported, Create Task | 60780 KB | 1151 KB | 98 |
+| Extra memory reported, View Task | 7004 KB | 879 KB | 87 |
+| Upload to the GPU (median) | 146 ms | 14 ms | 90 |
+| Decode time (median) | 706 ms | 358 ms | 49 |
+
+The memory result was the same in every run. The decode time changed a lot between runs (411 to 963 ms before and 335 to 724 ms after), so that improvement is less certain than the others. The time of the slowest frame did not change in a clear way. The detector still reports a small excess because the photo is cropped to fill the box.
+
+
+#### Rebuilding only the photo that is uploading
+
+- **Responsible:** Cristian
+- **Associated feature:** Project photo gallery
+- **Performance problem:** GalleryScreen watched the progress of the uploads, so every progress update rebuilt the whole screen and all its photos.
+- **Micro-optimization strategy:** Give each pending photo its own Consumer that watches only its progress with select.
+- **Justification:** A progress update changes one tile, so only that tile has to be built again.
+- **Profiling tool:** Flutter DevTools, Performance view with widget build tracing
+- **Testing conditions:** Android emulator (API 36), Apple M4, Flutter 3.47.2, profile mode, local backend. Five photos queued offline and uploaded after reconnecting, 3 runs of each version with build tracing and 5 runs without it for frame times.
+
+##### Before Optimization
+
+- **Code:**
+
+```dart
+final progress =
+    ref.watch(uploadProgressProvider).value ?? const <String, double>{};
+
+for (final op in pending)
+  PendingPhotoTile(
+    op: op,
+    progress: progress[op.id],
+    isOnline: online,
+    onFailedTap: () => _resolveFailed(op),
+  ),
+```
+
+- **Profiling screenshots or logs:**
+
+The search shows 18 events of GalleryScreen in this recording.
+
+<img width="90%" alt="devtools-gallery-before-flutter" src="https://github.com/user-attachments/assets/87f527ef-e30c-4a59-bb71-2cafd0f2622b" />
+
+- **Performance metrics:** Average of 11.3 builds of GalleryScreen, 188 of PhotoTile and 13068 widget builds recorded.
+
+##### After Optimization
+
+- **Code:**
+
+```dart
+for (final op in pending)
+  Consumer(
+    key: ValueKey(op.id),
+    builder: (context, ref, _) => PendingPhotoTile(
+      op: op,
+      progress: ref.watch(
+        uploadProgressProvider.select((progress) => progress.value?[op.id]),
+      ),
+      isOnline: online,
+      onFailedTap: () => _resolveFailed(op),
+    ),
+  ),
+```
+
+- **Profiling screenshots or logs:**
+
+The same search shows 8 events.
+
+<img width="90%" alt="devtools-gallery-after-flutter" src="https://github.com/user-attachments/assets/6dc0def5-20b3-4cdd-a75c-cb8045655fe5" />
+
+- **Performance metrics:** Average of 6.7 builds of GalleryScreen, 101 of PhotoTile and 7632 widget builds recorded.
+
+##### Results and Analysis
+
+| Metric | Before | After | Improvement (%) |
+|---|---|---|---|
+| GalleryScreen builds | 11.3 | 6.7 | 41 |
+| PhotoTile builds | 188 | 101 | 46 |
+| Widget builds recorded | 13068 | 7632 | 42 |
+| Total build time (median, without tracing) | 555 ms | 470 ms | Not conclusive |
+| Slowest build (median, without tracing) | 92 ms | 123 ms | Not conclusive |
+
+The screen and its photos are built much less during the uploads. The screen is still rebuilt when a photo enters or leaves the queue, which is expected. The build times varied too much on the emulator (238 to 741 ms before and 377 to 806 ms after) to show an improvement in frame time with five photos.
+
+#### Lite map for the location preview
+
+- **Responsible:** Cristian
+- **Associated feature:** Location reminders
+- **Performance problem:** The preview of the saved place cannot be moved, but it loaded the full interactive map.
+- **Micro-optimization strategy:** Enable lite mode on Android, which draws the map as a static image.
+- **Justification:** A map that only shows a point does not need gestures or continuous rendering.
+- **Profiling tool:** Android dumpsys meminfo and the process CPU time from /proc
+- **Testing conditions:** Android emulator (API 36), Apple M4, Flutter 3.47.2, profile mode, local backend with a saved location. The app was restarted and measured 15 seconds after opening Location reminders from Settings, 5 runs of each version, alternating them.
+
+##### Before Optimization
+
+- **Code:**
+
+```dart
+GoogleMap(
+  key: ValueKey(selected),
+  zoomControlsEnabled: false,
+  ...
+)
+```
+
+- **Profiling screenshots or logs:**
+
+
+<img width="80%" alt="meminfo-before-flutter" src="https://github.com/user-attachments/assets/0e8eb92b-d3a1-4041-9c1b-ddfa8d05190e" />
+<img width="30%" alt="map-preview-before-flutter" src="https://github.com/user-attachments/assets/f586a6da-d240-48d4-9e7d-90c0cb8bfb37" />
+
+- **Performance metrics:** Median total memory of 208 MB, 60 MB more than in Settings, and 15.3 s of CPU time.
+
+##### After Optimization
+
+- **Code:**
+
+```dart
+GoogleMap(
+  key: ValueKey(selected),
+  liteModeEnabled: Platform.isAndroid,
+  zoomControlsEnabled: false,
+  ...
+)
+```
+
+- **Profiling screenshots or logs:**
+
+<img width="80%" alt="meminfo-after-flutter" src="https://github.com/user-attachments/assets/476401db-0bb6-4df2-bf42-d7f1606c3b6b" />
+<img width="30%" alt="map-preview-after-flutter" src="https://github.com/user-attachments/assets/9a23c1f4-9a5e-43c2-a139-280ddcdb5a36" />
+
+- **Performance metrics:** Median total memory of 182 MB, 34 MB more than in Settings, and 5.7 s of CPU time.
+
+##### Results and Analysis
+
+| Metric | Before | After | Improvement (%) |
+|---|---|---|---|
+| Total memory (PSS, median) | 208.4 MB | 181.5 MB | 13 |
+| Memory added by the view (median) | 60.5 MB | 34.0 MB | 44 |
+| Java heap (median) | 25.5 MB | 14.4 MB | 44 |
+| Native heap (median) | 49.6 MB | 37.4 MB | 25 |
+| CPU time in 15 s (median) | 15.3 s | 5.7 s | 63 |
+
+The preview looks the same and keeps the style of the app. Every run after the change used less memory and less CPU than every run before it. The map to choose a place is still interactive. The values in MB are the KB reported by the tool divided by 1000.
+
+
 #### [Optimization name]
 
 - Responsible:
