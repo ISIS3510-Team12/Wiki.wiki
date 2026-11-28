@@ -244,6 +244,21 @@ Although the final implementation is more limited than the original vision of a 
 
   - Flutter:
 
+#### Use the decision wheel offline
+
+- **Eventual connectivity scenario:** The user opens the Decision Wheel while there is no internet connection and wants to randomly select an option.
+- **Anti-patterns avoided:** Unavailable Functionality, Lost Functionality.
+- **How the system responds:** The wheel remains available and lets the user add options and spin the wheel to select one randomly, even without an internet connection.
+- **Strategies used:**
+  - Flutter: The Decision Wheel performs the selection locally. It does not require a backend request or an active network connection to work.
+  - Kotlin:
+- **Justification:** Random selection is a self-contained operation that does not require server data. Keeping it local allows the user to use the tool regardless of connectivity.
+- **Evidence screenshots:**
+  - Kotlin:
+  - Flutter: 
+<img width="173" alt="image" src="https://github.com/user-attachments/assets/76c73b8b-c64d-4db0-bdd0-9dcd6f239edd" />
+
+
 ---
 
 ## Local Storage
