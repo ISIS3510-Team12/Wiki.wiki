@@ -546,7 +546,6 @@ dynamicColor ->
 
 The three that remain are long vector paths of the logo and the launcher icon, kept so the artwork is not altered.
 
-Practices from the list that do not apply: findViewById, view binding and nested layouts, because the app is built with Jetpack Compose and has no XML layouts.
 
 ---
 
