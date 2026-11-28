@@ -130,6 +130,7 @@ Although the final implementation is more limited than the original vision of a 
 | 27 | Project Photos | Photo gallery of a project, opened from the project detail. Photos can be added from the phone, viewed full screen, saved to the device and deleted. | Cristian | Diego | Sprint 4 |
 | 28 | Pomodoro Timer | Pomodoro timer tool for focus and task time management. | Valeria | Manuela | Sprint 4 |
 | 29 | Edit Project | Form to change a project's name, description and/or deadline. | Victoria | Manuela | Sprint 4 |
+| 30 | Decision Wheel | Interactive wheel to randomly select an option from a customizable list. | Victoria | Shaiel| Sprint 4 |
 
 ### Kotlin
 
