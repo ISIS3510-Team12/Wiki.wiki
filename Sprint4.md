@@ -391,6 +391,30 @@ Juggle uses Drift as its local relational database to persist decision wheels an
 
 When options are requested, the DAO retrieves the records associated with a specific wheelId and returns them as WheelOptionRow objects. Drift was selected because decision wheels and their options have a structured relationship that fits a relational data model. Unlike the in-memory cache, the database provides persistent storage, so saved wheels and options remain available after the application is closed and reopened.
 
+
+#### Strategy 2: A second relational database with files for the saved photo album
+
+
+<img width="80%" alt="ls-gallery-tables-flutter" src="https://github.com/user-attachments/assets/f435125c-7dac-43ac-a841-1b50f6dda151" />
+<img width="80%" height="2680" alt="ls-saved-photos-flutter" src="https://github.com/user-attachments/assets/e58f577e-65d1-4935-b4bf-807f49632b6d" />
+
+
+When the user taps "Save to device", Juggle copies the photo to the documents folder of the app and records it in a Drift database called juggle_gallery. It has two tables, saved projects and saved photos, joined by a foreign key, and the Saved tab reads them with a join ordered by date. If the database write fails, the copied file is deleted, so no file is left without a record. This database is separate from the one used as cache on purpose. The cache database is destroyed when its schema changes and emptied on sign out, while a saved photo is something the user decided to keep, so it survives both and is filtered by user. A relational database was chosen over a key value store because one project has many photos and they are queried by project and date.
+
+- **Data stored:** the project photos the user chooses to save, with their project, author and dates.
+- **Evidence:**
+
+<img width="30%" height="2424" alt="gallery-offline-saved-flutter" src="https://github.com/user-attachments/assets/a0feecb0-9dae-407a-a73a-976c5314a483" />
+
+#### Strategy 3: SharedPreferences for the calendar view
+
+<img width="80%" alt="ls-preferences-flutter" src="https://github.com/user-attachments/assets/a59f6353-3fa9-4738-9155-061b274286a6" />
+
+The calendar remembers whether the user chose Week or Month and opens in that view the next time. The value is saved with SharedPreferences under a key that includes the user id, so each account keeps its own choice, and Week is used when nothing was saved. It is a single small value that only exists on the device, so a database would add tables and migrations for nothing.
+
+- **Data stored:** the selected calendar view of each user.
+
+
 ---
 
 ## Multi-threading and Concurrency
@@ -421,6 +445,14 @@ When the user starts running the pomodoro timer, it will keep running even if th
 Juggle uses Dart's Future and async/await to retrieve decision wheel options asynchronously. In the ViewModel, getOptions(wheelId) awaits the result of watchOptions(wheelId).first, which obtains the first value emitted by the database stream. Once the result is available, the ViewModel can store it in the cache and return it to the screen.
 
 This approach prevents the application from blocking the main isolate while waiting for database operations, allowing the interface to continue responding to user interactions and rendering frames. It also makes the loading process easier to read and maintain because the ViewModel can handle the result sequentially. Combined with the in-memory cache, asynchronous retrieval keeps the interface responsive while avoiding unnecessary repeated database queries.
+
+
+#### Strategy 2: A long lived isolate that processes a batch of photos
+
+<img width="80%" alt="mt-isolate-spawn-flutter" src="https://github.com/user-attachments/assets/744f7019-9756-4f1a-96b0-110d3373b51a" />
+<img width="80%" alt="mt-isolate-entry-flutter" src="https://github.com/user-attachments/assets/6e1f3ba9-3de4-4bc8-89a1-f9cb08a9aa60" />
+
+Before a photo is uploaded, Juggle fixes its orientation, reduces it to 1600 pixels and creates a thumbnail of 320 pixels. Decoding and encoding images is heavy CPU work that would freeze the interface on the main isolate. PhotoProcessingWorker starts one isolate with Isolate.spawn and talks to it through a SendPort and a ReceivePort. Each photo is a job with its own id and Completer, so the answer reaches the caller that asked for it. Only file paths travel between the isolates, never the image bytes. A photo that cannot be decoded fails alone and the isolate keeps working, and if the isolate stops, every pending job receives an error. The isolate is closed when the batch ends. This is different from compute(), used for task photos, which creates and destroys an isolate on every call. Here the user can select many photos at once, so the cost of starting the isolate is paid once per batch.
 
 ---
 
@@ -482,6 +514,30 @@ The app saves drafts on all create forms so that the user is able to continue th
 
 Juggle uses a custom SparseArray to cache the options associated with each decision wheel during the application session. It stores wheel IDs and their corresponding lists of WheelOptionRow objects in two parallel, sorted lists. Binary search allows the application to find a wheel's options in \(O(\log n)\) time, while insertions and removals take \(O(n)\) because elements may need to be shifted. In DecisionWheelViewModel, getOptions(wheelId) first checks whether the options are already cached. If they are not, it retrieves them from the database and stores them for future requests. The cache is invalidated when options change to prevent stale data. This approach improves access speed and avoids unnecessary database queries without introducing an additional dependency.
 
+#### Strategy 2: Image caching library for the project photos
+
+<img width="80%" alt="cache-images-flutter" src="https://github.com/user-attachments/assets/3c4a7935-eee8-4576-b7ee-6977406783d2" />
+
+The gallery uses cached_network_image with its own CacheManager, so a photo that was already seen is not downloaded again and remains visible without connection. The photos need the session token, so a custom FileService downloads them with the same Dio client of the rest of the app. The list of photos of each project is also saved in the Drift cache database and used when the request fails.
+
+- **Cached data:** thumbnails and full size photos, with a stable key made of the photo id and the size, and the photo list of each project.
+- **Cache invalidation:** at most 200 files, each one valid for 7 days. Deleting a photo removes its files and signing out empties the cache.
+- **Justification:** photos do not change after they are uploaded, so a stable key is enough. It is a cache and not storage because the app can delete it at any moment and download it again. A photo the user wants to keep goes to the saved album.
+
+<img width="30%" alt="gallery-flutter" src="https://github.com/user-attachments/assets/37d3856c-533d-4223-8de6-1473e5b5a693" />
+
+
+#### Strategy 3: In memory LRU cache of recent places
+
+<img width="80%" alt="cache-recent-places-flutter" src="https://github.com/user-attachments/assets/ff1495c0-df10-4c9f-989c-a28a8ea3afef" />
+
+The location picker shows the places the user confirmed most recently. It reuses the LRU cache built for place names in a second instance: confirming a place puts it at the front and, when there are more than five, the least recently used one is removed. The chips follow the order of the cache. Their names are resolved through the cache of 64 names, so selecting a recent place does not need a new lookup.
+
+- **Cached data:** the coordinates of the last confirmed places.
+- **Cache invalidation:** at most 5 entries, each one valid for 7 days. Both caches are cleared on sign out, and they are lost when the app closes.
+- **Justification:** these are shortcuts that can be rebuilt by picking a place again, so they stay in memory and are not stored.
+
+<img width="30%" alt="location-recent-flutter" src="https://github.com/user-attachments/assets/29302548-a29e-4989-8cc2-315ba692b3d0" />
 
 ---
 
