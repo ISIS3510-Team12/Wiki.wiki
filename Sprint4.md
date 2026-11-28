@@ -274,6 +274,8 @@ When the user selects several photos, each one is uploaded in its own coroutine 
 
 #### Strategy 1: Flutter Future with async/await – Asynchronous database operations
 
+
+
 Juggle uses Dart's Future and async/await to retrieve decision wheel options asynchronously. In the ViewModel, getOptions(wheelId) awaits the result of watchOptions(wheelId).first, which obtains the first value emitted by the database stream. Once the result is available, the ViewModel can store it in the cache and return it to the screen.
 
 This approach prevents the application from blocking the main isolate while waiting for database operations, allowing the interface to continue responding to user interactions and rendering frames. It also makes the loading process easier to read and maintain because the ViewModel can handle the result sequentially. Combined with the in-memory cache, asynchronous retrieval keeps the interface responsive while avoiding unnecessary repeated database queries.
@@ -312,6 +314,10 @@ The gallery keeps up to 40 thumbnails and 4 full size photos already decoded, so
 ### Flutter
 
 #### Strategy 1: SparseArray – In-memory caching
+
+<img width="359" alt="image" src="https://github.com/user-attachments/assets/4a69349c-7f97-46aa-ab9a-561b6dfcd651" />
+<img width="472" alt="image" src="https://github.com/user-attachments/assets/a22bd3c2-f2ed-4953-b769-981c3a3f716c" />
+
 
 Juggle uses a custom SparseArray to cache the options associated with each decision wheel during the application session. It stores wheel IDs and their corresponding lists of WheelOptionRow objects in two parallel, sorted lists. Binary search allows the application to find a wheel's options in \(O(\log n)\) time, while insertions and removals take \(O(n)\) because elements may need to be shifted. In DecisionWheelViewModel, getOptions(wheelId) first checks whether the options are already cached. If they are not, it retrieves them from the database and stores them for future requests. The cache is invalidated when options change to prevent stale data. This approach improves access speed and avoids unnecessary database queries without introducing an additional dependency.
 
