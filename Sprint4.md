@@ -128,6 +128,8 @@ Although the final implementation is more limited than the original vision of a 
 | 25 | Calendar | Weekly calendar with the user's schedule for the selected day. | Victoria | Shaiel | Sprint 2 |
 | 26 | Monthly Calendar | Month grid with the tasks of each day, arrows to change month and a "Today" button. Tapping a day opens a bottom sheet with its tasks and their due time. | Cristian | Diego | Sprint 4 |
 | 27 | Project Photos | Photo gallery of a project, opened from the project detail. Photos can be added from the phone, viewed full screen, saved to the device and deleted. | Cristian | Diego | Sprint 4 |
+| 28 | Pomodoro Timer | Pomodoro timer tool for focus and task time management. | Valeria | Manuela | Sprint 4 |
+| 29 | Edit Project | Form to change a project's name, description and/or deadline. | Victoria | Manuela | Sprint 4 |
 
 ### Kotlin
 
@@ -146,6 +148,10 @@ Although the final implementation is more limited than the original vision of a 
 <img width="30%" alt="add-photo" src="images/sprint4/views/add-photo.png" />
 <img width="30%" alt="photo-viewer" src="images/sprint4/views/photo-viewer.png" />
 </p>
+
+#### Edit Project
+
+#### Pomodoro Timer
 
 ---
 
