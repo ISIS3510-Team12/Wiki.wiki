@@ -273,7 +273,7 @@ The app lets the user personalize the duration of the focus and break stages of 
 - **Evidence:**
 <p>
 <img width="30%" alt="pomodoro-prefs-front" src="https://github.com/user-attachments/assets/969261a4-157a-4161-8aa1-5cbac4046037" />
-<img width="30%" alt="pomodoro-prefs-file" src="https://github.com/user-attachments/assets/d39b6a39-95e9-4a1c-9337-01d066b1563f" />
+<img width="50%" alt="pomodoro-prefs-file" src="https://github.com/user-attachments/assets/d39b6a39-95e9-4a1c-9337-01d066b1563f" />
 
 </p>
 
@@ -300,6 +300,15 @@ When options are requested, the DAO retrieves the records associated with a spec
 <img width="80%" alt="mt-semaphore" src="images/sprint4/code/mt-semaphore.png" />
 
 When the user selects several photos, each one is uploaded in its own coroutine inside viewModelScope, and a Semaphore of 3 permits lets at most three run at the same time. The others wait for a free slot. Uploading one after another would make the user wait for the sum of all the uploads, and launching all of them at once would decode many large bitmaps together and could run out of memory. A failure only marks its own photo with "Tap to retry". The work belongs to the screen, so leaving the gallery cancels the uploads that have not finished.
+
+#### Strategy 2: Separate coroutines to maintain the Pomodoro Timer running on background
+<img width="80%" alt="pomodoro-service" src="https://github.com/user-attachments/assets/f20bccd1-b411-4a01-9bb4-a2fdbf72a621" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/53c34363-1e4f-46d1-a340-50dd5bd59f08" />
+
+
+When the user starts running the pomodoro timer, it will keep running even if the user changes views or puts the app on background. All the countdown logic is managed on its own coroutine scope through the `PomodoroTimerManager` that runs independently of the pomodoro view so that it isn't cancelled when the screen is destroyed. The manager runs on the `Dispatchers.Default` thread pool so it doesn't compete with the UI rendering while it recomputes the remaining time. The screen receives the manager's updates through a continuos state flow as an observer so that it can update the screen and reconnect to it when the user comes back to the view. A foreground process is used to keep the process running on background alongside the timer. This service is executed on the main thread using the `Dispatchers.Main` so that it can collect the state flow of the countdown and update an ongoing notification that allows the user to see the timer progress, even if they aren't on the pomodoro screen at the time. The service only runs when the timer is active.
+
+<img width="352" height="292" alt="Captura de pantalla 2026-11-27 213211" src="https://github.com/user-attachments/assets/8dedbcd4-00c7-45e0-8b80-e4b29a680723" />
 
 ### Flutter
 
