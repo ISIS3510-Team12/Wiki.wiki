@@ -258,6 +258,20 @@ Although the final implementation is more limited than the original vision of a 
   - Flutter: 
 <img width="173" alt="image" src="https://github.com/user-attachments/assets/76c73b8b-c64d-4db0-bdd0-9dcd6f239edd" />
 
+#### Edit project offline
+
+- **Eventual connectivity scenario:** The user opens the Edit Project form or attempts to change a project's name, description, or deadline while there is no internet connection.
+- **Anti-patterns avoided:** Lost Functionality, Non-informative Message.
+- **How the system responds:** The Edit button is disabled and its text changes to "Offline". An offline banner also appears, explaining that an internet connection is required to save project changes and prompting the user to reconnect.
+- **Strategies used:**
+  - Flutter:
+  - Kotlin:
+- **Justification:** Updating project information requires a connection to the server. Disabling the button prevents the user from attempting an operation that cannot be completed, while the banner clearly explains why saving is unavailable and how to restore the functionality.
+- **Evidence screenshots:**
+  - Kotlin:
+  - Flutter:
+<img width="174" alt="image" src="https://github.com/user-attachments/assets/36fb9985-e127-4d00-9147-b2aa5a9f9a0f" />
+
 
 ---
 
