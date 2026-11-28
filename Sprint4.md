@@ -1242,4 +1242,4 @@ The three that remain are long vector paths of the logo and the launcher icon, k
 
 ### Kotlin
 
-- GitHub Release:
+- GitHub Release: https://github.com/ISIS3510-Team12/Kotlin/releases/tag/Sprint-4
