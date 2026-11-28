@@ -254,6 +254,9 @@ Juggle reads and writes the phone's own gallery through MediaStore. The Add phot
 ### Flutter
 
 #### Strategy 1: Drift – Relational local database for persistent storage
+
+<img width="422" alt="image" src="https://github.com/user-attachments/assets/262c36c6-9f07-440c-97fe-41ee25f8bb1c" />
+
 Juggle uses Drift as its local relational database to persist decision wheels and their associated options. The data is organized into tables, while Data Access Objects (DAOs) encapsulate database queries and operations. This keeps persistence logic separate from the presentation layer: the DecisionWheelViewModel requests data through the DAO instead of accessing the database directly.
 
 When options are requested, the DAO retrieves the records associated with a specific wheelId and returns them as WheelOptionRow objects. Drift was selected because decision wheels and their options have a structured relationship that fits a relational data model. Unlike the in-memory cache, the database provides persistent storage, so saved wheels and options remain available after the application is closed and reopened.
@@ -274,7 +277,7 @@ When the user selects several photos, each one is uploaded in its own coroutine 
 
 #### Strategy 1: Flutter Future with async/await – Asynchronous database operations
 
-
+<img width="432" alt="image" src="https://github.com/user-attachments/assets/92271ee1-27ed-4bb8-80ec-5688a34a09f7" />
 
 Juggle uses Dart's Future and async/await to retrieve decision wheel options asynchronously. In the ViewModel, getOptions(wheelId) awaits the result of watchOptions(wheelId).first, which obtains the first value emitted by the database stream. Once the result is available, the ViewModel can store it in the cache and return it to the screen.
 
